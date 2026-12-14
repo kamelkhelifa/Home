@@ -119,9 +119,9 @@ slides:           { en: Slides, ar: الشرائح }
 outreach:         { en: Outreach, ar: التوعية العلمية }
 public_talks:     { en: "Public & invited talks", ar: "محاضرات عامة ومحاضرات بدعوة" }
 service:          { en: Service, ar: الخدمة الأكاديمية }
-service_title:    { en: "Refereeing & conferences", ar: "التحكيم والمؤتمرات" }
+service_title:    { en: "Refereeing, conferences & university service", ar: "التحكيم والمؤتمرات وخدمة الجامعة" }
 affiliations:     { en: Affiliations, ar: الانتماءات }
-labs_title:       { en: Research laboratories, ar: مخابر البحث }
+labs_title:       { en: Laboratories & professional bodies, ar: المخابر والهيئات المهنية }
 supervised_by:    { en: Supervised by, ar: بإشراف }
 collaborators:    { en: Collaborators include, ar: من المتعاونين }
 documents:        { en: Documents, ar: وثائق }

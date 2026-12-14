@@ -151,11 +151,15 @@ public_talks:
     url: https://docs.google.com/presentation/d/1FHgaD0IcIZ_hk4Nv-nGxsaNrUIuTrP6C/edit?usp=sharing
 
 service:
+  - { when: { en: 2026 – present, ar: 2026 – حاليًا }, what: { en: "Member, Faculty Council, Relizane University", ar: "عضو مجلس الكلية، جامعة غليزان" } }
   - { when: { en: 2025 – present, ar: 2025 – حاليًا }, what: { en: "Referee, Journal of High Energy Physics", ar: "محكّم في مجلة فيزياء الطاقات العالية (JHEP)" } }
+  - { when: { en: 2024 – present, ar: 2024 – حاليًا }, what: { en: "Member, Scientific Committee, Department of Physics, Relizane University", ar: "عضو اللجنة العلمية لقسم الفيزياء، جامعة غليزان" } }
   - { when: 2026, what: { en: "President of the Scientific Committee, AFMPA1 conference, Relizane University", ar: "رئيس اللجنة العلمية لمؤتمر AFMPA1، جامعة غليزان" }, url: "https://phys-relizane.github.io/afmpa1/" }
   - { when: 2026, what: { en: "President of the Organising Committee, NATA'26, University of Chlef", ar: "رئيس اللجنة التنظيمية لمؤتمر NATA'26، جامعة الشلف" }, url: "https://sites.google.com/view/nata26" }
+  - { when: 2026, what: { en: "Member, hiring committee for an Assistant Professor of Physics, Relizane University", ar: "عضو لجنة توظيف أستاذ مساعد في الفيزياء، جامعة غليزان" } }
   - { when: 2025, what: { en: "Chair & organiser, PTA2025 workshop, Relizane University", ar: "رئيس ومنظم ورشة PTA2025، جامعة غليزان" }, url: "https://sites.google.com/view/pta2025" }
   - { when: 2022 – 2025, what: { en: "Organising & scientific committees: NATA'22, '23, '25 · CMSRE23–25 · ICPAFSE", ar: "عضو اللجان التنظيمية والعلمية: NATA'22 و'23 و'25 · CMSRE23–25 · ICPAFSE" } }
+  - { when: 2022 – 2025, what: { en: "Member, evaluation committee for the PhD entry examination, Relizane University (2022, 2023, 2025)", ar: "عضو لجنة تقييم مسابقة الالتحاق بالدكتوراه، جامعة غليزان (2022، 2023، 2025)" } }
   - { when: 2022, what: { en: "Graduate HEP School (online), University of Batna 1", ar: "مدرسة الدراسات العليا في فيزياء الطاقات العالية (عن بُعد)، جامعة باتنة 1" }, url: "https://indico.cern.ch/event/1124884/" }
   - { when: 2015, what: { en: "JSLA 2015, University of Chlef", ar: "الأيام العلمية JSLA 2015، جامعة الشلف" }, url: "https://sites.google.com/site/jsla2015chlef" }
 
@@ -164,6 +168,7 @@ labs:
   - { when: { en: 2024 – present, ar: 2024 – حاليًا }, what: { en: "Laboratory of Physics of Thin Layers and Advanced Technologies (LPTLAT)", ar: "مخبر فيزياء الطبقات الرقيقة والتقنيات المتقدمة (LPTLAT)" }, where: { en: Relizane University, ar: جامعة غليزان } }
   - { when: { en: 2016 – present, ar: 2016 – حاليًا }, what: { en: "Mathematical Physics Group (former head), Laboratory of Mathematics and Applications (LMA)", ar: "فرقة الفيزياء الرياضية (رئيسها سابقًا)، مخبر الرياضيات وتطبيقاتها (LMA)" }, where: { en: University of Chlef, ar: جامعة الشلف } }
   - { when: 2014 – 2016, what: { en: "Laboratory of Mathematical and Subatomic Physics (LPMS)", ar: "مخبر الفيزياء الرياضية وفيزياء ما دون الذرة (LPMS)" }, where: { en: University of Constantine 1, ar: جامعة قسنطينة 1 } }
+  - { when: 2009 – 2012, what: { en: "Member, Institute of Physics (IoP)", ar: "عضو معهد الفيزياء (IoP)" }, where: { en: "London, UK", ar: "لندن، المملكة المتحدة" } }
 
 collaborators: [M. Dasgupta, A. Banfi, S. Marzani, M. Spannowsky, Y. Delenda, M. Benghanem]
 
