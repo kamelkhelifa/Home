@@ -65,7 +65,8 @@
               <span lang="en" dir="ltr">{{ p.venue }}</span>
               {% if p.type == "proceedings" %}<span class="tag">{{ ui("proceedings") }}</span>{% endif %}
               {% if p.status == "accepted" %}<span class="tag tag-accent">{{ ui("accepted") }}</span>{% endif %}
-              {% if p.doi %}<a class="tag tag-link" href="{{ p.doi }}" target="_blank" rel="noopener">DOI {{ icon("arrow") }}</a>{% endif %}
+              {% if p.status == "preprint" %}<span class="tag tag-accent">{{ ui("preprint") }}</span>{% endif %}
+              {% if p.doi %}<a class="tag tag-link" href="{{ p.doi }}" target="_blank" rel="noopener">{{ "arXiv" if p.status == "preprint" else "DOI" }} {{ icon("arrow") }}</a>{% endif %}
             </p>
           </li>
           {% endfor %}

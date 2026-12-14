@@ -2,6 +2,7 @@
 #  Research: overview, themes, grants, talks, service and publications
 #  Add a new paper at the TOP of `publications` (newest first).
 #  type: journal | proceedings      area: qcd | materials | ew
+#  status: accepted (in press) | preprint (on arXiv, not yet published: put the arXiv link in `doi`)
 #  Paper titles and venues stay in their original language.
 # ─────────────────────────────────────────────────────────────
 
@@ -167,13 +168,20 @@ labs:
 collaborators: [M. Dasgupta, A. Banfi, S. Marzani, M. Spannowsky, Y. Delenda, M. Benghanem]
 
 publications:
-  - title: V/H + Jet Production with the Cambridge/Aachen Algorithm
+  - title: Non-global logarithms at finite Nc up to six loops
     authors: K. Khelifa-Kerfa
-    venue: Phys. Rev. D (2026)
+    venue: "arXiv:2612.15164 [hep-ph] (2026)"
     year: 2026
     type: journal
-    status: accepted
-    doi: https://journals.aps.org/prd/accepted/10.1103/gzgr-gf82
+    status: preprint
+    doi: https://arxiv.org/abs/2612.15164
+    area: qcd
+  - title: V/H + Jet Production with the Cambridge/Aachen Algorithm
+    authors: K. Khelifa-Kerfa
+    venue: Phys. Rev. D 114, 074051 (2026)
+    year: 2026
+    type: journal
+    doi: https://doi.org/10.1103/gzgr-gf82
     area: qcd
   - title: FrYBi (Y=Ca,Sr,Ba) Semiconductors for Visible-Light Harvesting
     authors: O. Hammadache, M. Houari, S. Mesbah, K. Khelifa-Kerfa, M. Benghanem, T. Lantri, B. Belarbi

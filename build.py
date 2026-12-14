@@ -376,7 +376,7 @@ def build():
     pubs = data["research"]["publications"]
     years = sorted({p["year"] for p in pubs}, reverse=True)
     stats = [
-        {"value": sum(p["type"] == "journal" for p in pubs), "label": {"en": "Journal articles", "ar": "مقالات محكّمة"}},
+        {"value": sum(p["type"] == "journal" and p.get("status") != "preprint" for p in pubs), "label": {"en": "Journal articles", "ar": "مقالات محكّمة"}},
         {"value": sum(p["type"] == "proceedings" for p in pubs), "label": {"en": "Proceedings", "ar": "أعمال مؤتمرات"}},
         {"value": len(data["research"]["talks"]), "label": {"en": "Talks & posters", "ar": "مداخلات وملصقات"}},
         {"value": len(data["research"]["grants"]), "label": {"en": "Funded grants", "ar": "مشاريع ممولة"}},

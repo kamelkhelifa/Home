@@ -39,6 +39,7 @@ now_teaching:     { en: Now teaching, ar: أدرّس حاليًا }
 teaching_archive: { en: Teaching & course archive, ar: التدريس وأرشيف المقررات }
 canvas_caption:   { en: "Simulated collider event · hard jets + soft radiation", ar: "حدث تصادم محاكى · نفثات صلبة وإشعاع ليّن" }
 accepted:         { en: Accepted, ar: مقبول للنشر }
+preprint:         { en: Preprint, ar: نسخة أولية }
 
 # Studying
 from_archive:     { en: From the archive, ar: من الأرشيف }
