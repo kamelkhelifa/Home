@@ -28,6 +28,10 @@ current:
       title: { en: Experimental General Physics for Engineering II, ar: الفيزياء العامة التجريبية للهندسة 2 }
       kind: { en: Laboratory, ar: مختبر }
       course: qu/phys194
+    - code: PHYS 229
+      title: { en: Introductory Modern Physics, ar: مقدمة الفيزياء الحديثة }
+      kind: { en: Lecture, ar: محاضرات }
+      course: qu/phys229
   extras:
     - { en: "Online exam-review sessions via MS Teams, run through the QU Student Learning Support Center.", ar: "حصص مراجعة للاختبارات عبر MS Teams، بالتعاون مع مركز دعم تعلّم الطلاب بجامعة قطر." }
 

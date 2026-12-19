@@ -1,0 +1,36 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 1.2 - How Fast Is the Air in This Room?", "Title"],
+
+Cell["PHYS 229 - Week 1 - Chapter 1 - Lecture slide 19 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Nitrogen (28 g/mol): find v_rms = Sqrt[3 k T/m] (Eq. 1.14) at 300 K, 1000 K and 4000 K, and plot the Maxwell distribution f(v)/N (Eq. 1.13).", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["k = 1.381*^-23; NA = 6.022*^23;
+mass[M_] := M/1000/NA;   (* M in g/mol *)
+vrms[T_, M_] := Sqrt[3 k T/mass[M]];
+fN[v_, T_, M_] := With[{m = mass[M]}, 4 Pi (m/(2 Pi k T))^(3/2) v^2 Exp[-m v^2/(2 k T)]];", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ Column[{
+   Plot[{fN[v, 300, M], fN[v, 1000, M], fN[v, 4000, M], fN[v, T, M]}, {v, 0, 2.2 vrms[4000, M]}, PlotRange -> All, Frame -> True,
+    FrameLabel -> {\"v (m/s)\", \"f(v)/N (s/m)\"}, PlotStyle -> {Gray, Gray, Gray, {Thick, RGBColor[0.07, 0.24, 0.21]}},
+    GridLines -> {{vrms[T, M]}, None}, ImageSize -> 440],
+   Row[{\"v_rms = \", NumberForm[vrms[T, M], 4], \" m/s\"}]}],
+ {{M, 28, \"molar mass (g/mol)\"}, {28 -> \"N2\", 2 -> \"H2\"}},
+ {{T, 300, \"T (K)\"}, 50, 4000, 10, Appearance -> \"Labeled\"}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["{\"m (book 4.65e-26 kg)\" -> mass[28], \"v_rms at 300, 1000, 4000 K (book 517, 944, 1890 m/s)\" -> (vrms[#, 28] & /@ {300, 1000, 4000}),
+ \"Sqrt of mean v^2 from the distribution\" -> Sqrt[NIntegrate[v^2 fN[v, 300, 28], {v, 0, Infinity}]], \"normalisation\" -> NIntegrate[fN[v, 300, 28], {v, 0, Infinity}]}", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

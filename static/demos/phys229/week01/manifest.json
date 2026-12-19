@@ -1,0 +1,37 @@
+[
+ {
+  "num": "1.1",
+  "slide": 11,
+  "title": "Using the First Law with the Book's Sign",
+  "section": "\u00a71.1 \u00b7 Classical physics of the 1890s",
+  "short": "\u0394U = Q + W, with W the work done on the gas"
+ },
+ {
+  "num": "1.2",
+  "slide": 19,
+  "title": "How Fast Is the Air in This Room?",
+  "section": "\u00a71.2 \u00b7 The kinetic theory of gases",
+  "short": "v_rms of nitrogen from Eq. (1.14), and Maxwell\u2019s distribution"
+ },
+ {
+  "num": "1.3",
+  "slide": 20,
+  "title": "Energy Stored in a Mole of Hydrogen",
+  "section": "\u00a71.2 \u00b7 The kinetic theory of gases",
+  "short": "Equipartition: U = (f/2) nRT and c_V = fR/2, with f read from Figure 1.2"
+ },
+ {
+  "num": "1.4",
+  "slide": 36,
+  "title": "How Much Stronger Is the Electric Force?",
+  "section": "\u00a71.4 \u00b7 Conservation laws and fundamental forces",
+  "short": "F_C/F_g for two protons: 1.2 \u00d7 10\u00b3\u2076, at every separation"
+ },
+ {
+  "num": "1.5",
+  "slide": 44,
+  "title": "Weighing a Single Atom",
+  "section": "\u00a71.5 \u00b7 The atomic theory of matter",
+  "short": "Mass of one atom from Avogadro\u2019s number; the law of definite proportions"
+ }
+]
