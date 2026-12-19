@@ -134,6 +134,7 @@ notes_title:      { en: Notes written for my courses, ar: مذكرات كتبت�
 in_progress:      { en: Books, ar: الكتب }
 in_progress_title: { en: Books in progress, ar: كتب قيد الإنجاز }
 in_progress_tag:  { en: In progress, ar: قيد الإنجاز }
+coming_soon:      { en: Coming soon., ar: قريبًا. }
 translation_of:   { en: Translation of, ar: ترجمة لكتاب }
 shelf:            { en: The bookshelf, ar: رفّ الكتب }
 shelf_title:      { en: Textbooks behind my courses, ar: الكتب التي بُنيت عليها مقرراتي }

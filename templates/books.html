@@ -24,6 +24,7 @@
           <p class="book-desc">{{ t(b.description) }}</p>
           {% if b.course %}<a class="link-arrow" href="{{ link('teaching/' ~ b.course) }}">{{ ui("open") }} {{ icon("right") }}</a>
           {% elif b.page %}<a class="link-arrow" href="{{ link(b.page) }}">{{ ui("open") }} {{ icon("right") }}</a>
+          {% elif b.links %}<span class="book-links">{% for l in b.links %}<a class="link-arrow" href="{{ l.url }}" target="_blank" rel="noopener">{{ ui("open") }} · {{ t(l.label) }} {{ icon("arrow") }}</a>{% endfor %}</span>
           {% elif b.url %}<a class="link-arrow" href="{{ b.url }}" target="_blank" rel="noopener">{{ ui("open") }} {{ icon("arrow") }}</a>{% endif %}
         </div>
       </article>
@@ -50,6 +51,7 @@
 <section class="section">
   <div class="wrap">
     {{ section_head(ui("in_progress"), ui("in_progress_title")) }}
+    {% if not books.in_progress %}<p class="wip-soon reveal">{{ ui("coming_soon") }}</p>{% endif %}
     {% for g in books.in_progress %}
     <div class="wip-group reveal">
       <h3 class="wip-heading">{{ t(g.group) }}</h3>

@@ -67,7 +67,7 @@ thesis:
   year: 2012
   supervisor: { en: Prof. Mrinal Dasgupta, ar: البروفيسور مرينال داسغوبتا }
   links:
-    - { label: { en: Thesis (PDF), ar: الأطروحة (PDF) }, url: "https://khelifak.wordpress.com/wp-content/uploads/2014/12/phd_thesis_kk.pdf" }
+    - { label: { en: Thesis (arXiv), ar: الأطروحة (arXiv) }, url: "https://arxiv.org/abs/2111.10671" }
     - { label: { en: Manchester theses portal, ar: بوابة رسائل جامعة مانشستر }, url: "https://www.research.manchester.ac.uk/portal/en/theses/qcd-resummation-for-highpt-jet-shapes-at-hadron-colliders(16fdf645-238d-4979-8239-155f9ba07001).html" }
     - { label: { en: "Habilitation summary, up to 2015 (PDF)", ar: "ملخص التأهيل الجامعي حتى 2015 (PDF)" }, url: "https://khelifak.wordpress.com/wp-content/uploads/2016/09/habil_kk.pdf" }
 

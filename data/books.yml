@@ -32,7 +32,7 @@ theses:
         اللوغاريتمات غير الشاملة، وخوارزميات النفثات، وإعادة الجمع بجميع الرتب لتوزيعات كتلة
         النفثة في أحداث Z + نفثة والنفثتين في مصادم الهادرونات الكبير: العمل الذي انبثق منه
         برنامجي البحثي.
-    url: https://khelifak.wordpress.com/wp-content/uploads/2014/12/phd_thesis_kk.pdf
+    url: https://arxiv.org/abs/2111.10671
     accent: maroon
   - title: { en: Looking for Extra Dimensions, ar: البحث عن أبعاد إضافية }
     cover_title: Looking for Extra Dimensions
@@ -48,6 +48,9 @@ theses:
       ar: >
         مشروع بحثي في السنة الأخيرة (المشروع الأول والثاني) في الفيزياء النظرية، يبحث عن آثار
         الأبعاد المكانية الإضافية، أُنجز ضمن ماجستير الفيزياء مع الفيزياء النظرية.
+    links:
+      - { label: { en: Part 1, ar: الجزء 1 }, url: "https://drive.google.com/file/d/14AdCh9RB6ogS0IS8rVZm_bHp641JwDal/view?usp=drive_link" }
+      - { label: { en: Part 2, ar: الجزء 2 }, url: "https://drive.google.com/file/d/1qHv0vEdxcq9gEdNjRH1rcfqJ9oLZF2U-/view?usp=sharing" }
     accent: ink
 
 notes:
@@ -72,7 +75,10 @@ notes:
     accent: gold
 
 # Books in progress. `original` = the translated book; `cover_title` is shown on the generated cover.
-in_progress:
+# Books in progress are not shown for now: the page says "Coming soon".
+# To show them again, rename `in_progress_later` back to `in_progress` (and delete the empty one).
+in_progress: []
+in_progress_later:
   - group: { en: Translations into Arabic, ar: ترجمات إلى العربية }
     items:
       - title: { en: Vibrations and Waves, ar: الاهتزازات والأمواج }
