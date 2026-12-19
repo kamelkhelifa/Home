@@ -1,0 +1,215 @@
+slug: phys229
+order: 30
+codes: [PHYS 229]
+title: { en: "Introductory Modern Physics", ar: "مقدمة الفيزياء الحديثة" }
+tagline:
+  en: "Physics after 1900: special relativity, the experimental basis of quantum physics, the atom, wave mechanics, statistical physics and the nucleus."
+  ar: الفيزياء بعد عام 1900، من النسبية الخاصة والأساس التجريبي لفيزياء الكم، إلى الذرة وميكانيكا الموجات والفيزياء الإحصائية والنواة.
+level: { en: "Major course for the BSc in Physics", ar: "مقرر تخصص رئيسي لبكالوريوس الفيزياء" }
+area: modern
+kind: { en: "Lecture", ar: "محاضرات" }
+taught:
+  - { years: Spring 2027, code: PHYS 229, lang: en }
+credits: 3
+hours: { lecture: 3, tutorial: 0, lab: 0 }
+weeks: 16
+prerequisites: { en: "PHY 115", ar: "PHY 115" }
+corequisites: { en: "MATH 211", ar: "MATH 211" }
+
+description:
+  en: |
+    This course introduces the most important physics theories after 1900 and gives an introduction to the topics of modern physics. It covers the special theory of relativity, the basics of quantum mechanics, the quantum structure of atoms, the wave properties of matter and the dual nature of particles and waves, the Heisenberg uncertainty principle, the Schrödinger equation, the atomic nucleus and an introduction to statistical physics.
+
+    The course allows students to solve real problems, to enhance their critical thinking and technical skills, in a digitally enriched and learner-centred environment.
+  ar: |
+    يقدّم هذا المقرر أهم النظريات الفيزيائية التي ظهرت بعد عام 1900، ومدخلًا إلى موضوعات الفيزياء الحديثة. ويغطي النظرية النسبية الخاصة، وأساسيات ميكانيكا الكم، والبنية الكمومية للذرات، والخصائص الموجية للمادة والطبيعة المزدوجة للجسيمات والموجات، ومبدأ عدم التحديد لهايزنبرغ، ومعادلة شرودنغر، والنواة الذرية، ومدخلًا إلى الفيزياء الإحصائية.
+
+    ويتيح المقرر للطلبة حلّ مسائل من الواقع بما يعزّز تفكيرهم الناقد ومهاراتهم التقنية، في بيئة غنية بالرقمنة ومتمحورة حول المتعلّم.
+
+objectives:
+  - { en: "Explain the need for modern physics in the description of many experimental observations.", ar: "شرح الحاجة إلى الفيزياء الحديثة في وصف كثير من المشاهدات التجريبية." }
+  - { en: "Discuss modern physics theories and their implementation in technologies.", ar: "مناقشة نظريات الفيزياء الحديثة وتطبيقاتها في التقنيات." }
+  - { en: "Expose students to modern physics and the mathematical background that are essential for advanced physics courses.", ar: "تعريف الطلبة بالفيزياء الحديثة وبالخلفية الرياضية الضرورية لمقررات الفيزياء المتقدمة." }
+
+outcomes:
+  - id: CLO1
+    text: { en: "Evaluate relativistic quantities and relate them to different observations.", ar: "يقيّم المقادير النسبوية ويربطها بمشاهدات مختلفة." }
+  - id: CLO2
+    text: { en: "Calculate the energy spectra of the hydrogen atom based on Bohr's quantum model of the atom.", ar: "يحسب أطياف طاقة ذرة الهيدروجين اعتمادًا على نموذج بور الكمومي للذرة." }
+  - id: CLO3
+    text: { en: "Employ the radioactive decay formula to obtain quantities such as the half-life.", ar: "يوظّف قانون الاضمحلال الإشعاعي لإيجاد مقادير مثل عمر النصف." }
+  - id: CLO4
+    text: { en: "Describe electron diffraction in terms of the wave function ψ.", ar: "يصف حيود الإلكترونات بدلالة الدالة الموجية ψ." }
+  - id: CLO5
+    text: { en: "Solve the Schrödinger equation for one-dimensional examples such as the particle in a box.", ar: "يحلّ معادلة شرودنغر لأمثلة أحادية البعد مثل الجسيم في صندوق." }
+  - id: CLO6
+    text: { en: "Discuss the photoelectric effect in view of light quantization.", ar: "يناقش الظاهرة الكهروضوئية في ضوء تكميم الضوء." }
+  - id: CLO7
+    text: { en: "Analyse blackbody radiation based on Planck's quantization idea.", ar: "يحلّل إشعاع الجسم الأسود اعتمادًا على فكرة التكميم لبلانك." }
+
+assessment:
+  - type: midterm
+    weight: 30
+    title: { en: "Midterm exam", ar: "الاختبار الفصلي" }
+    detail: { en: "Chapters 1–3.", ar: "الفصول 1–3." }
+    when: { en: "Week of 14 March 2027", ar: "أسبوع 14 مارس 2027" }
+  - type: final
+    weight: 40
+    title: { en: "Final exam", ar: "الاختبار النهائي" }
+    when: { en: "University exam period, 9–27 May 2027", ar: "فترة الاختبارات الجامعية، 9–27 مايو 2027" }
+  - type: homework
+    weight: 10
+    title: { en: "Homework", ar: "الواجبات" }
+  - type: quiz
+    weight: 10
+    title: { en: "Quizzes", ar: "الاختبارات القصيرة" }
+  - type: presentation
+    weight: 10
+    title: { en: "Flipped classroom and/or oral presentation", ar: "الصف المقلوب و/أو العرض الشفهي" }
+    when: { en: "As announced", ar: "حسب الإعلان" }
+
+schedule:
+  - week: 1
+    title: { en: "The birth of modern physics (Ch. 1)", ar: "ولادة الفيزياء الحديثة (الفصل 1)" }
+    topics:
+      en: [Introduction and general course information, Classical physics of the 1890s, The kinetic theory of gases, Waves and particles, Conservation laws and fundamental forces, The atomic theory of matter, Unresolved questions of 1895 and new horizons]
+      ar: [مقدمة ومعلومات عامة عن المقرر, الفيزياء الكلاسيكية في تسعينيات القرن التاسع عشر, النظرية الحركية للغازات, الموجات والجسيمات, قوانين الحفظ والقوى الأساسية, النظرية الذرية للمادة, أسئلة 1895 المعلّقة وآفاق جديدة]
+    reading: Thornton & Rex Ch. 1
+  - week: 2
+    title: { en: "Special theory of relativity (Ch. 2)", ar: "النظرية النسبية الخاصة (الفصل 2)" }
+    topics:
+      en: [The apparent need for ether, The Michelson–Morley experiment, "Einstein's postulates", The Lorentz transformation]
+      ar: [الحاجة الظاهرية إلى الأثير, تجربة مايكلسون ومورلي, مسلّمتا أينشتاين, تحويلات لورنتز]
+    reading: Thornton & Rex Ch. 2
+  - week: 3
+    title: { en: "Special relativity, continued (Ch. 2)", ar: "النسبية الخاصة، تتمة (الفصل 2)" }
+    topics:
+      en: [Time dilation and length contraction, Addition of velocities, Experimental verification, Twin paradox, Spacetime, Doppler effect]
+      ar: [تمدد الزمن وانكماش الطول, جمع السرعات, التحقق التجريبي, مفارقة التوأمين, الزمكان, ظاهرة دوبلر]
+    reading: Thornton & Rex Ch. 2
+    activity: { en: "Homework 1 · Quiz 1", ar: "الواجب 1 · الاختبار القصير 1" }
+  - week: 4
+    title: { en: "Relativistic momentum and energy (Ch. 2)", ar: "الزخم والطاقة النسبويان (الفصل 2)" }
+    topics:
+      en: [Relativistic momentum, Relativistic energy, Computations in modern physics, Electromagnetism and relativity]
+      ar: [الزخم النسبوي, الطاقة النسبوية, الحسابات في الفيزياء الحديثة, الكهرومغناطيسية والنسبية]
+    reading: Thornton & Rex Ch. 2
+  - week: 5
+    title: { en: "The experimental basis of quantum physics (Ch. 3)", ar: "الأساس التجريبي لفيزياء الكم (الفصل 3)" }
+    topics:
+      en: [Discovery of the X ray and the electron, Determination of electron charge, Quantization, Blackbody radiation]
+      ar: [اكتشاف الأشعة السينية والإلكترون, تعيين شحنة الإلكترون, التكميم, إشعاع الجسم الأسود]
+    reading: Thornton & Rex Ch. 3
+  - week: 6
+    title: { en: "Photons (Ch. 3)", ar: "الفوتونات (الفصل 3)" }
+    topics:
+      en: [Photoelectric effect, X-ray production, Compton effect]
+      ar: [الظاهرة الكهروضوئية, إنتاج الأشعة السينية, ظاهرة كومبتون]
+    reading: Thornton & Rex Ch. 3
+    activity: { en: "Homework 2 · Quiz 2", ar: "الواجب 2 · الاختبار القصير 2" }
+  - week: 7
+    title: { en: "Structure of the atom (Ch. 4)", ar: "بنية الذرة (الفصل 4)" }
+    topics:
+      en: [The atomic models of Thomson and Rutherford, Rutherford scattering, The classical atomic model]
+      ar: [نموذجا طومسون ورذرفورد للذرة, استطارة رذرفورد, النموذج الذري الكلاسيكي]
+    reading: Thornton & Rex Ch. 4
+    activity: { en: "Quiz 3", ar: "الاختبار القصير 3" }
+  - week: 8
+    title: { en: "Mid-semester break", ar: "عطلة منتصف الفصل" }
+    milestone: break
+  - week: 9
+    title: { en: "The Bohr model (Ch. 4)", ar: "نموذج بور (الفصل 4)" }
+    topics:
+      en: [The Bohr model of the hydrogen atom, Successes and failures of the Bohr model, Characteristic X-ray spectra and atomic number]
+      ar: [نموذج بور لذرة الهيدروجين, نجاحات نموذج بور وإخفاقاته, الأطياف السينية المميزة والعدد الذري]
+    reading: Thornton & Rex Ch. 4
+    activity: { en: "Midterm exam (Ch. 1–3) · Homework 3", ar: "الاختبار الفصلي (الفصول 1–3) · الواجب 3" }
+    milestone: midterm
+  - week: 10
+    title: { en: "Wave properties of matter (Ch. 5)", ar: "الخصائص الموجية للمادة (الفصل 5)" }
+    topics:
+      en: [X-ray scattering, De Broglie waves, Electron scattering, Wave motion]
+      ar: [استطارة الأشعة السينية, موجات دي برولي, استطارة الإلكترونات, الحركة الموجية]
+    reading: Thornton & Rex Ch. 5
+    activity: { en: "Homework 4 · Quiz 4", ar: "الواجب 4 · الاختبار القصير 4" }
+  - week: 11
+    title: { en: "Quantum mechanics I (Ch. 5)", ar: "ميكانيكا الكم 1 (الفصل 5)" }
+    topics:
+      en: ["Waves or particles?", Uncertainty principle, "Probability, wave functions and the Copenhagen interpretation", Particle in a box]
+      ar: ["موجات أم جسيمات؟", مبدأ عدم التحديد, "الاحتمال والدوال الموجية وتفسير كوبنهاغن", الجسيم في صندوق]
+    reading: Thornton & Rex Ch. 5
+  - week: 12
+    title: { en: "Quantum mechanics II (Ch. 6)", ar: "ميكانيكا الكم 2 (الفصل 6)" }
+    topics:
+      en: [The Schrödinger wave equation, Expectation values, Infinite square-well potential]
+      ar: [معادلة شرودنغر الموجية, القيم المتوقعة, بئر الجهد اللانهائي]
+    reading: Thornton & Rex Ch. 6
+  - week: 13
+    title: { en: "Quantum mechanics II, continued (Ch. 6)", ar: "ميكانيكا الكم 2، تتمة (الفصل 6)" }
+    topics:
+      en: [Finite square-well potential, Simple harmonic oscillator, Barriers and tunneling]
+      ar: [بئر الجهد المحدود, المتذبذب التوافقي البسيط, الحواجز والنفق الكمومي]
+    reading: Thornton & Rex Ch. 6
+    activity: { en: "Homework 5 · Quiz 5", ar: "الواجب 5 · الاختبار القصير 5" }
+  - week: 14
+    title: { en: "Statistical physics (Ch. 9)", ar: "الفيزياء الإحصائية (الفصل 9)" }
+    topics:
+      en: [Historical overview, Maxwell velocity distribution, Equipartition theorem, Maxwell speed distribution, Classical and quantum statistics]
+      ar: [لمحة تاريخية, توزيع ماكسويل للسرعات المتجهة, مبرهنة التوزيع المتساوي للطاقة, توزيع ماكسويل للسرعات, الإحصاء الكلاسيكي والكمومي]
+    reading: Thornton & Rex Ch. 9
+    activity: { en: "Quiz 6", ar: "الاختبار القصير 6" }
+  - week: 15
+    title: { en: "The atomic nucleus (Ch. 12)", ar: "النواة الذرية (الفصل 12)" }
+    reading: Thornton & Rex Ch. 12
+  - week: 16
+    title: { en: "The atomic nucleus, continued, and review (Ch. 12)", ar: "النواة الذرية، تتمة، والمراجعة (الفصل 12)" }
+    reading: Thornton & Rex Ch. 12
+    milestone: review
+
+textbooks:
+  required:
+    - { authors: S. T. Thornton & A. Rex, title: Modern Physics for Scientists and Engineers, edition: 5th, publisher: Cengage }
+  recommended:
+    - { authors: R. A. Serway, title: Modern Physics }
+    - { authors: K. S. Krane, title: Modern Physics }
+    - { authors: A. Beiser, title: Concepts of Modern Physics }
+
+# Interactive solutions of the lecture's worked examples (same format as PHYS 193). Pages live in static/demos/phys229/week<NN>/,
+# built by the PHYS 229 project tools (build.py + pages_wNN.py). Chapter 1 has no textbook examples, so Week 1's five are composed.
+sims: []
+
+interactive:
+  - book: { en: "Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", ar: "ثورنتون وركس، «الفيزياء الحديثة للعلماء والمهندسين»، الطبعة 5" }
+    chapters:
+      - chapter: 1
+        week: 1
+        title: { en: "The Birth of Modern Physics", ar: "ولادة الفيزياء الحديثة" }
+        path: assets/demos/phys229/week01
+        index: assets/demos/phys229/week01/index.html
+        sections:
+          - section: "1.1"
+            title: { en: Classical Physics of the 1890s, ar: الفيزياء الكلاسيكية في تسعينيات القرن التاسع عشر }
+            examples:
+              - { num: "1.1", slide: 11, title: { en: "Using the First Law with the Book's Sign", ar: "تطبيق القانون الأول بإشارة الكتاب" } }
+          - section: "1.2"
+            title: { en: The Kinetic Theory of Gases, ar: النظرية الحركية للغازات }
+            examples:
+              - { num: "1.2", slide: 19, title: { en: "How Fast Is the Air in This Room?", ar: "ما سرعة الهواء في هذه القاعة؟" } }
+              - { num: "1.3", slide: 20, title: { en: Energy Stored in a Mole of Hydrogen, ar: الطاقة المخزّنة في مول من الهيدروجين } }
+          - section: "1.4"
+            title: { en: Conservation Laws and Fundamental Forces, ar: قوانين الحفظ والقوى الأساسية }
+            examples:
+              - { num: "1.4", slide: 36, title: { en: "How Much Stronger Is the Electric Force?", ar: "كم تفوق القوة الكهربائية قوة الجاذبية؟" } }
+          - section: "1.5"
+            title: { en: The Atomic Theory of Matter, ar: النظرية الذرية للمادة }
+            examples:
+              - { num: "1.5", slide: 44, title: { en: Weighing a Single Atom, ar: وزن ذرة واحدة } }
+
+materials: []
+exams: []
+
+sources: [PHYS 229 Course Master Syllabus (Spring 2027, docx)]
+notes: >
+  Transcribed from the Spring 2027 master syllabus (topics, CLOs, objectives, weights, textbooks). Left out on purpose: section/CRN,
+  rooms and times, instructor contact details, university policies, PLO and graduate-attribute tables, letter-grade table.
+  Prerequisite is written "PHY 115" in the syllabus. Week 8 = mid-semester break (7–11 March 2027); midterm in the week of 14 March 2027.

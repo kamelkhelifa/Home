@@ -1,0 +1,34 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 1.5 - Weighing a Single Atom", "Title"],
+
+Cell["PHYS 229 - Week 1 - Chapter 1 - Lecture slide 44 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Mass of one carbon atom (12 g/mol) and one H2 molecule (2 g/mol) from Avogadro's number; hydrogen and oxygen in 36 g of water (H:O = 1:8 by mass).", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["NA = 6.022*^23;
+particleMass[M_] := M/NA;   (* grams *)
+split[mw_] := {mw/9, 8 mw/9};", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ Column[{
+   BarChart[{split[mw]}, ChartLayout -> \"Stacked\", ChartLegends -> {\"hydrogen\", \"oxygen\"}, BarOrigin -> Left, Frame -> True, FrameLabel -> {None, \"mass (g)\"}, ImageSize -> 420],
+   Row[{\"H = \", NumberForm[split[mw][[1]], 4], \" g;  O = \", NumberForm[split[mw][[2]], 4], \" g;  molecules = \", NumberForm[mw/18 NA, 4]}],
+   Row[{\"one particle of \", sub, \": \", NumberForm[particleMass[sub /. {\"C\" -> 12, \"H2\" -> 2, \"H2O\" -> 18}], 4], \" g\"}]}],
+ {{mw, 36, \"water (g)\"}, 1, 100, 1, Appearance -> \"Labeled\"},
+ {{sub, \"C\", \"substance\"}, {\"C\", \"H2\", \"H2O\"}}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["{\"carbon atom (book 1.99e-23 g)\" -> particleMass[12], \"H2 molecule (book 3.32e-24 g)\" -> particleMass[2], \"36 g of water (book 4 g, 32 g)\" -> split[36],
+ \"by counting\" -> With[{N = 36/18 NA}, {2 N particleMass[1], N particleMass[16]}]}", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]
