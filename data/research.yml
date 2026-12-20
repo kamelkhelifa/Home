@@ -89,6 +89,10 @@ grants:
     when: 2014 – 2017
 
 talks:
+  - when: { en: Nov 2026, ar: نوفمبر 2026 }
+    title: "Can AI Be Trusted to Build a Physics Course? A Verification-First Case Study from PHYS 193 at Qatar University"
+    event: { en: "Third Annual Faculty Research Forum on AI and the Future of Education (College of Arts and Sciences × College of Education)", ar: "المنتدى البحثي السنوي الثالث لأعضاء هيئة التدريس حول الذكاء الاصطناعي ومستقبل التعليم (كلية الآداب والعلوم × كلية التربية)" }
+    place: { en: "Qatar University, Doha, Qatar", ar: "جامعة قطر، الدوحة، قطر" }
   - when: { en: Oct 2025, ar: أكتوبر 2025 }
     title: Precision calculations of clustering logarithms
     event: { en: International Conference on Physics and Its Applications in Sciences and Engineering (ICPAFSE), ar: المؤتمر الدولي للفيزياء وتطبيقاتها في العلوم والهندسة (ICPAFSE) }
