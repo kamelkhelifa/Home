@@ -4,7 +4,7 @@ Notebook[{
 
 Cell["Worked Example 2.1 - The Swimmer and the Ether Wind", "Title"],
 
-Cell["PHYS 229 - Week 1 - Chapter 1 - Lecture slide 18 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+Cell["PHYS 229 - Week 2 - Chapter 2 - Lecture slide 18 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
 
 Cell["Problem 4 (p. 80): current v1 = 0.350 m/s, swimmer v2 = 1.25 m/s in still water. Angle upstream to cross straight over: sin(theta) = v1/v2; crossing speed v = Sqrt[v2^2 - v1^2].", "Text"],
 

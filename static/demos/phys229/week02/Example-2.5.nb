@@ -4,7 +4,7 @@ Notebook[{
 
 Cell["Worked Example 2.5 - One Event, Two Sets of Coordinates", "Title"],
 
-Cell["PHYS 229 - Week 1 - Chapter 1 - Lecture slide 36 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+Cell["PHYS 229 - Week 2 - Chapter 2 - Lecture slide 36 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
 
 Cell["Problem 16 (p. 80): event in K' at x' = 2 m, y' = z' = 3.5 m, t' = 0; K' moves along x at 0.8c. Coordinates in K from the inverse Lorentz transformation (Eq. 2.18).", "Text"],
 

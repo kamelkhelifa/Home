@@ -1,0 +1,35 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 3.1 - A Rocket from New York to Los Angeles", "Title"],
+
+Cell["PHYS 229 - Week 3 - Chapter 2 - Lecture slide 11 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Problem 19 (p. 80): New York to Los Angeles, d = 5000 km. (a) Speed for a 1% length contraction, L/L0 = Sqrt[1 - beta^2] = 0.99 (Eq. 2.21). (b) Difference between the rocket clock and the ground clocks on arrival (Eq. 2.19).", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["c = 3.00*^8; d = 5.00*^6;
+beta[r_] := Sqrt[1 - r^2];          (* r = L/L0 *)
+dt[r_] := d/(beta[r] c);             (* ground trip time *)
+diff[r_] := dt[r] (1 - r);           (* dt - dt/gamma, with 1/gamma = r *)", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ Column[{
+   LogLogPlot[{beta[1 - s], 1000 diff[1 - s]}, {s, 10^-4, 0.5}, Frame -> True, FrameLabel -> {\"shortening 1 - L/L0\", \"beta  and  clock difference (ms)\"},
+    PlotLegends -> {\"beta\", \"difference (ms)\"}, GridLines -> {{sh}, None}, ImageSize -> 420],
+   Row[{\"beta = \", NumberForm[beta[1 - sh], 4], \";  v = \", NumberForm[beta[1 - sh] c, 3], \" m/s;  dt = \", NumberForm[dt[1 - sh], 4], \" s;  difference = \", NumberForm[diff[1 - sh], 3], \" s\"}]}],
+ {{sh, 0.01, \"shortening 1 - L/L0\"}, 0.0001, 0.5, Appearance -> \"Labeled\"}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["{\"beta (book 0.14)\" -> beta[0.99], \"v (book 4.2e7 m/s)\" -> beta[0.99] c, \"dt (book 0.12 s)\" -> dt[0.99], \"difference (book 1.2e-3 s)\" -> diff[0.99],
+ \"with beta rounded to 0.14\" -> With[{t = d/(0.14 c)}, {t, 0.01 t}],
+ \"rocket clock by Lorentz transformation\" -> With[{b = beta[0.99], g = 1/0.99}, {g (dt[0.99] - b d/c), dt[0.99]/g}]}", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

@@ -4,7 +4,7 @@ Notebook[{
 
 Cell["Worked Example 2.3 - Beta and Gamma for Six Moving Things", "Title"],
 
-Cell["PHYS 229 - Week 1 - Chapter 1 - Lecture slide 34 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+Cell["PHYS 229 - Week 2 - Chapter 2 - Lecture slide 34 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
 
 Cell["Problems 12 and 15 (p. 80): beta = v/c and gamma for a car (95 km/h), a jet (240 m/s), Mach 2.3 (sound 330 m/s), the space station (27,000 km/h), an electron (25 cm in 2 ns) and a proton (1e-14 m in 0.35e-22 s).", "Text"],
 

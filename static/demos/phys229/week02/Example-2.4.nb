@@ -4,7 +4,7 @@ Notebook[{
 
 Cell["Worked Example 2.4 - Making Two Events Simultaneous", "Title"],
 
-Cell["PHYS 229 - Week 1 - Chapter 1 - Lecture slide 35 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+Cell["PHYS 229 - Week 2 - Chapter 2 - Lecture slide 35 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
 
 Cell["Problem 13 (p. 80): Event 1 at x1 = a, t1 = 2a/c; Event 2 at x2 = 2a, t2 = 3a/(2c). Find the frame K' in which they are simultaneous. Units: a = 1, c = 1.", "Text"],
 

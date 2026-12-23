@@ -221,6 +221,32 @@ interactive:
               - { num: "2.3", slide: 34, title: { en: "β and γ for Six Moving Things", ar: "β و γ لستة أجسام متحركة" } }
               - { num: "2.4", slide: 35, title: { en: Making Two Events Simultaneous, ar: جعل حدثين متزامنين } }
               - { num: "2.5", slide: 36, title: { en: "One Event, Two Sets of Coordinates", ar: "حدث واحد ومجموعتان من الإحداثيات" } }
+      - chapter: 2
+        week: 3
+        title: { en: "Special Theory of Relativity (§2.5–2.10)", ar: "النظرية النسبية الخاصة (§2.5–2.10)" }
+        path: assets/demos/phys229/week03
+        index: assets/demos/phys229/week03/index.html
+        sections:
+          - section: "2.5"
+            title: { en: Time Dilation and Length Contraction, ar: تمدد الزمن وانكماش الطول }
+            examples:
+              - { num: "3.1", slide: 11, title: { en: A Rocket from New York to Los Angeles, ar: صاروخ من نيويورك إلى لوس أنجلوس } }
+          - section: "2.6"
+            title: { en: Addition of Velocities, ar: جمع السرعات }
+            examples:
+              - { num: "3.2", slide: 18, title: { en: Protons from a Receding Spaceship, ar: بروتونات من سفينة فضاء مبتعدة } }
+          - section: "2.7"
+            title: { en: Experimental Verification, ar: التحقق التجريبي }
+            examples:
+              - { num: "3.3", slide: 26, title: { en: The Muon Experiment on Maunakea, ar: تجربة الميونات على ماونا كيا } }
+          - section: "2.9"
+            title: { en: Spacetime, ar: الزمكان }
+            examples:
+              - { num: "3.4", slide: 38, title: { en: "Simultaneous Here, Not There", ar: "متزامنان هنا، لا هناك" } }
+          - section: "2.10"
+            title: { en: Doppler Effect, ar: ظاهرة دوبلر }
+            examples:
+              - { num: "3.5", slide: 45, title: { en: The Astronaut and the Red Light, ar: رائدة الفضاء والإشارة الحمراء } }
 
 materials: []
 exams: []
