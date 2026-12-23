@@ -230,18 +230,15 @@ long as that speed is below \(c\).</figcaption></figure>
 </ol>
 <p><strong>Answer.</strong> \(K'\) moves at \(c/2\) in the \(-x\) direction.</p>
 <p><strong>Key point.</strong> Simultaneity is relative (§2.3), and the Lorentz transformation tells you exactly which observer sees two events
-together: the one for whom \(v\,\Delta x/c^2\) cancels \(\Delta t\). Since \(|v|\lt c\), this needs \(|\Delta t|\lt|\Delta x|/c\).</p>
+together: the one for whom \(v\,\Delta x/c^2\) cancels \(\Delta t\).</p>
 </div></details>
 <details class="card fold whatif"><summary><span aria-hidden="true" class="fold-caret"></span><span class="fold-chip">Going further</span><span class="fold-title">Is there a frame where the two events happen at the same place?</span></summary><div class="fold-body">
 <p>The same place in \(K'\) means \(\Delta x'=\gamma(\Delta x-v\,\Delta t)=0\), so \(v=\Delta x/\Delta t=a/(-a/2c)=-2c\): faster than light,
-impossible. So no frame sees these two events at the same place (this is the next problem in the book, Problem 14). The two questions are complementary:
-a pair of events can be made simultaneous only if \(|c\,\Delta t|\lt|\Delta x|\), and made to happen at the same place only if \(|c\,\Delta t|\gt|\Delta x|\).
-Move Event 2’s time with the slider to cross from one case to the other.</p>
+impossible. So no frame sees these two events at the same place (this is the next problem in the book, Problem 14).</p>
 </div></details>
 <details class="card fold"><summary><span aria-hidden="true" class="fold-caret"></span><span class="fold-chip">Check</span><span class="fold-title">Check the numbers</span></summary><div class="fold-body">
 <p>Both events are transformed one at a time with Eq. (2.17) at the speed found, and their \(K'\) times compared. The quantity
-\((c\,\Delta t)^2-(\Delta x)^2\) must come out the same in \(K\) and \(K'\) for every speed (it is negative here: the events are too far apart in space
-for light to join them, which is why a simultaneous frame exists).</p>
+\((c\,\Delta t)^2-(\Delta x)^2\) must come out the same in \(K\) and \(K'\) for every speed.</p>
 <div class="scroll-x"><table class="t" id="tbl"></table></div>
 </div></details>
 </main>
@@ -822,7 +819,7 @@ D.acSource = (ctx, x0, y0, x1, y1, c, o = {}) => {
   const bx = D.el("div", { class: "btns" }); ctl.appendChild(bx);
   D.button(bx, "Book events", () => { st2.set(1.5); update(); }, true);
   D.button(bx, "Snap to the answer", () => { const b = need(); if (Math.abs(b) < 0.95) sb.set(b); update(); }, true);
-  const ro = D.readout(D.$("ro"), [["need", "needed v/c = cΔt/Δx"], ["g", "γ"], ["dt", "c Δt′ (units of a)"], ["kind", "events are"]]);
+  const ro = D.readout(D.$("ro"), [["need", "needed v/c = cΔt/Δx"], ["g", "γ"], ["dt", "c Δt′ (units of a)"]]);
   const vd = D.el("div", { class: "verdict" }); D.$("ro").appendChild(vd);
   const E1 = () => [1, 2], E2 = () => [2, st2.get()];
   const need = () => (E2()[1] - E1()[1]) / (E2()[0] - E1()[0]);
@@ -851,10 +848,9 @@ D.acSource = (ctx, x0, y0, x1, y1, c, o = {}) => {
   function update() {
     const b = sb.get(), nb = need(), d = lt(E2(), b)[1] - lt(E1(), b)[1], dx = 1, dt = st2.get() - 2;
     ro("need", Math.abs(nb) < 1 ? nb.toFixed(4) : `${nb.toFixed(2)} (impossible)`); ro("g", gam(b).toFixed(4)); ro("dt", d.toFixed(4));
-    ro("kind", Math.abs(dt) < dx ? "spacelike" : Math.abs(dt) > dx ? "timelike" : "lightlike");
     vd.className = "verdict " + (Math.abs(d) < 0.003 ? "ok" : "");
     vd.innerHTML = Math.abs(d) < 0.003 ? `Simultaneous in K′: K′ moves at ${Math.abs(b).toFixed(3)}c in the ${b < 0 ? "−x" : "+x"} direction.` :
-      Math.abs(nb) >= 1 ? `No frame can make these events simultaneous: it would need |v| = ${Math.abs(nb).toFixed(2)}c. Light could travel from one event to the other.` :
+      Math.abs(nb) >= 1 ? `No frame can make these events simultaneous: it would need |v| = ${Math.abs(nb).toFixed(2)}c, faster than light.` :
       `Not yet simultaneous in K′: Event ${d > 0 ? 1 : 2} happens first there. Move the slider toward v/c = ${nb.toFixed(3)}.`;
     const bb = Math.abs(nb) < 1 ? nb : b, [x1, t1] = lt(E1(), bb), [x2, t2] = lt(E2(), bb);
     const I = (dtv, dxv) => (dtv * dtv - dxv * dxv).toFixed(6);

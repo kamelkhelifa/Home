@@ -21,14 +21,13 @@ Cell["Interactive solution", "Section"],
 Cell["Manipulate[
  Column[{
    BarChart[{split[mw]}, ChartLayout -> \"Stacked\", ChartLegends -> {\"hydrogen\", \"oxygen\"}, BarOrigin -> Left, Frame -> True, FrameLabel -> {None, \"mass (g)\"}, ImageSize -> 420],
-   Row[{\"H = \", NumberForm[split[mw][[1]], 4], \" g;  O = \", NumberForm[split[mw][[2]], 4], \" g;  molecules = \", NumberForm[mw/18 NA, 4]}],
-   Row[{\"one particle of \", sub, \": \", NumberForm[particleMass[sub /. {\"C\" -> 12, \"H2\" -> 2, \"H2O\" -> 18}], 4], \" g\"}]}],
+   Row[{\"H = \", NumberForm[split[mw][[1]], 4], \" g;  O = \", NumberForm[split[mw][[2]], 4], \" g\"}],
+   Row[{\"one particle of \", sub, \": \", NumberForm[particleMass[sub /. {\"C\" -> 12, \"H2\" -> 2}], 4], \" g\"}]}],
  {{mw, 36, \"water (g)\"}, 1, 100, 1, Appearance -> \"Labeled\"},
- {{sub, \"C\", \"substance\"}, {\"C\", \"H2\", \"H2O\"}}, ControlPlacement -> Left]", "Input"],
+ {{sub, \"C\", \"substance\"}, {\"C\", \"H2\"}}, ControlPlacement -> Left]", "Input"],
 
 Cell["Check the numbers", "Section"],
 
-Cell["{\"carbon atom (book 1.99e-23 g)\" -> particleMass[12], \"H2 molecule (book 3.32e-24 g)\" -> particleMass[2], \"36 g of water (book 4 g, 32 g)\" -> split[36],
- \"by counting\" -> With[{N = 36/18 NA}, {2 N particleMass[1], N particleMass[16]}]}", "Input"]
+Cell["{\"carbon atom (book 1.99e-23 g)\" -> particleMass[12], \"H2 molecule (book 3.32e-24 g)\" -> particleMass[2], \"36 g of water (book 4 g, 32 g)\" -> split[36], \"H + O = 36 g\" -> Total[split[36]]}", "Input"]
 
 }, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

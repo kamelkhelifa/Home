@@ -199,7 +199,7 @@ details.card.fold.whatif { border-left: 4px solid #f0a35e; }
 <div class="fold-tools"><button type="button" class="btn ghost" data-fold="open">Unfold all</button><button type="button" class="btn ghost" data-fold="close">Fold all</button></div>
 <p class="lead">To cross a river straight over, a swimmer must aim upstream and loses speed doing so: \(v=\sqrt{v_2^2-v_1^2}\). Replace the swimmer by light
 and the river by the expected ether wind, and this is exactly the trip along the arm \(AD\) of the Michelson interferometer in §2.2. Change the current
-and watch the aim, the crossing speed and the crossing time respond.</p>
+and watch the aim and the crossing speed respond.</p>
 <details class="card fold problem" open><summary><span aria-hidden="true" class="fold-caret"></span><span class="fold-chip">Problem</span><span class="fold-title"></span></summary><div class="fold-body">
 <p>A swimmer wants to swim straight across a river whose current flows at \(v_1=0.350\ \mathrm{m/s}\). In still water the swimmer moves at
 \(v_2=1.25\ \mathrm{m/s}\). At what angle should the swimmer point upstream from the shore, and at what speed does the swimmer cross? This is exactly the
@@ -234,15 +234,15 @@ current \(\vec v_1\) along the shore must be cancelled by the upstream component
 \(\sqrt{c^2-v^2}\), which is where \(t_2\) in §2.2 comes from.</p>
 </div></details>
 <details class="card fold whatif"><summary><span aria-hidden="true" class="fold-caret"></span><span class="fold-chip">Going further</span><span class="fold-title">Across and back, or upstream and back: which trip is faster?</span></summary><div class="fold-body">
-<p>Take a river 50 m wide and a buoy 50 m upstream. Across and back takes \(2(50)/1.20=83.3\ \mathrm{s}\). Upstream and back takes
-\(50/(1.25-0.35)+50/(1.25+0.35)=55.6+31.3=86.8\ \mathrm{s}\): longer, even though the distances are equal. This is the whole idea of §2.2: the arm
-along the ether wind should take longer than the arm across it, by the factor \(1/\sqrt{1-v^2/c^2}\). The table below checks it for your settings;
-Michelson and Morley looked for this difference with light and found none.</p>
+<p>This is the comparison of §2.2. Over the same distance \(\ell\), across and back takes \(2\ell/\sqrt{v_2^2-v_1^2}\), while upstream
+and back takes \(\ell/(v_2-v_1)+\ell/(v_2+v_1)=2\ell v_2/(v_2^2-v_1^2)\): longer, by the factor \(1/\sqrt{1-v_1^2/v_2^2}\). With \(v_2\to c\) and
+\(v_1\to v\) these are the times \(t_2\) and \(t_1\) of the two arms of the interferometer. The last row of the table checks the factor for your
+settings; Michelson and Morley looked for this difference with light and found none.</p>
 </div></details>
 <details class="card fold"><summary><span aria-hidden="true" class="fold-caret"></span><span class="fold-chip">Check</span><span class="fold-title">Check the numbers</span></summary><div class="fold-body">
 <p>The crossing is checked three ways: Pythagoras, \(v=\sqrt{v_2^2-v_1^2}\); components, \(v_2\cos\theta\) across and
-\(v_2\sin\theta-v_1\) along the shore (must be 0); and a step-by-step simulation of the swim (1 ms steps), which must end straight across. The last rows
-compare the two round trips of 50 m.</p>
+\(v_2\sin\theta-v_1\) along the shore (must be 0); and a step-by-step simulation of the swim (1 ms steps), which must end straight across. The last row
+compares the two round trips of §2.2 over the same distance.</p>
 <div class="scroll-x"><table class="t" id="tbl"></table></div>
 </div></details>
 </main>
@@ -801,7 +801,7 @@ D.acSource = (ctx, x0, y0, x1, y1, c, o = {}) => {
   const bx = D.el("div", { class: "btns" }); ctl.appendChild(bx);
   D.button(bx, "Book values", () => { s1.set(0.35); s2.set(1.25); naive.set(false); update(); }, true);
   D.button(bx, "Restart swim", () => { p = 0; }, true);
-  const ro = D.readout(D.$("ro"), [["th", "θ from straight across"], ["sh", "angle from the shore"], ["v", "speed across v"], ["t", "time for 50 m"]]);
+  const ro = D.readout(D.$("ro"), [["th", "θ from straight across"], ["sh", "angle from the shore"], ["v", "speed across v"]]);
   const vd = D.el("div", { class: "verdict" }); D.$("ro").appendChild(vd);
   const Wd = 50; let p = 0;
   const S = () => { const v1 = s1.get(), v2 = s2.get(), ok = v1 < v2 && !naive.get();
@@ -849,14 +849,14 @@ D.acSource = (ctx, x0, y0, x1, y1, c, o = {}) => {
   function update() {
     const s = S();
     if (naive.get()) {
-      ro("th", "0° (aims across)"); ro("sh", "90°"); ro("v", `${s.v2.toFixed(3)} m/s across`); ro("t", `${(Wd / s.v2).toFixed(1)} s`);
-      vd.className = "verdict bad"; vd.innerHTML = `Aiming straight across, the swimmer is carried ${(s.v1 * Wd / s.v2).toFixed(1)} m downstream on a 50 m crossing.`;
+      ro("th", "0° (aims across)"); ro("sh", "90°"); ro("v", `${s.v2.toFixed(3)} m/s across`);
+      vd.className = "verdict bad"; vd.innerHTML = `Aiming straight across, the swimmer is carried downstream a distance ${(s.v1 / s.v2).toFixed(2)} times the width of the river.`;
     } else if (s.v1 >= s.v2) {
-      ["th", "sh", "v", "t"].forEach(k => ro(k, "—"));
+      ["th", "sh", "v"].forEach(k => ro(k, "—"));
       vd.className = "verdict bad"; vd.innerHTML = "The current is at least as fast as the swimmer: no aim takes the swimmer straight across.";
     } else {
       const th = s.th * 180 / Math.PI;
-      ro("th", `${th.toFixed(2)}°`); ro("sh", `${(90 - th).toFixed(2)}° upstream`); ro("v", `${s.vy.toFixed(3)} m/s`); ro("t", `${(Wd / s.vy).toFixed(1)} s`);
+      ro("th", `${th.toFixed(2)}°`); ro("sh", `${(90 - th).toFixed(2)}° upstream`); ro("v", `${s.vy.toFixed(3)} m/s`);
       vd.className = "verdict ok"; vd.innerHTML = `The swimmer crosses at ${(100 * s.vy / s.v2).toFixed(1)}% of the still-water speed.`;
     }
     const rows = [];
@@ -867,9 +867,7 @@ D.acSource = (ctx, x0, y0, x1, y1, c, o = {}) => {
       rows.push(["speed across, √(v₂² − v₁²)", `${Math.sqrt(v2 * v2 - v1 * v1).toFixed(5)} m/s`]);
       rows.push(["speed across, v₂ cos θ", `${(v2 * Math.cos(th)).toFixed(5)} m/s`]);
       rows.push(["along the shore, v₂ sin θ − v₁", `${(v2 * Math.sin(th) - v1).toExponential(1)} m/s`]);
-      rows.push(["simulated drift after 50 m", `${x.toExponential(1)} m`]);
-      rows.push(["across and back, 2 × 50 m", `${(2 * Wd / Math.sqrt(v2 * v2 - v1 * v1)).toFixed(2)} s`]);
-      rows.push(["upstream and back, 2 × 50 m", `${(Wd / (v2 - v1) + Wd / (v2 + v1)).toFixed(2)} s`]);
+      rows.push(["simulated drift on crossing, as a fraction of the width", `${(x / Wd).toExponential(1)}`]);
       rows.push(["ratio (up and back)/(across and back) = 1/√(1 − v₁²/v₂²)", `${((Wd / (v2 - v1) + Wd / (v2 + v1)) / (2 * Wd / Math.sqrt(v2 * v2 - v1 * v1))).toFixed(5)} vs ${(1 / Math.sqrt(1 - v1 * v1 / v2 / v2)).toFixed(5)}`]);
     } else rows.push(["v₁ ≥ v₂", "no straight-across solution"]);
     D.$("tbl").innerHTML = `<tr><th>quantity</th><th>value</th></tr>` + rows.map(r => `<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join("");

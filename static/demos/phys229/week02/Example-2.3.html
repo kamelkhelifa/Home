@@ -236,11 +236,6 @@ particles, not of vehicles.</p>
 <p class="note">Rounding: the slide rounds β before squaring. With the unrounded values, (c) gives \(\beta=2.53\times10^{-6}\) and
 \(\gamma-1=3.2\times10^{-12}\), and (f) gives \(\beta=0.952\) and \(\gamma=3.28\); the table in “Check the numbers” shows both.</p>
 </div></details>
-<details class="card fold whatif"><summary><span aria-hidden="true" class="fold-caret"></span><span class="fold-chip">Going further</span><span class="fold-title">How fast for γ = 2, or for a 1% effect?</span></summary><div class="fold-body">
-<p>Invert \(\gamma=1/\sqrt{1-\beta^2}\): \(\beta=\sqrt{1-1/\gamma^2}\). A 1% effect, \(\gamma=1.01\), needs \(\beta=0.140\), about
-42,000 km/s. Doubling, \(\gamma=2\), needs \(\beta=\sqrt3/2=0.866\). Type a speed into the slider or use the buttons to find these. Notice how
-unforgiving the curve is near the top: from \(\beta=0.95\) to \(0.99\) the factor more than doubles, from 3.2 to 7.1.</p>
-</div></details>
 <details class="card fold"><summary><span aria-hidden="true" class="fold-caret"></span><span class="fold-chip">Check</span><span class="fold-title">Check the numbers</span></summary><div class="fold-body">
 <p>For each object: \(\beta\) from the given data with \(c=3.00\times10^8\ \mathrm{m/s}\); \(\gamma-1\) computed exactly (in a form that does
 not lose digits when \(\beta\) is tiny, \(\gamma-1=\beta^2/[\sqrt{1-\beta^2}(1+\sqrt{1-\beta^2})]\)); the binomial approximation \(\beta^2/2\); and the
@@ -802,9 +797,6 @@ D.acSource = (ctx, x0, y0, x1, y1, c, o = {}) => {
   const sb = D.slider(ctl, { label: "your speed β = v/c", min: 1e-8, max: 0.999, log: true, value: 0.42, fmt: v => v < 1e-3 ? D.fmt(v, 2) : v.toFixed(4), onInput: update });
   const bx = D.el("div", { class: "btns" }); ctl.appendChild(bx);
   OBJ.forEach(([n, v]) => D.button(bx, n.split(",")[0].replace(/^\((.)\)\s*/, "($1) "), () => { sb.set(v / c0); update(); }, true));
-  const bx2 = D.el("div", { class: "btns" }); ctl.appendChild(bx2);
-  D.button(bx2, "γ = 1.01", () => { sb.set(Math.sqrt(1 - 1 / 1.01 ** 2)); update(); }, true);
-  D.button(bx2, "γ = 2", () => { sb.set(Math.sqrt(3) / 2); update(); }, true);
   const ro = D.readout(D.$("ro"), [["v", "speed v"], ["b", "β"], ["g", "γ"], ["gm1", "γ − 1"], ["bin", "β²/2"]]);
   const gm1 = b => { const s = Math.sqrt(1 - b * b); return b * b / (s * (1 + s)); };
 

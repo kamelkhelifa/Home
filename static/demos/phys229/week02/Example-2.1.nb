@@ -29,6 +29,6 @@ Cell["Manipulate[
 Cell["Check the numbers", "Section"],
 
 Cell["{\"theta (book 16.3 deg)\" -> theta[0.35, 1.25], \"from the shore (book 73.7 deg)\" -> 90 - theta[0.35, 1.25], \"v (book 1.20 m/s)\" -> vAcross[0.35, 1.25],
- \"across and back vs up and back, 50 m (s)\" -> {100/vAcross[0.35, 1.25], 50/(1.25 - 0.35) + 50/(1.25 + 0.35)}}", "Input"]
+ \"(up and back)/(across and back)\" -> (1/(1.25 - 0.35) + 1/(1.25 + 0.35))/(2/vAcross[0.35, 1.25])}", "Input"]
 
 }, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

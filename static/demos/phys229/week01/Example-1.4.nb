@@ -13,19 +13,18 @@ Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web
 Cell["Definitions - evaluate first", "Section"],
 
 Cell["e = 1.602*^-19; mp = 1.673*^-27; me = 9.109*^-31; G = 6.674*^-11; eps0 = 8.854*^-12;
-pairs = <|\"proton-proton\" -> {e, e, mp, mp}, \"electron-electron\" -> {-e, -e, me, me}, \"electron-proton\" -> {-e, e, me, mp}|>;
+pairs = <|\"proton-proton\" -> {e, e, mp, mp}|>;
 fC[{q1_, q2_, m1_, m2_}, r_] := Abs[q1 q2]/(4 Pi eps0 r^2);
 fG[{q1_, q2_, m1_, m2_}, r_] := G m1 m2/r^2;", "Input"],
 
 Cell["Interactive solution", "Section"],
 
 Cell["Manipulate[
- With[{p = pairs[pair], r = 10^lr},
+ With[{p = pairs[\"proton-proton\"], r = 10^lr},
   Column[{
     LogLogPlot[{fC[p, rr], fG[p, rr]}, {rr, 10^-15, 1}, Frame -> True, FrameLabel -> {\"r (m)\", \"force (N)\"},
      PlotLegends -> {\"Coulomb\", \"gravitational\"}, GridLines -> {{r}, None}, ImageSize -> 420],
     Row[{\"FC = \", NumberForm[fC[p, r], 3], \" N;  Fg = \", NumberForm[fG[p, r], 3], \" N;  FC/Fg = \", NumberForm[fC[p, r]/fG[p, r], 4]}]}]],
- {{pair, \"proton-proton\", \"pair\"}, Keys[pairs]},
  {{lr, -15, \"log10 r (m)\"}, -15, 0, Appearance -> \"Labeled\"}, ControlPlacement -> Left]", "Input"],
 
 Cell["Check the numbers", "Section"],
