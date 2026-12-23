@@ -1,0 +1,37 @@
+[
+ {
+  "num": "2.1",
+  "slide": 18,
+  "title": "The Swimmer and the Ether Wind",
+  "section": "\u00a72.2 \u00b7 The Michelson\u2013Morley experiment",
+  "short": "Crossing a current: v = \u221a(v\u2082\u00b2 \u2212 v\u2081\u00b2), the geometry of arm AD (Problem 4)"
+ },
+ {
+  "num": "2.2",
+  "slide": 19,
+  "title": "An Upper Limit on the Ether Wind",
+  "section": "\u00a72.2 \u00b7 The Michelson\u2013Morley experiment",
+  "short": "From a 0.005-fringe limit to v \u2264 3.5 km/s (Problem 6)"
+ },
+ {
+  "num": "2.3",
+  "slide": 34,
+  "title": "Beta and Gamma for Six Moving Things",
+  "section": "\u00a72.4 \u00b7 The Lorentz transformation",
+  "short": "\u03b2 = v/c and \u03b3 from a car to a proton; when relativity matters (Problems 12 and 15)"
+ },
+ {
+  "num": "2.4",
+  "slide": 35,
+  "title": "Making Two Events Simultaneous",
+  "section": "\u00a72.4 \u00b7 The Lorentz transformation",
+  "short": "Find the frame K\u2032 where \u0394t\u2032 = 0: v = c\u00b2\u0394t/\u0394x = \u2212c/2 (Problem 13)"
+ },
+ {
+  "num": "2.5",
+  "slide": 36,
+  "title": "One Event, Two Sets of Coordinates",
+  "section": "\u00a72.4 \u00b7 The Lorentz transformation",
+  "short": "Inverse Lorentz transformation at 0.8c: (3.33 m, 3.5 m, 3.5 m, 8.9 ns) (Problem 16)"
+ }
+]

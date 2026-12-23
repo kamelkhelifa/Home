@@ -1,0 +1,34 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 2.1 - The Swimmer and the Ether Wind", "Title"],
+
+Cell["PHYS 229 - Week 1 - Chapter 1 - Lecture slide 18 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Problem 4 (p. 80): current v1 = 0.350 m/s, swimmer v2 = 1.25 m/s in still water. Angle upstream to cross straight over: sin(theta) = v1/v2; crossing speed v = Sqrt[v2^2 - v1^2].", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["theta[v1_, v2_] := ArcSin[v1/v2]/Degree;   (* from the straight-across direction *)
+vAcross[v1_, v2_] := Sqrt[v2^2 - v1^2];", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ Column[{
+   Graphics[{Arrowheads[0.04], RGBColor[0.79, 0.47, 0.18], Thick, Arrow[{{0, 0}, {-v1, Sqrt[v2^2 - v1^2]}}],
+     RGBColor[0.16, 0.36, 0.66], Arrow[{{-v1, Sqrt[v2^2 - v1^2]}, {0, Sqrt[v2^2 - v1^2]}}],
+     RGBColor[0.07, 0.24, 0.21], Arrow[{{0, 0}, {0, Sqrt[v2^2 - v1^2]}}]}, PlotRange -> {{-2, 1}, {-0.1, 2.1}}, Frame -> True, ImageSize -> 300],
+   Row[{\"theta = \", NumberForm[theta[v1, v2], 4], \" deg from straight across;  v = \", NumberForm[vAcross[v1, v2], 4], \" m/s\"}]}],
+ {{v1, 0.35, \"current v1 (m/s)\"}, 0, 1.2, 0.01, Appearance -> \"Labeled\"},
+ {{v2, 1.25, \"swimmer v2 (m/s)\"}, 1.25, 2, 0.01, Appearance -> \"Labeled\"}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["{\"theta (book 16.3 deg)\" -> theta[0.35, 1.25], \"from the shore (book 73.7 deg)\" -> 90 - theta[0.35, 1.25], \"v (book 1.20 m/s)\" -> vAcross[0.35, 1.25],
+ \"across and back vs up and back, 50 m (s)\" -> {100/vAcross[0.35, 1.25], 50/(1.25 - 0.35) + 50/(1.25 + 0.35)}}", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]
