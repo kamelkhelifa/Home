@@ -1,0 +1,31 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 4.2 - How Fast Is an Electron with K = E₀?", "Title"],
+
+Cell["PHYS 229 - Week 4 - Chapter 2 - Lecture slide 22 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Problem 71 (p. 83): speed of an electron when K = 0.1, 1 and 10 times its rest energy. K = (gamma - 1) E0 (Eq. 2.58).", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["E0 = 0.511;   (* MeV *)
+betaK[k_] := Sqrt[1 - 1/(1 + k)^2];    (* k = K/E0 *)", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ Column[{
+   LogLinearPlot[{betaK[kk], Sqrt[2 kk]}, {kk, 0.001, 100}, Frame -> True, FrameLabel -> {\"K/E0\", \"beta\"}, PlotStyle -> {Thick, Dashed},
+    PlotLegends -> {\"relativistic\", \"Newton\"}, PlotRange -> {0, 1.5}, GridLines -> {{k}, {1}}, ImageSize -> 420],
+   Row[{\"gamma = \", NumberForm[1 + k, 4], \";  beta = \", NumberForm[betaK[k], 4], \";  K = \", NumberForm[k E0, 4], \" MeV for an electron\"}]}],
+ {{k, 0.1, \"K/E0\"}, 0.001, 100, Appearance -> \"Labeled\"}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["{\"(a) (book 0.417c)\" -> betaK[0.1], \"(b) (book 0.866c)\" -> betaK[1], \"(c) (book 0.996c)\" -> betaK[10]}", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

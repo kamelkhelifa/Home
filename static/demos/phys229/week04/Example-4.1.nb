@@ -1,0 +1,34 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 4.1 - One Per Cent More Momentum", "Title"],
+
+Cell["PHYS 229 - Week 4 - Chapter 2 - Lecture slide 10 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Problem 60 (p. 82): a particle at 0.5c. Speed at which its momentum p = gamma m u (Eq. 2.48) increases by 1%, 10% and 100%.", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["bg[b_] := b/Sqrt[1 - b^2];            (* p/(m c) *)
+betaFor[x_] := x/Sqrt[1 + x^2];", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ With[{x = (1 + inc/100) bg[b0]},
+  Column[{
+    Plot[{bg[b], b}, {b, 0, 0.99}, Frame -> True, FrameLabel -> {\"beta\", \"p/(m c)\"}, PlotStyle -> {Thick, Dashed}, PlotLegends -> {\"gamma beta\", \"Newton\"},
+     PlotRange -> {0, 4}, GridLines -> {{b0, betaFor[x]}, {bg[b0], x}}, ImageSize -> 420],
+    Row[{\"final speed: \", NumberForm[betaFor[x], 4], \" c\"}]}]],
+ {{b0, 0.5, \"starting beta\"}, 0.05, 0.95, 0.01, Appearance -> \"Labeled\"},
+ {{inc, 1, \"increase (%)\"}, 1, 300, 1, Appearance -> \"Labeled\"}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["{\"(a) (book 0.504c)\" -> betaFor[1.01 bg[0.5]], \"(b) (book 0.536c)\" -> betaFor[1.10 bg[0.5]], \"(c) (book 0.756c)\" -> betaFor[2 bg[0.5]],
+ \"numerical (c)\" -> (b /. FindRoot[bg[b] == 2 bg[0.5], {b, 0.7}])}", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

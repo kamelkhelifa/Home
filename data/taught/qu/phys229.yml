@@ -247,6 +247,26 @@ interactive:
             title: { en: Doppler Effect, ar: ظاهرة دوبلر }
             examples:
               - { num: "3.5", slide: 45, title: { en: The Astronaut and the Red Light, ar: رائدة الفضاء والإشارة الحمراء } }
+      - chapter: 2
+        week: 4
+        title: { en: "Special Theory of Relativity (§2.11–2.14)", ar: "النظرية النسبية الخاصة (§2.11–2.14)" }
+        path: assets/demos/phys229/week04
+        index: assets/demos/phys229/week04/index.html
+        sections:
+          - section: "2.11"
+            title: { en: Relativistic Momentum, ar: الزخم النسبي }
+            examples:
+              - { num: "4.1", slide: 10, title: { en: One Per Cent More Momentum, ar: زخم أكبر بواحد في المئة } }
+              - { num: "4.3", slide: 23, title: { en: Protons in the Bevatron, ar: البروتونات في البيفاترون } }
+          - section: "2.12"
+            title: { en: Relativistic Energy, ar: الطاقة النسبية }
+            examples:
+              - { num: "4.2", slide: 22, title: { en: "How Fast Is an Electron with K = E₀?", ar: "ما سرعة إلكترون طاقته الحركية K = E₀؟" } }
+          - section: "2.13"
+            title: { en: Computations in Modern Physics, ar: الحسابات في الفيزياء الحديثة }
+            examples:
+              - { num: "4.4", slide: 31, title: { en: A 200-MeV Muon, ar: ميون طاقته 200 MeV } }
+              - { num: "4.5", slide: 32, title: { en: Energy Released When a Neutron Decays, ar: الطاقة المنطلقة عند اضمحلال النيوترون } }
 
 materials: []
 exams: []
