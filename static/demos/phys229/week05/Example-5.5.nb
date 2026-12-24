@@ -1,0 +1,33 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 5.5 - How Much Does a Human Body Radiate?", "Title"],
+
+Cell["PHYS 229 - Week 5 - Chapter 3 - Lecture slide 35 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Problem 20 (p. 125): human body at 310 K. (a) Peak wavelength, Wien's law (Eq. 3.14); (b) power radiated from a cylinder 175 cm high, radius 13 cm, Stefan-Boltzmann law (Eq. 3.16); (c) one day's radiation against a 2000-kcal diet.", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["sigma = 5.67*^-8; wien = 2.898*^-3;
+area[r_, h_] := 2 Pi r (r + h);
+power[t_, r_, h_] := sigma t^4 area[r, h];", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ Column[{
+   Row[{\"lambda_max = \", NumberForm[wien/(tc + 273) 10^6, 4], \" micrometres;  P = \", NumberForm[power[tc + 273, r, h], 4], \" W;  per day = \", NumberForm[power[tc + 273, r, h] 86400, 3], \" J  (diet 8.37e6 J)\"}]}],
+ {{tc, 37, \"T (deg C)\"}, 30, 42, 0.1, Appearance -> \"Labeled\"},
+ {{h, 1.75, \"height (m)\"}, 1.2, 2.1, 0.01, Appearance -> \"Labeled\"},
+ {{r, 0.13, \"radius (m)\"}, 0.08, 0.2, 0.005, Appearance -> \"Labeled\"}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["{\"lambda_max (book 9.35e-6 m)\" -> wien/310, \"R (book 524 W/m^2)\" -> sigma 310^4, \"area (book 1.54 m^2)\" -> area[0.13, 1.75], \"P\" -> power[310, 0.13, 1.75],
+ \"per day\" -> 86400 power[310, 0.13, 1.75], \"diet (book 8.37e6 J)\" -> 2000 4186}", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

@@ -1,0 +1,26 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 5.3 - A Proton and a Neutron from Quarks", "Title"],
+
+Cell["PHYS 229 - Week 5 - Chapter 3 - Lecture slide 22 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Problem 16 (p. 125): quarks have charges +-e/3 and +-2e/3. Which combinations of three quarks give the charge of a proton (+e) and of a neutron (0)?", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["q = {2/3, 1/3, -1/3, -2/3};
+combos = DeleteDuplicates[Sort /@ Tuples[q, 3]];", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[Row[{\"total charge = \", a + b + d, \" e\"}], {{a, 2/3, \"quark 1\"}, q}, {{b, 2/3, \"quark 2\"}, q}, {{d, -1/3, \"quark 3\"}, q}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["{\"total +e\" -> Select[combos, Total[#] == 1 &], \"total 0\" -> Select[combos, Total[#] == 0 &]}", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]
