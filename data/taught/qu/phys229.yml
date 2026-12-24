@@ -267,6 +267,29 @@ interactive:
             examples:
               - { num: "4.4", slide: 31, title: { en: A 200-MeV Muon, ar: ميون طاقته 200 MeV } }
               - { num: "4.5", slide: 32, title: { en: Energy Released When a Neutron Decays, ar: الطاقة المنطلقة عند اضمحلال النيوترون } }
+      - chapter: 3
+        week: 5
+        title: { en: "The Experimental Basis of Quantum Physics (§3.1–3.5)", ar: "الأساس التجريبي لفيزياء الكم (§3.1–3.5)" }
+        path: assets/demos/phys229/week05
+        index: assets/demos/phys229/week05/index.html
+        sections:
+          - section: "3.1"
+            title: { en: Discovery of the X Ray and the Electron, ar: اكتشاف الأشعة السينية والإلكترون }
+            examples:
+              - { num: "5.1", slide: 9, title: { en: A Magnet in Thomson’s Apparatus, ar: مغناطيس في جهاز طومسون } }
+          - section: "3.2"
+            title: { en: Determination of Electron Charge, ar: تعيين شحنة الإلكترون }
+            examples:
+              - { num: "5.2", slide: 16, title: { en: An Oil Drop from Its Terminal Velocity, ar: قطرة زيت من سرعتها الحدية } }
+          - section: "3.4"
+            title: { en: Quantization, ar: التكميم }
+            examples:
+              - { num: "5.3", slide: 22, title: { en: A Proton and a Neutron from Quarks, ar: بروتون ونيوترون من الكواركات } }
+          - section: "3.5"
+            title: { en: Blackbody Radiation, ar: إشعاع الجسم الأسود }
+            examples:
+              - { num: "5.4", slide: 34, title: { en: Raising the Temperature of a Blackbody, ar: رفع درجة حرارة جسم أسود } }
+              - { num: "5.5", slide: 35, title: { en: "How Much Does a Human Body Radiate?", ar: "كم يشعّ جسم الإنسان؟" } }
 
 materials: []
 exams: []
