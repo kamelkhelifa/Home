@@ -1,0 +1,33 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 2.3 - Beta and Gamma for Six Moving Things", "Title"],
+
+Cell["PHYS 229 - Week 2 - Chapter 2 - Lecture slide 34 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Problems 12 and 15 (p. 80): beta = v/c and gamma for a car (95 km/h), a jet (240 m/s), Mach 2.3 (sound 330 m/s), the space station (27,000 km/h), an electron (25 cm in 2 ns) and a proton (1e-14 m in 0.35e-22 s).", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["c = 3.00*^8;
+objects = {{\"car\", 95/3.6}, {\"jet\", 240}, {\"Mach 2.3\", 2.3*330}, {\"space station\", 27000/3.6}, {\"electron\", 0.25/2*^-9}, {\"proton\", 1*^-14/0.35*^-22}};
+gamma[b_] := 1/Sqrt[1 - b^2];", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ Column[{
+   Plot[gamma[b], {b, 0, 0.995}, Frame -> True, FrameLabel -> {\"beta = v/c\", \"gamma\"}, PlotRange -> {0, 10},
+    Epilog -> {Red, PointSize[0.02], Point[{beta, gamma[beta]}]}, ImageSize -> 420],
+   Row[{\"beta = \", beta, \";  gamma = \", NumberForm[gamma[beta], 5], \";  gamma - 1 = \", ScientificForm[N[gamma[SetPrecision[beta, 40]] - 1, 4], 4]}]}],
+ {{beta, 0.42, \"beta\"}, 0, 0.995, 0.001, Appearance -> \"Labeled\"}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["TableForm[{#[[1]], N[#[[2]]/c], N[gamma[SetPrecision[#[[2]]/c, 40]] - 1, 3], N[(#[[2]]/c)^2/2, 3]} & /@ objects,
+ TableHeadings -> {None, {\"object\", \"beta\", \"gamma - 1 (exact)\", \"beta^2/2\"}}]", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

@@ -1,0 +1,36 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 2.4 - Making Two Events Simultaneous", "Title"],
+
+Cell["PHYS 229 - Week 2 - Chapter 2 - Lecture slide 35 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Problem 13 (p. 80): Event 1 at x1 = a, t1 = 2a/c; Event 2 at x2 = 2a, t2 = 3a/(2c). Find the frame K' in which they are simultaneous. Units: a = 1, c = 1.", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["(* units a = 1, c = 1 *)
+g[b_] := 1/Sqrt[1 - b^2];
+lt[{x_, t_}, b_] := {g[b] (x - b t), g[b] (t - b x)};   (* Eq. (2.17), returns {x', ct'} *)
+e1 = {1, 2}; e2 = {2, 3/2};", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ Column[{
+   Graphics[{Gray, Dashed, Line[{{-3, -3}, {3, 3}}], Line[{{-3, 3}, {3, -3}}], Dashing[{}],
+     Black, Arrow[{{-3, 0}, {3, 0}}], Arrow[{{0, -3}, {0, 3}}],
+     RGBColor[0.07, 0.24, 0.21], Thick, Line[{{-3, -3 b}, {3, 3 b}}], Line[{{-3 b, -3}, {3 b, 3}}],
+     Red, PointSize[0.03], Point[{e1, e2}]}, PlotRange -> {{-3, 3}, {-1, 3}}, Frame -> True, FrameLabel -> {\"x / a\", \"ct / a\"}, ImageSize -> 380],
+   Row[{\"c Delta t' = \", NumberForm[N[lt[e2, b][[2]] - lt[e1, b][[2]]], 4], \" a\"}]}],
+ {{b, -0.5, \"v/c\"}, -0.95, 0.95, 0.01, Appearance -> \"Labeled\"}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["{\"v/c (book -1/2)\" -> Solve[g[b] ((3/2 - 2) - b (2 - 1)) == 0, b], \"t' of both events at v = -c/2\" -> {lt[e1, -1/2][[2]], lt[e2, -1/2][[2]]},
+ \"same place would need v/c =\" -> (2 - 1)/(3/2 - 2)}", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

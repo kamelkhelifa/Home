@@ -1,0 +1,37 @@
+[
+ {
+  "num": "4.1",
+  "slide": 10,
+  "title": "One Per Cent More Momentum",
+  "section": "\u00a72.11 \u00b7 Relativistic momentum",
+  "short": "From 0.5c, 1%, 10% and 100% more momentum need 0.504c, 0.536c and 0.756c (Problem 60)"
+ },
+ {
+  "num": "4.2",
+  "slide": 22,
+  "title": "How Fast Is an Electron with K = E\u2080?",
+  "section": "\u00a72.12 \u00b7 Relativistic energy",
+  "short": "K = 0.1, 1 and 10 rest energies: 0.417c, 0.866c and 0.996c (Problem 71)"
+ },
+ {
+  "num": "4.3",
+  "slide": 23,
+  "title": "Protons in the Bevatron",
+  "section": "\u00a72.11 \u00b7 Relativistic momentum",
+  "short": "6.3 GeV protons on a 15.2 m circle: p = 7177 MeV/c, B = p/qr = 1.57 T (Problem 61)"
+ },
+ {
+  "num": "4.4",
+  "slide": 31,
+  "title": "A 200-MeV Muon",
+  "section": "\u00a72.13 \u00b7 Computations in modern physics",
+  "short": "K = 200 MeV, m = 106 MeV/c\u00b2: E = 306 MeV, p = 287 MeV/c, v = 0.938c (Problem 83)"
+ },
+ {
+  "num": "4.5",
+  "slide": 32,
+  "title": "Energy Released When a Neutron Decays",
+  "section": "\u00a72.13 \u00b7 Computations in modern physics",
+  "short": "n \u2192 p + e: the missing 0.000840 u is 0.782 MeV of kinetic energy (Problem 80)"
+ }
+]

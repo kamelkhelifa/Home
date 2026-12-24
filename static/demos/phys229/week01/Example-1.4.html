@@ -184,6 +184,7 @@ table.t td, .readout span, .ctl output { font-variant-numeric: tabular-nums lini
 details.card.fold.problem { border-left-color: var(--accent); }
 details.card.fold.whatif { border-left: 4px solid #f0a35e; }
 .steps > li::before { background: #f0a35e; color: #123d35; }
+.readout b, table.t th { text-transform: none; letter-spacing: .03em; }   /* keep β, γ lower case */
 .legend-note { font-size: .82rem; color: var(--muted); }
 </style>
 <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
@@ -233,9 +234,7 @@ negligible.</p>
 </div></details>
 <details class="card fold whatif"><summary><span aria-hidden="true" class="fold-caret"></span><span class="fold-chip">Going further</span><span class="fold-title">How heavy would two protons have to be for gravity to win?</span></summary><div class="fold-body">
 <p>Gravity would balance the electric repulsion if \(Gm^2=e^2/4\pi\varepsilon_0\), that is \(m=e/\sqrt{4\pi\varepsilon_0G}\approx1.86\times10^{-9}\ \mathrm{kg}\)
-for each particle carrying the charge \(e\): about \(10^{18}\) times the proton mass, the mass of a speck of dust. Try the other pairs above too. For
-two electrons the ratio is even larger (\(4\times10^{42}\)), because the electron is 1836 times lighter; for an electron and a proton the electric
-force is an attraction, but the ratio is still \(2\times10^{39}\).</p>
+for each particle carrying the charge \(e\): about \(10^{18}\) times the proton mass.</p>
 </div></details>
 <details class="card fold"><summary><span aria-hidden="true" class="fold-caret"></span><span class="fold-chip">Check</span><span class="fold-title">Check the numbers</span></summary><div class="fold-body">
 <p>The ratio \(F_C/F_g\) computed at six separations from \(10^{-15}\ \mathrm{m}\) to 1 m must be the same each time, and equal to the
@@ -792,8 +791,8 @@ D.acSource = (ctx, x0, y0, x1, y1, c, o = {}) => {
 <script>
 (() => {
   const e = 1.602e-19, mp = 1.673e-27, me = 9.109e-31, G = 6.674e-11, eps0 = 8.854e-12, ctl = D.$("ctl");
-  const PAIRS = { pp: ["proton–proton", e, mp, e, mp], ee: ["electron–electron", -e, me, -e, me], ep: ["electron–proton", -e, me, e, mp] };
-  const sp = D.seg(ctl, { label: "pair", options: Object.entries(PAIRS).map(([kk, v]) => [kk, v[0]]), value: "pp", onChange: update });
+  const PAIRS = { pp: ["proton–proton", e, mp, e, mp] };
+  const sp = { get: () => "pp" };
   const sr = D.slider(ctl, { label: "separation r", min: 1e-15, max: 1, log: true, value: 1e-15, unit: "m", fmt: v => D.fmt(v, 2), onInput: update });
   const bx = D.el("div", { class: "btns" }); ctl.appendChild(bx);
   D.button(bx, "In a nucleus: 10⁻¹⁵ m", () => { sr.set(1e-15); update(); }, true);

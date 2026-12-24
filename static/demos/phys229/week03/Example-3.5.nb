@@ -1,0 +1,33 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 3.5 - The Astronaut and the Red Light", "Title"],
+
+Cell["PHYS 229 - Week 3 - Chapter 2 - Lecture slide 45 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Problem 48 (p. 82): red light 650 nm seen as green 540 nm by an approaching astronaut. Relativistic Doppler effect, Eq. (2.34): f = f0 Sqrt[(1 + beta)/(1 - beta)], beta > 0 approaching; lambda = c/f.", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["c = 3.00*^8;
+lam[l0_, b_] := l0 Sqrt[(1 - b)/(1 + b)];
+betaFor[l0_, l_] := With[{r = (l/l0)^2}, (1 - r)/(1 + r)];", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ Column[{
+   Plot[lam[l0, bb], {bb, -0.5, 0.5}, Frame -> True, FrameLabel -> {\"beta (approaching > 0)\", \"received wavelength (nm)\"}, GridLines -> {{b}, {540, l0}}, ImageSize -> 420],
+   Row[{\"received: \", NumberForm[lam[l0, b], 4], \" nm;  speed for 540 nm: beta = \", NumberForm[betaFor[l0, 540], 4]}]}],
+ {{b, 0.183, \"beta\"}, -0.5, 0.5, 0.001, Appearance -> \"Labeled\"},
+ {{l0, 650, \"source (nm)\"}, 600, 700, 1, Appearance -> \"Labeled\"}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["{\"(540/650)^2 (book 0.690)\" -> (540/650)^2, \"beta (book 0.183)\" -> betaFor[650, 540], \"v (book 5.50e7 m/s)\" -> betaFor[650, 540] c,
+ \"numerical solve\" -> (b /. FindRoot[c/650*^-9 Sqrt[(1 + b)/(1 - b)] == c/540*^-9, {b, 0.1}]), \"back to the wavelength\" -> lam[650, betaFor[650, 540]]}", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

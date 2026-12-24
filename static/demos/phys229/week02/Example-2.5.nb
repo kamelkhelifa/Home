@@ -1,0 +1,36 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 2.5 - One Event, Two Sets of Coordinates", "Title"],
+
+Cell["PHYS 229 - Week 2 - Chapter 2 - Lecture slide 36 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Problem 16 (p. 80): event in K' at x' = 2 m, y' = z' = 3.5 m, t' = 0; K' moves along x at 0.8c. Coordinates in K from the inverse Lorentz transformation (Eq. 2.18).", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["c = 3.00*^8;
+g[b_] := 1/Sqrt[1 - b^2];
+toK[{xp_, yp_, zp_, tp_}, b_] := {g[b] (xp + b c tp), yp, zp, g[b] (tp + b xp/c)};      (* Eq. (2.18) *)
+toKp[{x_, y_, z_, t_}, b_] := {g[b] (x - b c t), y, z, g[b] (t - b x/c)};          (* Eq. (2.17) *)", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ With[{ev = toK[{xp, 3.5, 3.5, tp 10^-9}, b]},
+  Column[{
+    Graphics[{Black, Arrow[{{-1, 0}, {6, 0}}], Arrow[{{0, -1}, {0, 6}}], RGBColor[0.07, 0.24, 0.21], Thick, Line[{{0, 0}, {6, 6 b}}], Line[{{0, 0}, {6 b, 6}}],
+      Red, PointSize[0.03], Point[{ev[[1]], c ev[[4]]}]}, PlotRange -> {{-1, 6}, {-1, 6}}, Frame -> True, FrameLabel -> {\"x (m)\", \"ct (m)\"}, ImageSize -> 360],
+    Row[{\"x = \", NumberForm[ev[[1]], 4], \" m;  t = \", NumberForm[ev[[4]] 10^9, 4], \" ns\"}]}]],
+ {{xp, 2, \"x' (m)\"}, -3, 5, 0.1, Appearance -> \"Labeled\"},
+ {{tp, 0, \"t' (ns)\"}, -10, 10, 0.1, Appearance -> \"Labeled\"},
+ {{b, 0.8, \"v/c\"}, -0.95, 0.95, 0.01, Appearance -> \"Labeled\"}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["{\"gamma (book 5/3)\" -> g[0.8], \"event in K (book 3.33 m, 3.5, 3.5, 8.9e-9 s)\" -> toK[{2, 3.5, 3.5, 0}, 0.8], \"back to K'\" -> toKp[toK[{2, 3.5, 3.5, 0}, 0.8], 0.8]}", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

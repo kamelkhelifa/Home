@@ -1,0 +1,35 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 3.3 - The Muon Experiment on Maunakea", "Title"],
+
+Cell["PHYS 229 - Week 3 - Chapter 2 - Lecture slide 26 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Problem 37 (p. 81): muons at 0.98c from Maunakea, h = 4205 m, N0 = 10^4 counted at the top; half-life 1.52 microseconds; gamma = 5.0 as in Section 2.7. Classical and relativistic numbers expected at sea level.", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["c = 3.00*^8; th = 1.52*^-6; b = 0.98; gbook = 5.0;
+nClassical[h_, n0_] := n0 Exp[-0.693 (h/(b c))/th];
+nRel[h_, n0_, g_] := n0 Exp[-0.693 (h/(b c)/g)/th];", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ Column[{
+   LogPlot[{nClassical[hh, n0], nRel[hh, n0, gbook], 1}, {hh, 100, 6000}, Frame -> True, FrameLabel -> {\"height h (m)\", \"muons at sea level\"},
+    PlotStyle -> {Thick, Thick, Dashed}, PlotLegends -> {\"classical\", \"relativistic\"}, GridLines -> {{h}, None}, ImageSize -> 420],
+   Row[{\"classical: \", NumberForm[nClassical[h, n0], 3], \";  relativistic: \", NumberForm[nRel[h, n0, gbook], 4]}]}],
+ {{h, 4205, \"height (m)\"}, 100, 6000, 5, Appearance -> \"Labeled\"},
+ {{n0, 10^4, \"N0\"}, {10^3, 10^4}}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["{\"classical time (book 1.43e-5 s)\" -> 4205/(b c), \"classical N (book about 15)\" -> nClassical[4205, 10^4], \"relativistic N, gamma = 5.0 (book 2.7e3)\" -> nRel[4205, 10^4, gbook],
+ \"relativistic N, exact gamma\" -> nRel[4205, 10^4, 1/Sqrt[1 - b^2]], \"N0 = 10^3, classical\" -> nClassical[4205, 10^3],
+ \"Section 2.7 case, 2000 m, 1000 muons (book 45 and 538)\" -> {nClassical[2000, 1000], nRel[2000, 1000, gbook]}}", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

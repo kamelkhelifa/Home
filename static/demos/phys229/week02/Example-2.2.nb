@@ -1,0 +1,35 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 2.2 - An Upper Limit on the Ether Wind", "Title"],
+
+Cell["PHYS 229 - Week 2 - Chapter 2 - Lecture slide 19 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Problem 6 (p. 80): arms 11 m each, fringe-shift limit 0.005, sodium light 589 nm. Upper limit on the ether speed from n = v^2 (l1 + l2)/(c^2 lambda) (Eq. 2.5).", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["c = 3.00*^8;
+nShift[v_, l_, lam_] := v^2 (2 l)/(c^2 lam);
+vMax[n_, l_, lam_] := c Sqrt[n lam/(2 l)];", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ Column[{
+   Plot[nShift[v 1000, l, lam 10^-9], {v, 0, 40}, Frame -> True, FrameLabel -> {\"v (km/s)\", \"fringe shift n\"},
+    GridLines -> {{vMax[n, l, lam 10^-9]/1000, 30}, {n}}, PlotRange -> All, ImageSize -> 420],
+   Row[{\"upper limit v = \", NumberForm[vMax[n, l, lam 10^-9], 4], \" m/s;  shift at 30 km/s = \", NumberForm[nShift[30000, l, lam 10^-9], 3]}]}],
+ {{l, 11, \"arm length (m)\"}, 1, 30, 0.5, Appearance -> \"Labeled\"},
+ {{lam, 589, \"wavelength (nm)\"}, 400, 700, 1, Appearance -> \"Labeled\"},
+ {{n, 0.005, \"fringe limit\"}, 0.001, 0.05, 0.001, Appearance -> \"Labeled\"}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["{\"v max (book 3.47e3 m/s)\" -> vMax[0.005, 11, 589*^-9], \"shift at 30 km/s\" -> nShift[3*^4, 11, 589*^-9],
+ \"check n(vmax)\" -> nShift[vMax[0.005, 11, 589*^-9], 11, 589*^-9]}", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

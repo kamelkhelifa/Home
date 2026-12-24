@@ -1,0 +1,33 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 4.3 - Protons in the Bevatron", "Title"],
+
+Cell["PHYS 229 - Week 4 - Chapter 2 - Lecture slide 23 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Problem 61 (p. 82): Bevatron protons with K = 6.3 GeV on a circle of radius 15.2 m. Field from r = p/(qB) (Problem 56), with E = K + E0 (Eq. 2.65) and E^2 = p^2 c^2 + E0^2 (Eq. 2.70).", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["E0 = 938.27; e = 1.602*^-19; mevc = 1.602*^-13/3.00*^8;   (* MeV, C, kg m/s per MeV/c with c = 3.00e8 *)
+pc[k_] := Sqrt[(k + E0)^2 - E0^2];   (* MeV *)
+field[k_, r_] := pc[k] mevc/(e r);", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ Column[{
+   Plot[{field[kk, r], Sqrt[2 E0 kk] mevc/(e r)}, {kk, 0, 10000}, Frame -> True, FrameLabel -> {\"K (MeV)\", \"B (T)\"}, PlotStyle -> {Thick, Dashed},
+    PlotLegends -> {\"relativistic\", \"Newton\"}, GridLines -> {{k}, None}, ImageSize -> 420],
+   Row[{\"pc = \", NumberForm[pc[k], 5], \" MeV;  B = \", NumberForm[field[k, r], 4], \" T\"}]}],
+ {{k, 6300, \"K (MeV)\"}, 100, 10000, 10, Appearance -> \"Labeled\"},
+ {{r, 15.2, \"r (m)\"}, 5, 30, 0.1, Appearance -> \"Labeled\"}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["{\"E (book 7238 MeV)\" -> 6300 + E0, \"pc (book 7177 MeV)\" -> pc[6300], \"p (book 3.83e-18 kg m/s)\" -> pc[6300] mevc, \"B (book 1.57 T)\" -> field[6300, 15.2]}", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

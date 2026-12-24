@@ -1,0 +1,32 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 3.2 - Protons from a Receding Spaceship", "Title"],
+
+Cell["PHYS 229 - Week 3 - Chapter 2 - Lecture slide 18 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Problem 31 (p. 81): ship receding at 0.84c; protons fired at 0.62c (a) away from, (b) toward the observer. Lorentz velocity addition, Eq. (2.23a).", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["add[up_, v_] := (up + v)/(1 + v up);      (* speeds in units of c, Eq. (2.23a) *)
+sub[u_, v_] := (u - v)/(1 - v u);          (* inverse *)", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ Column[{
+   Plot[{add[up, v], up + v}, {up, -0.99, 0.99}, Frame -> True, FrameLabel -> {\"u'x / c (in the ship)\", \"ux / c (observer)\"},
+    PlotStyle -> {Thick, Dashed}, PlotLegends -> {\"Eq. (2.23a)\", \"Galileo\"}, GridLines -> {{u}, {-1, 1}}, PlotRange -> {-2, 2}, ImageSize -> 420],
+   Row[{\"ux = \", NumberForm[add[u, v], 4], \" c;  Galileo: \", NumberForm[u + v, 3], \" c\"}]}],
+ {{v, 0.84, \"ship v/c\"}, -0.99, 0.99, 0.01, Appearance -> \"Labeled\"},
+ {{u, 0.62, \"proton u'x/c\"}, -0.99, 0.99, 0.01, Appearance -> \"Labeled\"}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["{\"(a) (book 0.96c)\" -> add[0.62, 0.84], \"(b) (book 0.46c)\" -> add[-0.62, 0.84], \"back to the ship frame\" -> {sub[add[0.62, 0.84], 0.84], sub[add[-0.62, 0.84], 0.84]}}", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

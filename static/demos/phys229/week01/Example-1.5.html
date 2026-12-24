@@ -184,6 +184,7 @@ table.t td, .readout span, .ctl output { font-variant-numeric: tabular-nums lini
 details.card.fold.problem { border-left-color: var(--accent); }
 details.card.fold.whatif { border-left: 4px solid #f0a35e; }
 .steps > li::before { background: #f0a35e; color: #123d35; }
+.readout b, table.t th { text-transform: none; letter-spacing: .03em; }   /* keep β, γ lower case */
 .legend-note { font-size: .82rem; color: var(--muted); }
 </style>
 <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
@@ -213,8 +214,7 @@ water: H : O = 1 : 8 by mass.</p>
 <figcaption>A powers-of-ten ruler of mass, from \(10^{-27}\) kg to 1 kg. The sample you hold and a single particle of it sit about 23 to 24 factors of
 ten apart: that gap is Avogadro’s number.</figcaption></figure>
 <figure class="fig"><canvas aria-label="Water split into hydrogen and oxygen" id="plot"></canvas>
-<figcaption>Definite proportions. The bar is your sample of water, split 1 : 8 by mass into hydrogen and oxygen. Below, the same split obtained by
-counting molecules: each H\(_2\)O carries two hydrogen atoms (1 g/mol each) and one oxygen atom (16 g/mol).</figcaption></figure>
+<figcaption>Definite proportions. The bar is your sample of water, split 1 : 8 by mass into hydrogen and oxygen.</figcaption></figure>
 </div>
 </div>
 <div id="ro"></div>
@@ -231,16 +231,9 @@ counting molecules: each H\(_2\)O carries two hydrogen atoms (1 g/mol each) and 
 <p><strong>Answer.</strong> \(m_C\approx2.0\times10^{-26}\ \mathrm{kg}\); 36 g of water holds 4 g of hydrogen and 32 g of oxygen.</p>
 <p><strong>Key point.</strong> Masses this small explain why atoms were “unseen” in 1900, and why the argument about their reality lasted so long.</p>
 </div></details>
-<details class="card fold whatif"><summary><span aria-hidden="true" class="fold-caret"></span><span class="fold-chip">Going further</span><span class="fold-title">Where do the 1 : 8 and the 18 g come from?</span></summary><div class="fold-body">
-<p>Dalton’s point (§1.5): definite proportions are what you expect if water is made of identical molecules. With hydrogen at 1 g/mol per
-atom (half of H\(_2\)’s 2 g/mol) and the 1 : 8 ratio, the oxygen atom must weigh \(2\times8=16\) units, so a mole of water weighs 18 g. Then 36 g is
-exactly 2 mol: \(1.20\times10^{24}\) molecules, carrying \(2.41\times10^{24}\) hydrogen atoms (4 g) and \(1.20\times10^{24}\) oxygen atoms (32 g),
-the same answer by counting instead of by proportion. The values 1, 16 and 18 g/mol here are deduced from the textbook’s 2 g/mol and 1 : 8, not quoted
-from it.</p>
-</div></details>
 <details class="card fold"><summary><span aria-hidden="true" class="fold-caret"></span><span class="fold-chip">Check</span><span class="fold-title">Check the numbers</span></summary><div class="fold-body">
-<p>Particle masses from \(M/N_A\), and the water split worked two ways: by proportion (\(\tfrac19\), \(\tfrac89\)) and by counting
-molecules (\(N=nN_A\), two H atoms and one O atom each). The two columns must agree.</p>
+<p>Particle masses from \(M/N_A\), worked from the formula and checked against the readouts; the water split from the 1 : 8 ratio
+(\(\tfrac19\), \(\tfrac89\)), whose two parts must add back to the sample.</p>
 <div class="scroll-x"><table class="t" id="tbl"></table></div>
 </div></details>
 </main>
@@ -793,7 +786,7 @@ D.acSource = (ctx, x0, y0, x1, y1, c, o = {}) => {
 <script>
 (() => {
   const NA = 6.022e23, ctl = D.$("ctl");
-  const SUB = { C: ["carbon, C", 12, "atom"], H2: ["hydrogen, H₂", 2, "molecule"], H2O: ["water, H₂O", 18, "molecule"] };
+  const SUB = { C: ["carbon, C", 12, "atom"], H2: ["hydrogen, H₂", 2, "molecule"] };
   const ss = D.seg(ctl, { label: "substance", options: Object.entries(SUB).map(([kk, v]) => [kk, v[0]]), value: "C", onChange: update });
   const sm = D.slider(ctl, { label: "sample mass", min: 1e-6, max: 1000, log: true, value: 12, unit: "g", fmt: v => D.fmt(v, 3), onInput: update });
   const bx = D.el("div", { class: "btns" }); ctl.appendChild(bx);
@@ -817,30 +810,24 @@ D.acSource = (ctx, x0, y0, x1, y1, c, o = {}) => {
     mark(ms, c.accent, `your sample: ${D.fmt(ms, 3)} kg`, false);
   });
 
-  const plot = D.canvas(D.$("plot"), w => (w < 520 ? 0.6 : 0.36), (ctx, w, h, c) => {
-    const mw = sw.get(), mH = mw / 9, mO = 8 * mw / 9, x0 = w * 0.06, x1 = w * 0.94, L = x1 - x0, y = h * 0.28;
+  const plot = D.canvas(D.$("plot"), w => (w < 520 ? 0.32 : 0.17), (ctx, w, h, c) => {
+    const mw = sw.get(), mH = mw / 9, mO = 8 * mw / 9, x0 = w * 0.06, x1 = w * 0.94, L = x1 - x0, y = h * 0.42;
     ctx.fillStyle = c.c1; ctx.globalAlpha = 0.8; ctx.fillRect(x0, y - 16, L / 9, 32);
     ctx.fillStyle = c.pos; ctx.fillRect(x0 + L / 9, y - 16, 8 * L / 9, 32); ctx.globalAlpha = 1;
     D.text(ctx, `H ${D.fmt(mH, 3)} g`, x0 + L / 18, y - 28, { color: c.c1, size: 12, bold: true, halo: c.surface2 });
     D.text(ctx, `O ${D.fmt(mO, 3)} g`, x0 + L / 9 + 4 * L / 9, y, { color: "#fff", size: 13, bold: true });
     D.text(ctx, `${Math.round(mw)} g of water = 1 + 8 = 9 parts`, x0, y + 34, { color: c.ink2, size: 12, align: "left" });
-    const N = mw / 18 * NA;
-    D.text(ctx, `${D.fmt(N, 3)} molecules → ${D.fmt(2 * N, 3)} H atoms (${D.fmt(2 * N / NA, 3)} g) + ${D.fmt(N, 3)} O atoms (${D.fmt(16 * N / NA, 3)} g)`, x0, h * 0.82, { color: c.ink2, size: 12, align: "left" });
-    // a few molecules drawn
-    for (let i = 0; i < 6; i++) { const cx = x0 + 30 + i * (L - 60) / 5, cy = h * 0.64;
-      D.circle(ctx, cx, cy, 11, { fill: c.pos }); D.circle(ctx, cx - 12, cy + 8, 6, { fill: c.c1 }); D.circle(ctx, cx + 12, cy + 8, 6, { fill: c.c1 }); }
   });
 
   function update() {
     const [name, M, kind] = SUB[ss.get()], m1 = M / NA, n = sm.get() / M, mw = sw.get();
     ro("one", `${D.fmt(m1, 3)} g = ${D.fmt(m1 / 1000, 3)} kg`); ro("n", `${D.fmt(n, 3)} mol`); ro("N", D.fmt(n * NA, 3)); ro("H", `${D.fmt(mw / 9, 4)} g`); ro("O", `${D.fmt(8 * mw / 9, 4)} g`);
-    const N = mw / 18 * NA;
-    D.$("tbl").innerHTML = `<tr><th>quantity</th><th>by proportion / formula</th><th>by counting particles</th></tr>
-      <tr><td>one carbon atom, 12 g / N<sub>A</sub></td><td>${D.fmt(12 / NA, 4)} g</td><td>—</td></tr>
-      <tr><td>one H₂ molecule, 2 g / N<sub>A</sub></td><td>${D.fmt(2 / NA, 4)} g</td><td>—</td></tr>
-      <tr><td>hydrogen in ${Math.round(mw)} g of water</td><td>${D.fmt(mw / 9, 5)} g</td><td>${D.fmt(2 * N * (1 / NA), 5)} g</td></tr>
-      <tr><td>oxygen in ${Math.round(mw)} g of water</td><td>${D.fmt(8 * mw / 9, 5)} g</td><td>${D.fmt(N * (16 / NA), 5)} g</td></tr>
-      <tr class="sum"><td>total</td><td>${D.fmt(mw, 5)} g</td><td>${D.fmt(N * 18 / NA, 5)} g</td></tr>`;
+    D.$("tbl").innerHTML = `<tr><th>quantity</th><th>value</th></tr>
+      <tr><td>one carbon atom, 12 g / N<sub>A</sub></td><td>${D.fmt(12 / NA, 4)} g</td></tr>
+      <tr><td>one H₂ molecule, 2 g / N<sub>A</sub></td><td>${D.fmt(2 / NA, 4)} g</td></tr>
+      <tr><td>hydrogen in ${Math.round(mw)} g of water, 1/9</td><td>${D.fmt(mw / 9, 5)} g</td></tr>
+      <tr><td>oxygen in ${Math.round(mw)} g of water, 8/9</td><td>${D.fmt(8 * mw / 9, 5)} g</td></tr>
+      <tr class="sum"><td>hydrogen + oxygen</td><td>${D.fmt(mw / 9 + 8 * mw / 9, 5)} g</td></tr>`;
     geo.render(); plot.render();
     window.__check = { mC_g: 12 / NA, mH2_g: 2 / NA, H36: 36 / 9, O36: 32 };
   }

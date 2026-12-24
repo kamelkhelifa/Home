@@ -1,0 +1,37 @@
+[
+ {
+  "num": "3.1",
+  "slide": 11,
+  "title": "A Rocket from New York to Los Angeles",
+  "section": "\u00a72.5 \u00b7 Time dilation and length contraction",
+  "short": "A 1% length contraction needs v = 0.14c; the clocks then differ by 1.2 ms (Problem 19)"
+ },
+ {
+  "num": "3.2",
+  "slide": 18,
+  "title": "Protons from a Receding Spaceship",
+  "section": "\u00a72.6 \u00b7 Addition of velocities",
+  "short": "Lorentz velocity addition: 0.96c fired away, 0.46c fired toward the observer (Problem 31)"
+ },
+ {
+  "num": "3.3",
+  "slide": 26,
+  "title": "The Muon Experiment on Maunakea",
+  "section": "\u00a72.7 \u00b7 Experimental verification",
+  "short": "4205 m, 10\u2074 muons: about 15 survive classically, about 2.7\u00d710\u00b3 with time dilation (Problem 37)"
+ },
+ {
+  "num": "3.4",
+  "slide": 38,
+  "title": "Simultaneous Here, Not There",
+  "section": "\u00a72.9 \u00b7 Spacetime",
+  "short": "Spacetime interval: 4 km apart at the same time in K, 5 km apart in K\u2032, so \u0394t\u2032 = 1.0\u00d710\u207b\u2075 s (Problem 27)"
+ },
+ {
+  "num": "3.5",
+  "slide": 45,
+  "title": "The Astronaut and the Red Light",
+  "section": "\u00a72.10 \u00b7 Doppler effect",
+  "short": "Relativistic Doppler blueshift from 650 nm to 540 nm needs \u03b2 = 0.183 (Problem 48)"
+ }
+]

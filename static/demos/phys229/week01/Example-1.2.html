@@ -184,6 +184,7 @@ table.t td, .readout span, .ctl output { font-variant-numeric: tabular-nums lini
 details.card.fold.problem { border-left-color: var(--accent); }
 details.card.fold.whatif { border-left: 4px solid #f0a35e; }
 .steps > li::before { background: #f0a35e; color: #123d35; }
+.readout b, table.t th { text-transform: none; letter-spacing: .03em; }   /* keep β, γ lower case */
 .legend-note { font-size: .82rem; color: var(--muted); }
 </style>
 <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
@@ -233,9 +234,8 @@ vertical lines mark the peak (the most probable speed, found numerically) and \(
 <details class="card fold whatif"><summary><span aria-hidden="true" class="fold-caret"></span><span class="fold-chip">Going further</span><span class="fold-title">Same room, but hydrogen: how much faster?</span></summary><div class="fold-body">
 <p>At the same temperature every molecule has the same average translational kinetic energy, so \(v_\text{rms}\propto1/\sqrt{m}\). A
 hydrogen molecule (2 g/mol, §1.5) is 14 times lighter than a nitrogen molecule, so it moves \(\sqrt{14}\approx3.7\) times faster:
-\(v_\text{rms}\approx1.93\ \mathrm{km/s}\) at 300 K. Switch the gas above to see it. Notice also how wide the distribution is: at 300 K about one
-nitrogen molecule in a hundred moves faster than 1000 m/s, almost twice \(v_\text{rms}\) (the area under the curve beyond 1000 m/s, found by
-integrating Eq. (1.13)). Measurements in 1895 were not precise enough to confirm such a spread; the distribution was confirmed only in 1921.</p>
+\(v_\text{rms}\approx1.93\ \mathrm{km/s}\) at 300 K. Switch the gas above to see it. In 1895 measurement was not precise enough to confirm Maxwell’s
+distribution; it was not confirmed experimentally until 1921 (§1.2).</p>
 </div></details>
 <details class="card fold"><summary><span aria-hidden="true" class="fold-caret"></span><span class="fold-chip">Check</span><span class="fold-title">Check the numbers</span></summary><div class="fold-body">
 <p>Three independent routes to \(v_\text{rms}\) for the selected gas: the formula of Eq. (1.14); the square root of \(\overline{v^2}\)

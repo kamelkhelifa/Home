@@ -175,7 +175,7 @@ textbooks:
     - { authors: A. Beiser, title: Concepts of Modern Physics }
 
 # Interactive solutions of the lecture's worked examples (same format as PHYS 193). Pages live in static/demos/phys229/week<NN>/,
-# built by the PHYS 229 project tools (build.py + pages_wNN.py). Chapter 1 has no textbook examples, so Week 1's five are composed.
+# built by the PHYS 229 project tools (build.py + pages_wNN.py). Chapter 1 has no textbook examples, so Week 1's five are composed; from Week 2 they are end-of-chapter problems.
 sims: []
 
 interactive:
@@ -204,6 +204,69 @@ interactive:
             title: { en: The Atomic Theory of Matter, ar: النظرية الذرية للمادة }
             examples:
               - { num: "1.5", slide: 44, title: { en: Weighing a Single Atom, ar: وزن ذرة واحدة } }
+      - chapter: 2
+        week: 2
+        title: { en: "Special Theory of Relativity (§2.1–2.4)", ar: "النظرية النسبية الخاصة (§2.1–2.4)" }
+        path: assets/demos/phys229/week02
+        index: assets/demos/phys229/week02/index.html
+        sections:
+          - section: "2.2"
+            title: { en: The Michelson–Morley Experiment, ar: تجربة مايكلسون ومورلي }
+            examples:
+              - { num: "2.1", slide: 18, title: { en: The Swimmer and the Ether Wind, ar: السبّاح ورياح الأثير } }
+              - { num: "2.2", slide: 19, title: { en: An Upper Limit on the Ether Wind, ar: حدّ أعلى لسرعة رياح الأثير } }
+          - section: "2.4"
+            title: { en: The Lorentz Transformation, ar: تحويلات لورنتز }
+            examples:
+              - { num: "2.3", slide: 34, title: { en: "β and γ for Six Moving Things", ar: "β و γ لستة أجسام متحركة" } }
+              - { num: "2.4", slide: 35, title: { en: Making Two Events Simultaneous, ar: جعل حدثين متزامنين } }
+              - { num: "2.5", slide: 36, title: { en: "One Event, Two Sets of Coordinates", ar: "حدث واحد ومجموعتان من الإحداثيات" } }
+      - chapter: 2
+        week: 3
+        title: { en: "Special Theory of Relativity (§2.5–2.10)", ar: "النظرية النسبية الخاصة (§2.5–2.10)" }
+        path: assets/demos/phys229/week03
+        index: assets/demos/phys229/week03/index.html
+        sections:
+          - section: "2.5"
+            title: { en: Time Dilation and Length Contraction, ar: تمدد الزمن وانكماش الطول }
+            examples:
+              - { num: "3.1", slide: 11, title: { en: A Rocket from New York to Los Angeles, ar: صاروخ من نيويورك إلى لوس أنجلوس } }
+          - section: "2.6"
+            title: { en: Addition of Velocities, ar: جمع السرعات }
+            examples:
+              - { num: "3.2", slide: 18, title: { en: Protons from a Receding Spaceship, ar: بروتونات من سفينة فضاء مبتعدة } }
+          - section: "2.7"
+            title: { en: Experimental Verification, ar: التحقق التجريبي }
+            examples:
+              - { num: "3.3", slide: 26, title: { en: The Muon Experiment on Maunakea, ar: تجربة الميونات على ماونا كيا } }
+          - section: "2.9"
+            title: { en: Spacetime, ar: الزمكان }
+            examples:
+              - { num: "3.4", slide: 38, title: { en: "Simultaneous Here, Not There", ar: "متزامنان هنا، لا هناك" } }
+          - section: "2.10"
+            title: { en: Doppler Effect, ar: ظاهرة دوبلر }
+            examples:
+              - { num: "3.5", slide: 45, title: { en: The Astronaut and the Red Light, ar: رائدة الفضاء والإشارة الحمراء } }
+      - chapter: 2
+        week: 4
+        title: { en: "Special Theory of Relativity (§2.11–2.14)", ar: "النظرية النسبية الخاصة (§2.11–2.14)" }
+        path: assets/demos/phys229/week04
+        index: assets/demos/phys229/week04/index.html
+        sections:
+          - section: "2.11"
+            title: { en: Relativistic Momentum, ar: الزخم النسبي }
+            examples:
+              - { num: "4.1", slide: 10, title: { en: One Per Cent More Momentum, ar: زخم أكبر بواحد في المئة } }
+              - { num: "4.3", slide: 23, title: { en: Protons in the Bevatron, ar: البروتونات في البيفاترون } }
+          - section: "2.12"
+            title: { en: Relativistic Energy, ar: الطاقة النسبية }
+            examples:
+              - { num: "4.2", slide: 22, title: { en: "How Fast Is an Electron with K = E₀?", ar: "ما سرعة إلكترون طاقته الحركية K = E₀؟" } }
+          - section: "2.13"
+            title: { en: Computations in Modern Physics, ar: الحسابات في الفيزياء الحديثة }
+            examples:
+              - { num: "4.4", slide: 31, title: { en: A 200-MeV Muon, ar: ميون طاقته 200 MeV } }
+              - { num: "4.5", slide: 32, title: { en: Energy Released When a Neutron Decays, ar: الطاقة المنطلقة عند اضمحلال النيوترون } }
 
 materials: []
 exams: []

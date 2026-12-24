@@ -184,6 +184,7 @@ table.t td, .readout span, .ctl output { font-variant-numeric: tabular-nums lini
 details.card.fold.problem { border-left-color: var(--accent); }
 details.card.fold.whatif { border-left: 4px solid #f0a35e; }
 .steps > li::before { background: #f0a35e; color: #123d35; }
+.readout b, table.t th { text-transform: none; letter-spacing: .03em; }   /* keep β, γ lower case */
 .legend-note { font-size: .82rem; color: var(--muted); }
 </style>
 <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
@@ -210,8 +211,8 @@ internal energy of the gas change? What if, instead, the gas expands and does 20
 <div class="figs">
 <figure class="fig"><canvas aria-label="Gas in a cylinder with a piston, heat and work arrows" id="geo"></canvas>
 <figcaption>The process plays on a loop. Copper arrows: heat \(Q\) flowing in (up) or out (down). Pine arrow on the piston rod: the work \(W\) done
-on the gas (pointing in when the piston pushes in). The dots are molecules; their speed follows the internal energy (a sketch: the drawing assumes
-the gas starts with 1500 J).</figcaption></figure>
+on the gas (pointing in when the piston pushes in). The dots are molecules; they speed up when the internal energy rises and slow down when it
+falls (a sketch, not to scale).</figcaption></figure>
 <figure class="fig"><canvas aria-label="Energy bar chart" id="plot"></canvas>
 <figcaption>Energy bookkeeping. \(Q\) and \(W\) stack up to \(\Delta U\). With “show the trap” on, the red dashed bar is what you get if you add the
 work done <em>by</em> the gas without the minus sign.</figcaption></figure>
@@ -230,11 +231,9 @@ work done <em>by</em> the gas without the minus sign.</figcaption></figure>
 <p><strong>Answer.</strong> \(\Delta U=+700\ \mathrm{J}\) when the gas is compressed, \(\Delta U=+300\ \mathrm{J}\) when it expands.</p>
 <p><strong>Key point.</strong> Before you use \(\Delta U=Q+W\), decide who does the work. The equation is only as good as its sign convention.</p>
 </div></details>
-<details class="card fold whatif"><summary><span aria-hidden="true" class="fold-caret"></span><span class="fold-chip">Going further</span><span class="fold-title">When can the internal energy go down while heat is added?</span></summary><div class="fold-body">
-<p>Whenever the gas does more work on the piston than the heat it receives. With \(Q=+500\ \mathrm{J}\) and the gas doing 800 J of work,
-\(W=-800\ \mathrm{J}\) and \(\Delta U=-300\ \mathrm{J}\): the gas cools even though it is being heated. Set this on the sliders. And if the gas is
-isolated, \(Q=0\) and \(W=0\), so \(\Delta U=0\): the first law then reduces to the conservation of energy, the first of the classical conservation
-laws listed in §1.1.</p>
+<details class="card fold whatif"><summary><span aria-hidden="true" class="fold-caret"></span><span class="fold-chip">Going further</span><span class="fold-title">What if the gas is isolated?</span></summary><div class="fold-body">
+<p>Then \(Q=0\) and \(W=0\), so \(\Delta U=0\): the first law reduces to the conservation of energy, the first of the classical
+conservation laws listed in §1.1. Set both sliders to zero to see it.</p>
 </div></details>
 <details class="card fold"><summary><span aria-hidden="true" class="fold-caret"></span><span class="fold-chip">Check</span><span class="fold-title">Check the numbers</span></summary><div class="fold-body">
 <p>Each case is worked twice: with the book’s convention \(\Delta U=Q+W\) (work done on the gas) and by first converting to the work
@@ -885,7 +884,7 @@ D.acSource = (ctx, x0, y0, x1, y1, c, o = {}) => {
       "No change in internal energy: whatever enters as heat leaves as work, or nothing enters at all.";
     if (trap.get()) vd.innerHTML += ` <strong>Trap:</strong> adding the work done by the gas, ${J(-W)}, as if it were done on it gives ${J(Q - W)}, which is wrong${W === 0 ? " (here W = 0, so the trap is harmless)" : ""}.`;
     const cases = [["Case 1: piston pushes in", 500, 200], ["Case 2: gas expands", 500, -200], ["Isolated", 0, 0],
-      ["Heats, but works harder", 500, -800], ["Compression, no heat", 0, 300], ["Your values", Q, W]];
+      ["Your values", Q, W]];
     D.$("tbl").innerHTML = `<tr><th>case</th><th>Q</th><th>W on gas</th><th>W by gas</th><th>Q + W</th><th>Q − W<sub>by</sub></th><th>agree</th></tr>` +
       cases.map(([n, q, w]) => `<tr${n === "Your values" ? ' class="sum"' : ""}><td>${n}</td><td>${J(q)}</td><td>${J(w)}</td><td>${J(-w)}</td><td>${J(q + w)}</td><td>${J(q - (-w))}</td><td>${q + w === q - (-w) ? "✓" : "✗"}</td></tr>`).join("");
     p = 0; hold = 0; geo.render(); bars.render(); anim.start();

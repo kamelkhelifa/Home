@@ -1,0 +1,35 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 3.4 - Simultaneous Here, Not There", "Title"],
+
+Cell["PHYS 229 - Week 3 - Chapter 2 - Lecture slide 38 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Problem 27 (p. 81): two events simultaneous in K, 4 km apart; in K' they are 5 km apart. Time difference in K' from the invariant interval (Eq. 2.27): dx^2 - c^2 dt^2 = dx'^2 - c^2 dt'^2.", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["c = 3.00*^8;
+dtp[dx_, dxp_] := Sqrt[dxp^2 - dx^2]/c;          (* from the invariant interval, dt = 0 in K *)
+g[b_] := 1/Sqrt[1 - b^2];
+lorentz[{dx_, dt_}, b_] := {g[b] (dx - b c dt), g[b] (dt - b dx/c)};   (* Eq. (2.17) *)", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ With[{p = lorentz[{4000, 0}, b]},
+  Column[{
+    Plot[{Abs[lorentz[{4000, 0}, bb][[1]]]/1000, c Abs[lorentz[{4000, 0}, bb][[2]]]/1000}, {bb, -0.95, 0.95}, Frame -> True,
+     FrameLabel -> {\"v/c of K'\", \"km\"}, PlotLegends -> {\"dx'\", \"c |dt'|\"}, GridLines -> {{b}, {5}}, ImageSize -> 420],
+    Row[{\"dx' = \", NumberForm[p[[1]], 5], \" m;  dt' = \", NumberForm[p[[2]], 4], \" s;  ds^2 = \", NumberForm[(p[[1]]^2 - c^2 p[[2]]^2)/10^6, 5], \" km^2\"}]}]],
+ {{b, 0.6, \"v/c\"}, -0.95, 0.95, 0.01, Appearance -> \"Labeled\"}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["{\"dt' from the interval (book 1.0e-5 s)\" -> dtp[4000, 5000], \"gamma = dx'/dx\" -> 5000/4000, \"beta\" -> Sqrt[1 - (4000/5000)^2],
+ \"Lorentz transformation at beta = 0.6\" -> lorentz[{4000, 0}, 0.6]}", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

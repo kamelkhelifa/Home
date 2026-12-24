@@ -1,0 +1,31 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 4.4 - A 200-MeV Muon", "Title"],
+
+Cell["PHYS 229 - Week 4 - Chapter 2 - Lecture slide 31 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Problem 83 (p. 83): a muon, m = 106 MeV/c^2, with kinetic energy 200 MeV. Speed, momentum and total energy, from E = K + E0 (Eq. 2.65) and E^2 = p^2 c^2 + E0^2 (Eq. 2.70).", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["E0 = 106;   (* MeV *)
+en[k_] := k + E0; pc[k_] := Sqrt[en[k]^2 - E0^2]; beta[k_] := pc[k]/en[k];", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ Column[{
+   Graphics[{Thick, RGBColor[0.07, 0.24, 0.21], Line[{{0, 0}, {pc[k], 0}, {pc[k], E0}, {0, 0}}], Text[\"pc\", {pc[k]/2, -15}], Text[\"E0\", {pc[k] + 25, E0/2}], Text[\"E\", {pc[k]/2 - 20, E0/2 + 20}]},
+    Frame -> True, ImageSize -> 420, PlotRange -> {{-20, 1100}, {-40, 200}}],
+   Row[{\"E = \", NumberForm[en[k], 4], \" MeV;  pc = \", NumberForm[pc[k], 4], \" MeV;  beta = \", NumberForm[beta[k], 4]}]}],
+ {{k, 200, \"K (MeV)\"}, 1, 1000, 1, Appearance -> \"Labeled\"}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["{\"E (book 306 MeV)\" -> en[200], \"pc (book 287 MeV)\" -> pc[200], \"gamma (book 2.887)\" -> en[200]/E0, \"beta (book 0.938)\" -> beta[200], \"from gamma\" -> Sqrt[1 - (E0/en[200])^2]}", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

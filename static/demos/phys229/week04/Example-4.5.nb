@@ -1,0 +1,29 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 4.5 - Energy Released When a Neutron Decays", "Title"],
+
+Cell["PHYS 229 - Week 4 - Chapter 2 - Lecture slide 32 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Problem 80 (p. 83): kinetic energy available when a free neutron beta decays into a proton and an electron. Masses in u (Section 2.13), 1 u = 931.494 MeV/c^2 (Eq. 2.77).", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["mn = 1.008665; mp = 1.007276; me = 0.000549; uMeV = 931.494;
+q = (mn - mp - me) uMeV;", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ BarChart[{{mn uMeV}, {mp uMeV, me uMeV}}, ChartLayout -> \"Stacked\", BarOrigin -> Left, PlotRange -> {{mn uMeV - 10^z, mn uMeV + 0.2 10^z}, Automatic},
+  ChartLabels -> {\"neutron\", \"proton + electron\"}, Frame -> True, FrameLabel -> {\"rest energy (MeV)\", None}, ImageSize -> 420],
+ {{z, 3, \"zoom: window 10^z MeV\"}, -0.5, 3, Appearance -> \"Labeled\"}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["{\"mass difference (book 0.000840 u)\" -> mn - mp - me, \"K (book 0.782 MeV)\" -> q, \"from rounded rest energies (MeV)\" -> 939.57 - 938.27 - 0.511}", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]
