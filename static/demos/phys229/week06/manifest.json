@@ -1,0 +1,37 @@
+[
+ {
+  "num": "6.1",
+  "slide": 14,
+  "title": "h and \u03c6 from Two Stopping Potentials",
+  "section": "\u00a73.6 \u00b7 Photoelectric effect",
+  "short": "1.00 V at 260 nm and 2.30 V at 207 nm give h = 4.40\u00d710\u207b\u00b9\u2075 eV\u00b7s and \u03c6 = 4.1 eV (Problem 39)"
+ },
+ {
+  "num": "6.2",
+  "slide": 15,
+  "title": "A Green Laser on a Cesium Photocathode",
+  "section": "\u00a73.6 \u00b7 Photoelectric effect",
+  "short": "2.33-eV photons beat cesium\u2019s 1.95 eV; 5.36\u00d710\u00b9\u2075 photons/s give 8.58 nA at one electron per 10\u2075 photons (Problem 36)"
+ },
+ {
+  "num": "6.3",
+  "slide": 22,
+  "title": "The Short-Wavelength Limit at 35 kV",
+  "section": "\u00a73.7 \u00b7 X-ray production",
+  "short": "\u03bbmin = 3.54\u00d710\u207b\u00b9\u00b9 m for W, Mo and Cr alike; tungsten\u2019s 4.63-eV work function changes it by 0.013% (Problem 44)"
+ },
+ {
+  "num": "6.4",
+  "slide": 33,
+  "title": "Maximum Energy from a 40-keV Photon",
+  "section": "\u00a73.8 \u00b7 Compton effect",
+  "short": "A 40-keV photon backscattered at 180\u00b0 gives the electron 5.41 keV (Problem 47)"
+ },
+ {
+  "num": "6.5",
+  "slide": 34,
+  "title": "Which X Rays Can an Instrument Resolve?",
+  "section": "\u00a73.8 \u00b7 Compton effect",
+  "short": "With \u0394\u03bb/\u03bb = 0.40%: \u03bb = 8.14\u00d710\u207b\u00b9\u00b9 m at 30\u00b0, 6.08\u00d710\u207b\u00b9\u2070 m at 90\u00b0, 1.21\u00d710\u207b\u2079 m at 170\u00b0 (Problem 50)"
+ }
+]

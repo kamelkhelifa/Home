@@ -290,6 +290,26 @@ interactive:
             examples:
               - { num: "5.4", slide: 34, title: { en: Raising the Temperature of a Blackbody, ar: رفع درجة حرارة جسم أسود } }
               - { num: "5.5", slide: 35, title: { en: "How Much Does a Human Body Radiate?", ar: "كم يشعّ جسم الإنسان؟" } }
+      - chapter: 3
+        week: 6
+        title: { en: "The Experimental Basis of Quantum Physics (§3.6–3.8)", ar: "الأساس التجريبي لفيزياء الكم (§3.6–3.8)" }
+        path: assets/demos/phys229/week06
+        index: assets/demos/phys229/week06/index.html
+        sections:
+          - section: "3.6"
+            title: { en: Photoelectric Effect, ar: الظاهرة الكهروضوئية }
+            examples:
+              - { num: "6.1", slide: 14, title: { en: "h and φ from Two Stopping Potentials", ar: "h و φ من جهدَي إيقاف" } }
+              - { num: "6.2", slide: 15, title: { en: A Green Laser on a Cesium Photocathode, ar: ليزر أخضر على مهبط من السيزيوم } }
+          - section: "3.7"
+            title: { en: X-Ray Production, ar: إنتاج الأشعة السينية }
+            examples:
+              - { num: "6.3", slide: 22, title: { en: The Short-Wavelength Limit at 35 kV, ar: حد الطول الموجي الأقصر عند 35 kV } }
+          - section: "3.8"
+            title: { en: Compton Effect, ar: ظاهرة كومبتون }
+            examples:
+              - { num: "6.4", slide: 33, title: { en: Maximum Energy from a 40-keV Photon, ar: أقصى طاقة من فوتون طاقته 40 keV } }
+              - { num: "6.5", slide: 34, title: { en: "Which X Rays Can an Instrument Resolve?", ar: "أي أشعة سينية يستطيع جهاز أن يميّزها؟" } }
 
 materials: []
 exams: []
