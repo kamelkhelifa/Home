@@ -310,6 +310,26 @@ interactive:
             examples:
               - { num: "6.4", slide: 33, title: { en: Maximum Energy from a 40-keV Photon, ar: أقصى طاقة من فوتون طاقته 40 keV } }
               - { num: "6.5", slide: 34, title: { en: "Which X Rays Can an Instrument Resolve?", ar: "أي أشعة سينية يستطيع جهاز أن يميّزها؟" } }
+      - chapter: 4
+        week: 7
+        title: { en: "Structure of the Atom (§4.1–4.3)", ar: "بنية الذرة (§4.1–4.3)" }
+        path: assets/demos/phys229/week07
+        index: assets/demos/phys229/week07/index.html
+        sections:
+          - section: "4.1"
+            title: { en: The Atomic Models of Thomson and Rutherford, ar: نموذجا طومسون ورذرفورد للذرة }
+            examples:
+              - { num: "7.1", slide: 13, title: { en: "Is a 7.7-MeV Alpha Particle Relativistic?", ar: "هل جسيم ألفا طاقته 7.7 MeV نسبوي؟" } }
+          - section: "4.2"
+            title: { en: Rutherford Scattering, ar: استطارة رذرفورد }
+            examples:
+              - { num: "7.2", slide: 21, title: { en: Impact Parameters for 1° and 90°, ar: معاملا التصادم عند 1° و90° } }
+              - { num: "7.3", slide: 22, title: { en: A Gold Foil and a 5-MeV Beam, ar: رقاقة ذهب وحزمة طاقتها 5 MeV } }
+              - { num: "7.4", slide: 24, title: { en: Other Angles from One Count, ar: زوايا أخرى من عدّ واحد } }
+          - section: "4.3"
+            title: { en: The Classical Atomic Model, ar: النموذج الذري الكلاسيكي }
+            examples:
+              - { num: "7.5", slide: 34, title: { en: An Electron at the Nuclear Radius, ar: إلكترون عند نصف قطر النواة } }
 
 materials: []
 exams: []
