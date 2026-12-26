@@ -1,0 +1,32 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 5.4 - Raising the Temperature of a Blackbody", "Title"],
+
+Cell["PHYS 229 - Week 5 - Chapter 3 - Lecture slide 34 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Problem 19 (p. 125): (a) factor by which the power per unit area grows from 900 K to 2300 K; (b) temperature that doubles the power from 900 K. Stefan-Boltzmann law, Eq. (3.16).", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["h = 6.626*^-34; k = 1.381*^-23; c = 3.00*^8;
+planck[l_, t_] := 2 Pi c^2 h/l^5/(Exp[h c/(l k t)] - 1);
+rTot[t_] := NIntegrate[planck[l, t], {l, 10^-8, 10^-3}];", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ Column[{
+   Plot[{planck[l 10^-6, t1], planck[l 10^-6, t2]}, {l, 0.1, 10}, Frame -> True, FrameLabel -> {\"wavelength (micrometres)\", \"I (W/m^3)\"}, PlotRange -> All, PlotLegends -> {\"T1\", \"T2\"}, ImageSize -> 420],
+   Row[{\"(T2/T1)^4 = \", NumberForm[(t2/t1)^4, 4]}]}],
+ {{t1, 900, \"T1 (K)\"}, 300, 3000, 10, Appearance -> \"Labeled\"},
+ {{t2, 2300, \"T2 (K)\"}, 300, 3000, 10, Appearance -> \"Labeled\"}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["{\"(a) (book 42.7)\" -> (2300/900)^4, \"(a) by integration\" -> rTot[2300]/rTot[900], \"(b) (book 1070 K)\" -> 900 2^(1/4)}", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

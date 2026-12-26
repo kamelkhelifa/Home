@@ -1,0 +1,30 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 6.5 - Which X Rays Can an Instrument Resolve?", "Title"],
+
+Cell["PHYS 229 - Week 6 - Chapter 3 - Lecture slide 34 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Problem 50 (p. 127): resolution 0.40%. Incident wavelength needed to resolve the Compton-shifted photons at 30, 90 and 170 degrees, Eq. (3.42).", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["lc = 2.43*^-12;
+lamRes[res_, th_] := lc (1 - Cos[th])/res;", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ Column[{
+   LogLogPlot[{lc (1 - Cos[th Degree])/l, res/100}, {l, 10^-12, 10^-8}, Frame -> True, FrameLabel -> {\"lambda (m)\", \"dlambda/lambda\"}, ImageSize -> 420],
+   Row[{\"lambda = \", NumberForm[lamRes[res/100, th Degree], 3], \" m\"}]}],
+ {{th, 90, \"theta (deg)\"}, 5, 180, 1, Appearance -> \"Labeled\"}, {{res, 0.40, \"resolution (%)\"}, 0.05, 2, 0.01, Appearance -> \"Labeled\"}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["{\"(a) (book 8.14e-11 m)\" -> lamRes[0.004, 30 Degree], \"(b) (book 6.08e-10 m)\" -> lamRes[0.004, 90 Degree], \"(c) (book 1.21e-9 m)\" -> lamRes[0.004, 170 Degree]}", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

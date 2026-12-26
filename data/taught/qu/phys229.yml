@@ -267,6 +267,49 @@ interactive:
             examples:
               - { num: "4.4", slide: 31, title: { en: A 200-MeV Muon, ar: ميون طاقته 200 MeV } }
               - { num: "4.5", slide: 32, title: { en: Energy Released When a Neutron Decays, ar: الطاقة المنطلقة عند اضمحلال النيوترون } }
+      - chapter: 3
+        week: 5
+        title: { en: "The Experimental Basis of Quantum Physics (§3.1–3.5)", ar: "الأساس التجريبي لفيزياء الكم (§3.1–3.5)" }
+        path: assets/demos/phys229/week05
+        index: assets/demos/phys229/week05/index.html
+        sections:
+          - section: "3.1"
+            title: { en: Discovery of the X Ray and the Electron, ar: اكتشاف الأشعة السينية والإلكترون }
+            examples:
+              - { num: "5.1", slide: 9, title: { en: A Magnet in Thomson’s Apparatus, ar: مغناطيس في جهاز طومسون } }
+          - section: "3.2"
+            title: { en: Determination of Electron Charge, ar: تعيين شحنة الإلكترون }
+            examples:
+              - { num: "5.2", slide: 16, title: { en: An Oil Drop from Its Terminal Velocity, ar: قطرة زيت من سرعتها الحدية } }
+          - section: "3.4"
+            title: { en: Quantization, ar: التكميم }
+            examples:
+              - { num: "5.3", slide: 22, title: { en: A Proton and a Neutron from Quarks, ar: بروتون ونيوترون من الكواركات } }
+          - section: "3.5"
+            title: { en: Blackbody Radiation, ar: إشعاع الجسم الأسود }
+            examples:
+              - { num: "5.4", slide: 34, title: { en: Raising the Temperature of a Blackbody, ar: رفع درجة حرارة جسم أسود } }
+              - { num: "5.5", slide: 35, title: { en: "How Much Does a Human Body Radiate?", ar: "كم يشعّ جسم الإنسان؟" } }
+      - chapter: 3
+        week: 6
+        title: { en: "The Experimental Basis of Quantum Physics (§3.6–3.8)", ar: "الأساس التجريبي لفيزياء الكم (§3.6–3.8)" }
+        path: assets/demos/phys229/week06
+        index: assets/demos/phys229/week06/index.html
+        sections:
+          - section: "3.6"
+            title: { en: Photoelectric Effect, ar: الظاهرة الكهروضوئية }
+            examples:
+              - { num: "6.1", slide: 14, title: { en: "h and φ from Two Stopping Potentials", ar: "h و φ من جهدَي إيقاف" } }
+              - { num: "6.2", slide: 15, title: { en: A Green Laser on a Cesium Photocathode, ar: ليزر أخضر على مهبط من السيزيوم } }
+          - section: "3.7"
+            title: { en: X-Ray Production, ar: إنتاج الأشعة السينية }
+            examples:
+              - { num: "6.3", slide: 22, title: { en: The Short-Wavelength Limit at 35 kV, ar: حد الطول الموجي الأقصر عند 35 kV } }
+          - section: "3.8"
+            title: { en: Compton Effect, ar: ظاهرة كومبتون }
+            examples:
+              - { num: "6.4", slide: 33, title: { en: Maximum Energy from a 40-keV Photon, ar: أقصى طاقة من فوتون طاقته 40 keV } }
+              - { num: "6.5", slide: 34, title: { en: "Which X Rays Can an Instrument Resolve?", ar: "أي أشعة سينية يستطيع جهاز أن يميّزها؟" } }
 
 materials: []
 exams: []

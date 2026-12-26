@@ -1,0 +1,37 @@
+[
+ {
+  "num": "5.1",
+  "slide": 9,
+  "title": "A Magnet in Thomson\u2019s Apparatus",
+  "section": "\u00a73.1 \u00b7 Discovery of the x ray and the electron",
+  "short": "E = vB = 4.8\u00d710\u2074 V/m for no deflection; with B off the beam drops 10.6 cm over 2.0 cm (Problem 4)"
+ },
+ {
+  "num": "5.2",
+  "slide": 16,
+  "title": "An Oil Drop from Its Terminal Velocity",
+  "section": "\u00a73.2 \u00b7 Determination of electron charge",
+  "short": "Terminal speed 1.3 mm/s: r = 3.47 \u00b5m, m = 1.58\u00d710\u207b\u00b9\u00b3 kg, b = 1.19\u00d710\u207b\u2079 kg/s (Problems 6\u20138)"
+ },
+ {
+  "num": "5.3",
+  "slide": 22,
+  "title": "A Proton and a Neutron from Quarks",
+  "section": "\u00a73.4 \u00b7 Quantization",
+  "short": "Three quarks of charge \u00b1e/3 or \u00b12e/3 that add up to +e and to 0 (Problem 16)"
+ },
+ {
+  "num": "5.4",
+  "slide": 34,
+  "title": "Raising the Temperature of a Blackbody",
+  "section": "\u00a73.5 \u00b7 Blackbody radiation",
+  "short": "Stefan\u2013Boltzmann: 900 K \u2192 2300 K multiplies the power by 42.7; doubling it needs 1070 K (Problem 19)"
+ },
+ {
+  "num": "5.5",
+  "slide": 35,
+  "title": "How Much Does a Human Body Radiate?",
+  "section": "\u00a73.5 \u00b7 Blackbody radiation",
+  "short": "At 37 \u00b0C: \u03bbmax = 9.35 \u00b5m, about 807 W from 1.54 m\u00b2, 6.97\u00d710\u2077 J a day against 8.37\u00d710\u2076 J eaten (Problem 20)"
+ }
+]
