@@ -1,0 +1,29 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 7.4 - Other Angles from One Count", "Title"],
+
+Cell["PHYS 229 - Week 7 - Chapter 4 - Lecture slide 24 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Problem 9 (p. 160): 10,000 alpha particles are scattered beyond 50 degrees. How many beyond 90 degrees, and how many between 70 and 80 degrees? Eq. (4.12).", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["nBeyond[th_] := 10000 Cot[th/2]^2/Cot[25 Degree]^2;
+w[x_] := Sin[x]/Sin[x/2]^4;  (* Eq. (4.13) per unit angle *)
+nInt[a_, b_] := 10000 NIntegrate[w[x], {x, a, b}]/NIntegrate[w[x], {x, 50 Degree, Pi}];", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ Row[{\"N between \", lo, \" and \", hi, \" deg = \", NumberForm[nBeyond[lo Degree] - nBeyond[hi Degree], 5]}],
+ {{lo, 70, \"from (deg)\"}, 50, 179, 1, Appearance -> \"Labeled\"}, {{hi, 80, \"to (deg)\"}, 51, 180, 1, Appearance -> \"Labeled\"}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["{\"(a) (book 2170)\" -> nBeyond[90 Degree], \"(a) integral\" -> nInt[90 Degree, Pi], \"(b) (book 1347)\" -> nBeyond[70 Degree] - nBeyond[80 Degree], \"(b) integral\" -> nInt[70 Degree, 80 Degree]}", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

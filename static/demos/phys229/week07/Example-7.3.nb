@@ -1,0 +1,32 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 7.3 - A Gold Foil and a 5-MeV Beam", "Title"],
+
+Cell["PHYS 229 - Week 7 - Chapter 4 - Lecture slide 22 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Problem 8 (p. 160): fraction of 5-MeV alpha particles scattered beyond 8 degrees by a 1e-8 m gold foil (n = 5.90e28 m^-3, Example 4.2), Eq. (4.12).", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["ke2 = 1.44*^-9; n = 5.90*^28;
+frac[k_, th_, t_] := Pi n t (2 79 ke2/(2 k))^2 Cot[th/2]^2;
+(* Eq. (4.13) integrated over solid angle beyond th *)
+fracInt[k_, th_, t_] := NIntegrate[n t (2 79 ke2/(2 k))^2/4/Sin[x/2]^4 2 Pi Sin[x], {x, th, Pi}];", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ Column[{
+   LogPlot[frac[k 10^6, x Degree, t 10^-9], {x, 1, 179}, Frame -> True, FrameLabel -> {\"theta (deg)\", \"fraction\"}, ImageSize -> 420, GridLines -> {{th}, None}],
+   Row[{\"f = \", NumberForm[frac[k 10^6, th Degree, t 10^-9], 3]}]}],
+ {{th, 8, \"theta (deg)\"}, 1, 179, 1, Appearance -> \"Labeled\"}, {{k, 5, \"K (MeV)\"}, 1, 20, 0.1, Appearance -> \"Labeled\"}, {{t, 10, \"thickness (nm)\"}, 1, 100, 1, Appearance -> \"Labeled\"}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["{\"f (book 1.96e-4)\" -> frac[5*^6, 8 Degree, 10^-8], \"by integrating Eq. (4.13)\" -> fracInt[5*^6, 8 Degree, 10^-8]}", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

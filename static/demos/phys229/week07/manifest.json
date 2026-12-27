@@ -1,0 +1,37 @@
+[
+ {
+  "num": "7.1",
+  "slide": 13,
+  "title": "Is a 7.7-MeV Alpha Particle Relativistic?",
+  "section": "\u00a74.1 \u00b7 The atomic models of Thomson and Rutherford",
+  "short": "Nonrelativistic 0.06428c against relativistic 0.06418c: a 0.16% error (Problem 2)"
+ },
+ {
+  "num": "7.2",
+  "slide": 21,
+  "title": "Impact Parameters for 1\u00b0 and 90\u00b0",
+  "section": "\u00a74.2 \u00b7 Rutherford scattering",
+  "short": "A 7.7-MeV alpha scattered by gold at 1\u00b0 passes 1.69\u00d710\u207b\u00b9\u00b2 m from the nucleus; at 90\u00b0, 1.48\u00d710\u207b\u00b9\u2074 m (Problem 5)"
+ },
+ {
+  "num": "7.3",
+  "slide": 22,
+  "title": "A Gold Foil and a 5-MeV Beam",
+  "section": "\u00a74.2 \u00b7 Rutherford scattering",
+  "short": "5-MeV alphas on 10\u207b\u2078 m of gold: a fraction 1.96\u00d710\u207b\u2074 is scattered beyond 8\u00b0 (Problem 8)"
+ },
+ {
+  "num": "7.4",
+  "slide": 24,
+  "title": "Other Angles from One Count",
+  "section": "\u00a74.2 \u00b7 Rutherford scattering",
+  "short": "10,000 alphas beyond 50\u00b0: 2170 go beyond 90\u00b0 and 1347 land between 70\u00b0 and 80\u00b0 (Problem 9)"
+ },
+ {
+  "num": "7.5",
+  "slide": 34,
+  "title": "An Electron at the Nuclear Radius",
+  "section": "\u00a74.3 \u00b7 The classical atomic model",
+  "short": "Orbiting at 1.2\u00d710\u207b\u00b9\u2075 m, the planetary model needs v = 1.53c and E = \u2212600 keV: neither is reasonable (Problem 14)"
+ }
+]
