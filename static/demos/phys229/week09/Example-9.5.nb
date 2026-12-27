@@ -1,0 +1,30 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 9.5 - Name That Element", "Title"],
+
+Cell["PHYS 229 - Week 9 - Chapter 4 - Lecture slide 34 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Problem 44 (p. 162): an unknown x-ray target has its longest K-series wavelengths at 0.155 nm and 0.131 nm. Which element is it?", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["r = 1.0973731*^7;
+zFrom[l_, n_] := 1 + Sqrt[1/(r l 10^-9 (1 - 1/n^2))];  (* l in nm *)
+lamK[z_, n_] := 10^9/(r (z - 1)^2 (1 - 1/n^2));  (* nm *)
+miss[z_, la_, lb_] := Sqrt[(lamK[z, 2]/la - 1)^2 + (lamK[z, 3]/lb - 1)^2];", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ Row[{\"Z from K-alpha = \", NumberForm[zFrom[la, 2], 4], \";  Z from K-beta = \", NumberForm[zFrom[lb, 3], 4], \";  element: \", ElementData[Round[(zFrom[la, 2] + zFrom[lb, 3])/2], \"Name\"]}],
+ {{la, 0.155, \"K-alpha (nm)\"}, 0.05, 0.3, 0.001, Appearance -> \"Labeled\"}, {{lb, 0.131, \"K-beta (nm)\"}, 0.04, 0.3, 0.001, Appearance -> \"Labeled\"}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["{\"Z from each line\" -> {zFrom[0.155, 2], zFrom[0.131, 3]}, \"best whole Z by search\" -> First[MinimalBy[Range[13, 60], miss[#, 0.155, 0.131] &]]}", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

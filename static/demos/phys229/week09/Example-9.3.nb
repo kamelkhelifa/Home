@@ -1,0 +1,33 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 9.3 - Rydberg Constants of Three Ions", "Title"],
+
+Cell["PHYS 229 - Week 9 - Chapter 4 - Lecture slide 22 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Problem 36 (p. 162): Rydberg constant for the single-electron ions of helium, potassium and uranium, compared with R_inf (Eq. 4.37).", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["rinf = 1.0973731*^7; m = 0.0005485799;  (* m^-1, u *)
+ryd[mm_] := rinf/(1 + m/mm);
+pct[mm_] := 100 (1 - ryd[mm]/rinf);
+(* second form of Eq. (4.37), SI units *)
+u = 1.66053907*^-27; q = 1.602176634*^-19; hb = 1.054571817*^-34; cc = 2.99792458*^8; k = 8.9875518*^9;
+rydSI[mm_] := With[{mu = m mm/(m + mm) u}, mu (k q^2)^2/(4 Pi cc hb^3)];", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ Column[{LogLogPlot[pct[x], {x, 1, 300}, Frame -> True, FrameLabel -> {\"M (u)\", \"% below R_inf\"}, GridLines -> {{mm}, None}, ImageSize -> 420],
+   Row[{\"R = \", NumberForm[ryd[mm], 8], \" 1/m;  below R_inf by \", NumberForm[pct[mm], 3], \" %\"}]}],
+ {{mm, 4.0026, \"M (u)\"}, {4.0026 -> \"He\", 38.963708 -> \"K\", 238.05078 -> \"U\"}}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["Table[{name, NumberForm[ryd[mm], 8], NumberForm[rydSI[mm], 8], NumberForm[pct[mm], 3]}, {name, {\"He+\", \"K\", \"U\"}}, {mm, {name /. {\"He+\" -> 4.0026, \"K\" -> 38.963708, \"U\" -> 238.05078}}}]", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

@@ -330,6 +330,26 @@ interactive:
             title: { en: The Classical Atomic Model, ar: النموذج الذري الكلاسيكي }
             examples:
               - { num: "7.5", slide: 34, title: { en: An Electron at the Nuclear Radius, ar: إلكترون عند نصف قطر النواة } }
+      - chapter: 4
+        week: 9
+        title: { en: "Structure of the Atom (§4.4–4.6)", ar: "بنية الذرة (§4.4–4.6)" }
+        path: assets/demos/phys229/week09
+        index: assets/demos/phys229/week09/index.html
+        sections:
+          - section: "4.4"
+            title: { en: The Bohr Model of the Hydrogen Atom, ar: نموذج بور لذرة الهيدروجين }
+            examples:
+              - { num: "9.1", slide: 10, title: { en: "One Electron, Three Nuclei", ar: "إلكترون واحد وثلاث نوى" } }
+              - { num: "9.2", slide: 11, title: { en: "Which Levels? Two Photons", ar: "أي مستويين؟ فوتونان" } }
+          - section: "4.5"
+            title: { en: Successes and Failures of the Bohr Model, ar: نجاحات نموذج بور وإخفاقاته }
+            examples:
+              - { num: "9.3", slide: 22, title: { en: Rydberg Constants of Three Ions, ar: ثابت ريدبرغ لثلاثة أيونات } }
+          - section: "4.6"
+            title: { en: Characteristic X-Ray Spectra and Atomic Number, ar: الأطياف السينية المميزة والعدد الذري }
+            examples:
+              - { num: "9.4", slide: 33, title: { en: The K Series of Molybdenum, ar: سلسلة K للموليبدينوم } }
+              - { num: "9.5", slide: 34, title: { en: Name That Element, ar: ما هذا العنصر؟ } }
 
 materials: []
 exams: []
