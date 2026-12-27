@@ -350,6 +350,29 @@ interactive:
             examples:
               - { num: "9.4", slide: 33, title: { en: The K Series of Molybdenum, ar: سلسلة K للموليبدينوم } }
               - { num: "9.5", slide: 34, title: { en: Name That Element, ar: ما هذا العنصر؟ } }
+      - chapter: 5
+        week: 10
+        title: { en: "Wave Properties of Matter and Quantum Mechanics I (§5.1–5.4)", ar: "الخواص الموجية للمادة وميكانيكا الكم I (§5.1–5.4)" }
+        path: assets/demos/phys229/week10
+        index: assets/demos/phys229/week10/index.html
+        sections:
+          - section: "5.1"
+            title: { en: X-Ray Scattering, ar: تشتت الأشعة السينية }
+            examples:
+              - { num: "10.1", slide: 10, title: { en: "What X Rays Did the Crystal Diffract?", ar: "أي أشعة سينية حادت عن البلورة؟" } }
+          - section: "5.2"
+            title: { en: De Broglie Waves, ar: موجات دي بروي }
+            examples:
+              - { num: "10.2", slide: 17, title: { en: An Electron Through 3.00 kV, ar: إلكترون عبر فرق جهد 3.00 kV } }
+              - { num: "10.3", slide: 18, title: { en: "Same Wavelength, Four Particles", ar: "طول موجي واحد وأربعة جسيمات" } }
+          - section: "5.3"
+            title: { en: Electron Scattering, ar: تشتت الإلكترونات }
+            examples:
+              - { num: "10.4", slide: 25, title: { en: Reading a Davisson–Germer Peak, ar: قراءة قمة ديفيسون–جيرمر } }
+          - section: "5.4"
+            title: { en: Wave Motion, ar: الحركة الموجية }
+            examples:
+              - { num: "10.5", slide: 36, title: { en: Slow and Fast Electrons as Waves, ar: إلكترونات بطيئة وسريعة بوصفها موجات } }
 
 materials: []
 exams: []

@@ -1,0 +1,33 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 10.5 - Slow and Fast Electrons as Waves", "Title"],
+
+Cell["PHYS 229 - Week 10 - Chapter 5 - Lecture slide 36 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Problem 24 (p. 200): electrons of kinetic energy 6.0 eV and 600 keV. Find the de Broglie wavelength, particle speed, phase velocity and group velocity.", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["hc = 1240; mc2 = 511000;  (* eV nm, eV *)
+pc[k_] := Sqrt[k^2 + 2 mc2 k];
+lam[k_] := hc/pc[k];
+beta[k_] := pc[k]/(k + mc2);  (* u_gr/c *)
+phase[k_] := (k + mc2)/pc[k];  (* v_ph/c *)
+betaGamma[k_] := Sqrt[1 - 1/(1 + k/mc2)^2];  (* particle speed from gamma *)", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ Column[{LogLogPlot[{beta[x], phase[x]}, {x, 1, 10^7}, PlotLegends -> {\"u_gr/c\", \"v_ph/c\"}, Frame -> True, FrameLabel -> {\"K (eV)\", \"speed / c\"}, GridLines -> {{k}, None}, ImageSize -> 420],
+   Row[{\"wavelength = \", ScientificForm[lam[k], 3], \" nm;  v = u_gr = \", NumberForm[beta[k], 4], \" c;  v_ph = \", NumberForm[phase[k], 4], \" c\"}]}],
+ {{k, 6., \"K\"}, {6. -> \"6.0 eV\", 600000. -> \"600 keV\"}}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["Table[{k, \"wavelength (nm)\" -> lam[k], \"v/c from gamma\" -> betaGamma[k], \"u_gr/c\" -> beta[k], \"v_ph/c\" -> phase[k]}, {k, {6., 600000.}}]", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]
