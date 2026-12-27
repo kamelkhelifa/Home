@@ -1,0 +1,31 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 13.2 - A Nitrogen Atom on a Spring", "Title"],
+
+Cell["PHYS 229 - Week 13 - Chapter 6 - Lecture slide 21 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Problem 35 (p. 242): a nitrogen atom of mass 2.32*10^-26 kg oscillates in one dimension at 10^13 Hz. Find its effective force constant and quantized energy levels.", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["m = 2.32*^-26; h = 6.62607*^-34; e = 1.602177*^-19; hbar = h/(2 Pi);
+kap[f_] := 4 Pi^2 f^2 m;  (* N/m *)
+en[n_, f_] := (n + 1/2) h f/e;  (* eV *)
+psi[n_, u_] := HermiteH[n, u] Exp[-u^2/2]/Sqrt[2^n n! Sqrt[Pi]];  (* u = Sqrt[m w/hbar] x *)", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ Column[{Plot[psi[n, u]^2, {u, -5, 5}, PlotRange -> {0, 0.65}, Filling -> Axis, GridLines -> {{-Sqrt[2 n + 1], Sqrt[2 n + 1]}, None}, Frame -> True, FrameLabel -> {\"x in units of Sqrt[hbar/(m w)]\", \"probability density\"}, ImageSize -> 420],
+   Row[{\"force constant = \", NumberForm[kap[10^g], 4], \" N/m;  energy of this level = \", NumberForm[en[n, 10^g], 4], \" eV\"}]}],
+ {{n, 0, \"n\"}, Range[0, 5]}, {{g, 13., \"log10 f (Hz)\"}, 12, 14, Appearance -> \"Labeled\"}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["{\"force constant (N/m)\" -> kap[1.*^13], \"levels (eV)\" -> Table[en[n, 1.*^13], {n, 0, 3}], \"normalized\" -> Table[NIntegrate[psi[n, u]^2, {u, -12, 12}], {n, 0, 3}]}", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

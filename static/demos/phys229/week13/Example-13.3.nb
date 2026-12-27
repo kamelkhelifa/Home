@@ -1,0 +1,31 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 13.3 - Vibrations of the H₂ Molecule", "Title"],
+
+Cell["PHYS 229 - Week 13 - Chapter 6 - Lecture slide 22 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Problem 39 (p. 242): H2 as a simple harmonic oscillator with k = 1.1*10^3 N/m. Find the energy levels and the wavelengths emitted from the third excited state down to the ground state.", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["hbar = 1.0545718*^-34; e = 1.602177*^-19; mH = 1.673*^-27; hc = 1240;  (* SI; eV nm *)
+hw[k_] := hbar Sqrt[k/(mH/2)]/e;  (* eV *)
+en[n_, k_] := (n + 1/2) hw[k];
+wave[d_, k_] := hc/(d hw[k]);  (* nm, for a jump of d levels *)", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ Column[{Graphics[Table[{Thick, Line[{{0, n}, {1, n}}], Text[Row[{\"n = \", n, \":  \", NumberForm[en[n, k], 3], \" eV\"}], {1.4, n}]}, {n, 0, 3}], ImageSize -> 340],
+   Row[{\"wavelengths (nm): \", NumberForm[Table[wave[d, k], {d, 3}], 4]}]}],
+ {{k, 1100, \"force constant (N/m)\"}, 100, 2500, 10, Appearance -> \"Labeled\"}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["{\"hbar w (eV)\" -> hw[1100.], \"levels (eV)\" -> Table[en[n, 1100.], {n, 0, 3}], \"wavelengths (nm)\" -> Table[wave[d, 1100.], {d, 3}]}", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

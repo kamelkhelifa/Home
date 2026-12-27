@@ -1,0 +1,37 @@
+[
+ {
+  "num": "13.1",
+  "slide": 9,
+  "title": "Finite against Infinite Well",
+  "section": "\u00a76.4 \u00b7 Finite square-well potential",
+  "short": "Finite against infinite square well: longer wavelengths, lower energies, and a finite number of levels (Problem 23)"
+ },
+ {
+  "num": "13.2",
+  "slide": 21,
+  "title": "A Nitrogen Atom on a Spring",
+  "section": "\u00a76.6 \u00b7 Simple harmonic oscillator",
+  "short": "A nitrogen atom oscillating at 10\u00b9\u00b3 Hz: \u03ba = 91.6 N/m and equally spaced levels, 0.0414 eV apart (Problem 35)"
+ },
+ {
+  "num": "13.3",
+  "slide": 22,
+  "title": "Vibrations of the H\u2082 Molecule",
+  "section": "\u00a76.6 \u00b7 Simple harmonic oscillator",
+  "short": "H\u2082 as an oscillator: levels 0.755 eV apart, and photons of 1643, 821 and 548 nm from the third excited state (Problem 39)"
+ },
+ {
+  "num": "13.4",
+  "slide": 29,
+  "title": "A Transparent Barrier",
+  "section": "\u00a76.7 \u00b7 Barriers and tunneling",
+  "short": "12.0-eV electrons over a 4.2-eV barrier: no reflection at 0.220 nm, maximum reflection at 0.110 nm (Problem 45)"
+ },
+ {
+  "num": "13.5",
+  "slide": 36,
+  "title": "Alpha Particle at a Barrier",
+  "section": "\u00a76.7 \u00b7 Barriers and tunneling",
+  "short": "A 5.0-MeV alpha particle through a square barrier: 8.4 \u00d7 10\u207b\u00b9\u2076; twice the height, 4.4 \u00d7 10\u207b\u00b2\u2075; twice the width, 2.0 \u00d7 10\u207b\u00b3\u00b9 (Problem 42)"
+ }
+]

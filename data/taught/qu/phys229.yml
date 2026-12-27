@@ -416,6 +416,26 @@ interactive:
             examples:
               - { num: "12.4", slide: 34, title: { en: Thirds of the Box, ar: أثلاث الصندوق } }
               - { num: "12.5", slide: 35, title: { en: Photons from a 0.70-nm Well, ar: "فوتونات من بئر عرضها 0.70 nm" } }
+      - chapter: 6
+        week: 13
+        title: { en: "Quantum Mechanics II (§6.4, 6.6, 6.7)", ar: "ميكانيكا الكم II (§6.4، 6.6، 6.7)" }
+        path: assets/demos/phys229/week13
+        index: assets/demos/phys229/week13/index.html
+        sections:
+          - section: "6.4"
+            title: { en: Finite Square-Well Potential, ar: جهد البئر المربعة المحدودة }
+            examples:
+              - { num: "13.1", slide: 9, title: { en: Finite against Infinite Well, ar: البئر المحدودة مقابل البئر اللانهائية } }
+          - section: "6.6"
+            title: { en: Simple Harmonic Oscillator, ar: المهتز التوافقي البسيط }
+            examples:
+              - { num: "13.2", slide: 21, title: { en: A Nitrogen Atom on a Spring, ar: ذرة نيتروجين على نابض } }
+              - { num: "13.3", slide: 22, title: { en: Vibrations of the H₂ Molecule, ar: "اهتزازات جزيء H₂" } }
+          - section: "6.7"
+            title: { en: Barriers and Tunneling, ar: الحواجز والنفق }
+            examples:
+              - { num: "13.4", slide: 29, title: { en: A Transparent Barrier, ar: حاجز شفاف } }
+              - { num: "13.5", slide: 36, title: { en: Alpha Particle at a Barrier, ar: جسيم ألفا أمام حاجز } }
 
 materials: []
 exams: []
