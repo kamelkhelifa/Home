@@ -1,0 +1,37 @@
+[
+ {
+  "num": "9.1",
+  "slide": 10,
+  "title": "One Electron, Three Nuclei",
+  "section": "\u00a74.4 \u00b7 The Bohr model of the hydrogen atom",
+  "short": "E\u2081 = \u2212Z\u00b2E\u2080: \u221213.6 eV for H, \u221254.4 eV for He\u207a and \u2212122.4 eV for Li\u207a\u207a, the most strongly bound (Problem 22)"
+ },
+ {
+  "num": "9.2",
+  "slide": 11,
+  "title": "Which Levels? Two Photons",
+  "section": "\u00a74.4 \u00b7 The Bohr model of the hydrogen atom",
+  "short": "A 410-nm photon lifts hydrogen from n = 2 to n = 6; a 95-nm photon is emitted from n = 5 to n = 1 (Problems 23 and 24)"
+ },
+ {
+  "num": "9.3",
+  "slide": 22,
+  "title": "Rydberg Constants of Three Ions",
+  "section": "\u00a74.5 \u00b7 Successes and failures of the Bohr model",
+  "short": "R = R\u221e/(1 + m/M): below R\u221e by 0.014% for He\u207a, 0.0014% for K and 0.00023% for U (Problem 36)"
+ },
+ {
+  "num": "9.4",
+  "slide": 33,
+  "title": "The K Series of Molybdenum",
+  "section": "\u00a74.6 \u00b7 Characteristic x-ray spectra and atomic number",
+  "short": "Molybdenum\u2019s K series: 72.3, 61.0 and 57.8 pm, with the series limit at 54.2 pm (Problem 43)"
+ },
+ {
+  "num": "9.5",
+  "slide": 34,
+  "title": "Name That Element",
+  "section": "\u00a74.6 \u00b7 Characteristic x-ray spectra and atomic number",
+  "short": "K lines at 0.155 nm and 0.131 nm both give Z = 29: the target is copper (Problem 44)"
+ }
+]
