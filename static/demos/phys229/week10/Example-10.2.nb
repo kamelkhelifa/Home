@@ -1,0 +1,34 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 10.2 - An Electron Through 3.00 kV", "Title"],
+
+Cell["PHYS 229 - Week 10 - Chapter 5 - Lecture slide 17 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Problem 15 (p. 200): an electron at rest is accelerated through 3.00 kV. Find its wavelength, momentum, kinetic energy and total energy.", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["hc = 1240; mc2 = 511000;  (* eV nm, eV *)
+pc[v_] := Sqrt[(v + mc2)^2 - mc2^2];
+lam[v_] := hc/pc[v];  (* nm *)
+lamNR[v_] := hc/Sqrt[2 mc2 v];
+(* independent: SI units *)
+q = 1.602176634*^-19; me = 9.1093837*^-31; c = 2.99792458*^8; h = 6.62607015*^-34;
+lamSI[v_] := 10^9 h c/Sqrt[(q v + me c^2)^2 - (me c^2)^2];", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ Column[{LogLogPlot[{lam[x], lamNR[x]}, {x, 10, 10^6}, PlotLegends -> {\"relativistic\", \"Eq. (5.7)\"}, Frame -> True, FrameLabel -> {\"V0 (V)\", \"wavelength (nm)\"}, GridLines -> {{10^e}, None}, ImageSize -> 420],
+   Row[{\"V0 = \", NumberForm[10.^e, 4], \" V;  pc = \", NumberForm[pc[10.^e]/1000, 4], \" keV;  wavelength = \", NumberForm[1000 lam[10.^e], 4], \" pm\"}]}],
+ {{e, Log10[3000.], \"log10 V0\"}, 1, 6}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["{\"K (keV)\" -> 3.00, \"E (keV)\" -> (3000 + mc2)/1000., \"pc (keV)\" -> pc[3000.]/1000, \"wavelength (pm)\" -> 1000 lam[3000.], \"SI units (pm)\" -> 1000 lamSI[3000.]}", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

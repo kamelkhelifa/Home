@@ -1,0 +1,37 @@
+[
+ {
+  "num": "10.1",
+  "slide": 10,
+  "title": "What X Rays Did the Crystal Diffract?",
+  "section": "\u00a75.1 \u00b7 X-ray scattering",
+  "short": "A first-order peak at 12.8\u00b0 from KCl means 0.139-nm, 8.91-keV x rays; orders 2, 3 and 4 can also be seen (Problem 3)"
+ },
+ {
+  "num": "10.2",
+  "slide": 17,
+  "title": "An Electron Through 3.00 kV",
+  "section": "\u00a75.2 \u00b7 De Broglie waves",
+  "short": "Through 3.00 kV: K = 3.00 keV, E = 514 keV, p = 55.5 keV/c and \u03bb = 22.4 pm (Problem 15)"
+ },
+ {
+  "num": "10.3",
+  "slide": 18,
+  "title": "Same Wavelength, Four Particles",
+  "section": "\u00a75.2 \u00b7 De Broglie waves",
+  "short": "For \u03bb = 0.13 nm: photon 9.54 keV, electron 89.0 eV, neutron 0.048 eV, alpha particle 0.012 eV (Problem 13)"
+ },
+ {
+  "num": "10.4",
+  "slide": 25,
+  "title": "Reading a Davisson\u2013Germer Peak",
+  "section": "\u00a75.3 \u00b7 Electron scattering",
+  "short": "A beam at \u03c6 = 32\u00b0 with D = 0.23 nm: planes 0.063 nm apart, \u03bb = 0.122 nm, p = 10.2 keV/c and K = 101 eV (Problem 19)"
+ },
+ {
+  "num": "10.5",
+  "slide": 36,
+  "title": "Slow and Fast Electrons as Waves",
+  "section": "\u00a75.4 \u00b7 Wave motion",
+  "short": "6.0 eV: \u03bb = 0.501 nm, v = u_gr = 1.45 \u00d7 10\u2076 m/s, v_ph = 206c. 600 keV: \u03bb = 1.26 pm, v = u_gr = 0.888c, v_ph = 1.13c (Problem 24)"
+ }
+]

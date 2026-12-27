@@ -1,0 +1,33 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 10.4 - Reading a Davisson–Germer Peak", "Title"],
+
+Cell["PHYS 229 - Week 10 - Chapter 5 - Lecture slide 25 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Problem 19 (p. 200): an intense electron beam at phi = 32 degrees from a crystal with D = 0.23 nm. Find d, and for first order the wavelength, momentum, kinetic and total energy.", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["hc = 1240; mc2 = 511000;  (* eV nm, eV *)
+plane[dd_, phi_] := dd Sin[phi Degree/2];
+lam[dd_, phi_] := dd Sin[phi Degree];
+pc[dd_, phi_] := hc/lam[dd, phi];
+total[dd_, phi_] := Sqrt[pc[dd, phi]^2 + mc2^2];
+kin[dd_, phi_] := pc[dd, phi]^2/(total[dd, phi] + mc2);", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ Column[{Plot[dd Sin[x Degree], {x, 0, 90}, Frame -> True, FrameLabel -> {\"phi (deg)\", \"wavelength (nm)\"}, Epilog -> {Red, PointSize[Large], Point[{phi, lam[dd, phi]}]}, ImageSize -> 420],
+   Row[{\"d = \", NumberForm[plane[dd, phi], 3], \" nm;  wavelength = \", NumberForm[lam[dd, phi], 3], \" nm;  pc = \", NumberForm[pc[dd, phi]/1000., 4], \" keV;  K = \", NumberForm[kin[dd, phi], 4], \" eV\"}]}],
+ {{phi, 32., \"phi (deg)\"}, 10, 85, 0.5, Appearance -> \"Labeled\"}, {{dd, 0.23, \"D (nm)\"}, 0.1, 0.5, 0.005, Appearance -> \"Labeled\"}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["{\"d (nm)\" -> plane[0.23, 32.], \"wavelength (nm)\" -> lam[0.23, 32.], \"2 d sin(theta) (nm)\" -> 2 plane[0.23, 32.] Sin[(90 - 16.) Degree], \"pc (keV)\" -> pc[0.23, 32.]/1000, \"K (eV)\" -> kin[0.23, 32.], \"p^2/2m (eV)\" -> pc[0.23, 32.]^2/(2 mc2), \"E (keV)\" -> NumberForm[total[0.23, 32.]/1000, 6]}", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

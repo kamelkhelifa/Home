@@ -1,0 +1,33 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 10.1 - What X Rays Did the Crystal Diffract?", "Title"],
+
+Cell["PHYS 229 - Week 10 - Chapter 5 - Lecture slide 10 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Problem 3 (p. 199): KCl, lattice spacing 0.314 nm, first Bragg peak at 12.8 degrees. Find the x-ray energy and the other observable orders.", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["hc = 1240;  (* eV nm *)
+lam[d_, th1_] := 2 d Sin[th1 Degree];
+energy[d_, th1_] := hc/lam[d, th1];
+nmax[d_, th1_] := Floor[1/Sin[th1 Degree]];
+angles[d_, th1_] := Table[ArcSin[n Sin[th1 Degree]]/Degree, {n, nmax[d, th1]}];
+int[th_, d_, l_] := Abs[Sum[Exp[2 Pi I j 2 d Sin[th Degree]/l], {j, 0, 9}]]^2/100;", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ Column[{Plot[int[th, d, lam[d, th1]], {th, 0, 90}, PlotRange -> {0, 1.05}, PlotPoints -> 300, Frame -> True, FrameLabel -> {\"theta (deg)\", \"intensity\"}, ImageSize -> 420],
+   Row[{\"wavelength = \", NumberForm[lam[d, th1], 4], \" nm;  E = \", NumberForm[energy[d, th1]/1000., 4], \" keV;  peaks at \", NumberForm[angles[d, th1], 4], \" deg\"}]}],
+ {{d, 0.314, \"d (nm)\"}, 0.1, 0.6, 0.001, Appearance -> \"Labeled\"}, {{th1, 12.8, \"first peak (deg)\"}, 10, 80, 0.1, Appearance -> \"Labeled\"}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["{\"wavelength (nm)\" -> lam[0.314, 12.8], \"E (eV)\" -> energy[0.314, 12.8], \"angles (deg)\" -> angles[0.314, 12.8], \"peaks of the summed waves\" -> Table[th /. Last[FindMaximum[int[th, 0.314, lam[0.314, 12.8]], {th, a}]], {a, {12.7, 26.2, 41.5, 62.2}}]}", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]
