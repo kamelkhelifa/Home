@@ -1,0 +1,31 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 11.1 - A Double Slit Visible to the Naked Eye", "Title"],
+
+Cell["PHYS 229 - Week 11 - Chapter 5 - Lecture slide 10 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Problem 35 (p. 201): two slits 2000 nm apart, screen at 80 cm, maxima 0.3 mm apart. What electron energy is required?", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["hc = 1240; mc2 = 511000;  (* eV nm, eV *)
+lam[y_, d_, l_] := d Sin[ArcTan[y/(1000 l)]];  (* y in mm, d in nm, l in m; result in nm *)
+kin[y_, d_, l_] := With[{pc = hc/lam[y, d, l]}, pc^2/(Sqrt[pc^2 + mc2^2] + mc2)];
+spacing[k_, d_, l_] := 1000 l Tan[ArcSin[hc/Sqrt[k^2 + 2 mc2 k]/d]];  (* mm *)", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ Column[{DensityPlot[Cos[Pi x/y]^2, {x, -1.5, 1.5}, {z, 0, 1}, PlotPoints -> 100, AspectRatio -> 0.3, ColorFunction -> GrayLevel, FrameLabel -> {\"mm on the screen\", None}, ImageSize -> 420],
+   Row[{\"wavelength = \", NumberForm[lam[y, d, l], 4], \" nm;  K = \", NumberForm[kin[y, d, l], 4], \" eV\"}]}],
+ {{y, 0.3, \"spacing (mm)\"}, 0.05, 1, 0.01, Appearance -> \"Labeled\"}, {{d, 2000, \"d (nm)\"}, 500, 5000, 50, Appearance -> \"Labeled\"}, {{l, 0.8, \"distance (m)\"}, 0.2, 2, 0.05, Appearance -> \"Labeled\"}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["{\"wavelength (nm)\" -> lam[0.3, 2000, 0.8], \"K (eV)\" -> kin[0.3, 2000, 0.8], \"p^2/2m (eV)\" -> (hc/lam[0.3, 2000, 0.8])^2/(2 mc2), \"spacing from K (mm)\" -> spacing[kin[0.3, 2000, 0.8], 2000, 0.8]}", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]
