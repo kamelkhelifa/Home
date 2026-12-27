@@ -1,0 +1,30 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 12.5 - Photons from a 0.70-nm Well", "Title"],
+
+Cell["PHYS 229 - Week 12 - Chapter 6 - Lecture slide 35 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Problem 21 (p. 241): an electron in an infinite square well of width 0.70 nm starts in n = 4. Which photon energies can be emitted as it goes to the ground state?", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["hc = 1240; mc2 = 511000;  (* eV nm, eV *)
+en[n_, l_] := n^2 hc^2/(8 mc2 l^2);  (* eV, l in nm *)
+photons[ni_, l_] := Flatten[Table[{Row[{i, \" -> \", f}], en[i, l] - en[f, l]}, {i, ni, 2, -1}, {f, i - 1, 1, -1}], 1];", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ Column[{Graphics[{Table[{Thick, Line[{{0, n^2}, {1, n^2}}], Text[Row[{\"n = \", n, \":  \", NumberForm[en[n, l], 4], \" eV\"}], {1.35, n^2}]}, {n, 4}]}, AspectRatio -> 0.9, ImageSize -> 320],
+   Grid[photons[ni, l], Frame -> All]}],
+ {{l, 0.7, \"width (nm)\"}, 0.3, 2, 0.05, Appearance -> \"Labeled\"}, {{ni, 4, \"initial n\"}, {2, 3, 4}}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["{\"levels (eV)\" -> Table[en[n, 0.7], {n, 4}], \"photons (eV)\" -> photons[4, 0.7], \"levels from the Schroedinger equation (eV)\" -> Quiet[(197.327^2/(2 mc2)) NDEigenvalues[{-u''[x], DirichletCondition[u[x] == 0, True]}, u[x], {x, 0, 0.7}, 4]]}", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

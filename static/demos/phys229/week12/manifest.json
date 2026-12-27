@@ -1,0 +1,37 @@
+[
+ {
+  "num": "12.1",
+  "slide": 15,
+  "title": "Normalizing on a Half-Line",
+  "section": "\u00a76.1 \u00b7 The Schr\u00f6dinger wave equation",
+  "short": "Total probability 1 for Ar e^(\u2212r/\u03b1) from 0 to \u221e requires A = 2/\u221a(\u03b1\u00b3) (Problem 5)"
+ },
+ {
+  "num": "12.2",
+  "slide": 22,
+  "title": "Average, Mean Square, Spread",
+  "section": "\u00a76.2 \u00b7 Expectation values",
+  "short": "Fifteen measurements: mean 4.25, mean square 18.25, standard deviation 0.469, the same from both formulas (Problem 8)"
+ },
+ {
+  "num": "12.3",
+  "slide": 23,
+  "title": "A Cosine Wave on an Interval",
+  "section": "\u00a76.2 \u00b7 Expectation values",
+  "short": "Two complex waves add to 2A cos x with A = 1/(2\u221a\u03c0); the probabilities are 0.119 and 0.205 (Problem 10)"
+ },
+ {
+  "num": "12.4",
+  "slide": 34,
+  "title": "Thirds of the Box",
+  "section": "\u00a76.3 \u00b7 Infinite square-well potential",
+  "short": "In the ground state the middle third holds 61% of the probability and each outer third 19.6% (Problem 17)"
+ },
+ {
+  "num": "12.5",
+  "slide": 35,
+  "title": "Photons from a 0.70-nm Well",
+  "section": "\u00a76.3 \u00b7 Infinite square-well potential",
+  "short": "A 0.70-nm well: from n = 4 the electron can emit six photon energies, from 2.30 to 11.5 eV (Problem 21)"
+ }
+]
