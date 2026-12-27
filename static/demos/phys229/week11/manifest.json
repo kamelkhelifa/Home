@@ -1,0 +1,37 @@
+[
+ {
+  "num": "11.1",
+  "slide": 10,
+  "title": "A Double Slit Visible to the Naked Eye",
+  "section": "\u00a75.5 \u00b7 Waves or particles?",
+  "short": "Maxima 0.3 mm apart at 80 cm need \u03bb = 0.75 nm, that is, electrons of only 2.67 eV (Problem 35)"
+ },
+ {
+  "num": "11.2",
+  "slide": 21,
+  "title": "How Sharp Is a Spectral Line?",
+  "section": "\u00a75.6 \u00b7 Uncertainty principle",
+  "short": "A 1.0 \u00d7 10\u207b\u00b9\u00b3 s lifetime makes a 4.7-eV photon uncertain by 3.3 meV, a 0.185-nm wide line at 264 nm (Problem 43)"
+ },
+ {
+  "num": "11.3",
+  "slide": 22,
+  "title": "An Alpha Particle Inside a Nucleus?",
+  "section": "\u00a75.6 \u00b7 Uncertainty principle",
+  "short": "A 5.5-MeV alpha particle has \u03bb = 6.12 fm, smaller than the 16-fm nucleus, and far more than the minimum 20.4 keV: it can exist inside (Problem 46)"
+ },
+ {
+  "num": "11.4",
+  "slide": 29,
+  "title": "Normalizing a Box Wave Function",
+  "section": "\u00a75.7 \u00b7 Probability, wave functions, and the Copenhagen interpretation",
+  "short": "Total probability 1 fixes the amplitude: A = \u221a(2/L), the same for the first three states of the box (Problems 48 and 52)"
+ },
+ {
+  "num": "11.5",
+  "slide": 35,
+  "title": "A Neutron in a Deuteron",
+  "section": "\u00a75.8 \u00b7 Particle in a box",
+  "short": "A neutron in a 3.1-fm box: E\u2081 = 21.3 MeV from the box, 2.16 MeV from the uncertainty principle, a factor \u03c0\u00b2 apart (Problem 37)"
+ }
+]

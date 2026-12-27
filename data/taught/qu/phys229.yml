@@ -373,6 +373,29 @@ interactive:
             title: { en: Wave Motion, ar: الحركة الموجية }
             examples:
               - { num: "10.5", slide: 36, title: { en: Slow and Fast Electrons as Waves, ar: إلكترونات بطيئة وسريعة بوصفها موجات } }
+      - chapter: 5
+        week: 11
+        title: { en: "Wave Properties of Matter and Quantum Mechanics I (§5.5–5.8)", ar: "الخواص الموجية للمادة وميكانيكا الكم I (§5.5–5.8)" }
+        path: assets/demos/phys229/week11
+        index: assets/demos/phys229/week11/index.html
+        sections:
+          - section: "5.5"
+            title: { en: "Waves or Particles?", ar: "موجات أم جسيمات؟" }
+            examples:
+              - { num: "11.1", slide: 10, title: { en: A Double Slit Visible to the Naked Eye, ar: شق مزدوج تُرى أهدابه بالعين المجردة } }
+          - section: "5.6"
+            title: { en: Uncertainty Principle, ar: مبدأ عدم اليقين }
+            examples:
+              - { num: "11.2", slide: 21, title: { en: "How Sharp Is a Spectral Line?", ar: "ما مدى حدة الخط الطيفي؟" } }
+              - { num: "11.3", slide: 22, title: { en: "An Alpha Particle Inside a Nucleus?", ar: "جسيم ألفا داخل النواة؟" } }
+          - section: "5.7"
+            title: { en: "Probability, Wave Functions, and the Copenhagen Interpretation", ar: "الاحتمال والدوال الموجية وتفسير كوبنهاغن" }
+            examples:
+              - { num: "11.4", slide: 29, title: { en: Normalizing a Box Wave Function, ar: تسوية الدالة الموجية في صندوق } }
+          - section: "5.8"
+            title: { en: Particle in a Box, ar: جسيم في صندوق }
+            examples:
+              - { num: "11.5", slide: 35, title: { en: A Neutron in a Deuteron, ar: نيوترون داخل ديوترون } }
 
 materials: []
 exams: []

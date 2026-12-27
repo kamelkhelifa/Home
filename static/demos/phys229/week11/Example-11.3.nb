@@ -1,0 +1,31 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 11.3 - An Alpha Particle Inside a Nucleus?", "Title"],
+
+Cell["PHYS 229 - Week 11 - Chapter 5 - Lecture slide 22 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Problem 46 (p. 201): de Broglie wavelength of a 5.5-MeV alpha particle from 241Am; could it exist inside the nucleus (diameter 1.6*10^-14 m)?", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["hc = 1240; hbc = 197.33; mc2 = 3727;  (* MeV fm, MeV fm, MeV *)
+lam[k_] := hc/Sqrt[2 mc2 k];
+lamRel[k_] := hc/Sqrt[k^2 + 2 mc2 k];
+kmin[l_] := hbc^2/(2 mc2 l^2);  (* MeV, Eq. (5.43) *)", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ Column[{Graphics[{LightGray, Disk[{0, 0}, l/2], Blue, Line[Table[{x, 0.15 l Sin[2 Pi x/lam[k]]}, {x, -l/2, l/2, l/400}]]}, ImageSize -> 320],
+   Row[{\"wavelength = \", NumberForm[lam[k], 4], \" fm;  minimum energy = \", NumberForm[1000 kmin[l], 4], \" keV\"}]}],
+ {{k, 5.5, \"K (MeV)\"}, 0.5, 10, 0.1, Appearance -> \"Labeled\"}, {{l, 16, \"diameter (fm)\"}, 4, 20, 0.5, Appearance -> \"Labeled\"}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["{\"wavelength (fm)\" -> lam[5.5], \"relativistic (fm)\" -> lamRel[5.5], \"Kmin (keV)\" -> 1000 kmin[16.]}", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]
