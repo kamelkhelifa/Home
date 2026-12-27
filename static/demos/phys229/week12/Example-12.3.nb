@@ -1,0 +1,29 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 12.3 - A Cosine Wave on an Interval", "Title"],
+
+Cell["PHYS 229 - Week 12 - Chapter 6 - Lecture slide 23 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Problem 10 (p. 241): normalize Psi = A (Exp[I x] + Exp[-I x]) on -Pi < x < Pi and find the probabilities for 0 < x < Pi/8 and 0 < x < Pi/4.", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["psi[x_] := (Exp[I x] + Exp[-I x])/(2 Sqrt[Pi]);
+prob[a_, b_] := Integrate[ComplexExpand[Conjugate[psi[x]] psi[x]], {x, a, b}];", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ With[{a = Min[x1, x2], b = Max[x1, x2]}, Column[{Show[Plot[Cos[x]^2/Pi, {x, -Pi, Pi}, Frame -> True, FrameLabel -> {\"x\", \"probability density\"}, ImageSize -> 420], Plot[Cos[x]^2/Pi, {x, a, b + 0.0001}, Filling -> Axis]],
+   Row[{\"probability = \", NumberForm[NIntegrate[Cos[x]^2/Pi, {x, a, b}], 4]}]}]],
+ {{x1, 0, \"x1\"}, -Pi, Pi, Pi/16}, {{x2, Pi/4, \"x2\"}, -Pi, Pi, Pi/16}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["{\"total\" -> prob[-Pi, Pi], \"(a)\" -> {prob[0, Pi/8], N[prob[0, Pi/8]]}, \"(b)\" -> {prob[0, Pi/4], N[prob[0, Pi/4]]}}", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

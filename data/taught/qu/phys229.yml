@@ -396,6 +396,26 @@ interactive:
             title: { en: Particle in a Box, ar: جسيم في صندوق }
             examples:
               - { num: "11.5", slide: 35, title: { en: A Neutron in a Deuteron, ar: نيوترون داخل ديوترون } }
+      - chapter: 6
+        week: 12
+        title: { en: "Quantum Mechanics II (§6.1–6.3)", ar: "ميكانيكا الكم II (§6.1–6.3)" }
+        path: assets/demos/phys229/week12
+        index: assets/demos/phys229/week12/index.html
+        sections:
+          - section: "6.1"
+            title: { en: The Schrödinger Wave Equation, ar: معادلة شرودنغر الموجية }
+            examples:
+              - { num: "12.1", slide: 15, title: { en: Normalizing on a Half-Line, ar: التسوية على نصف مستقيم } }
+          - section: "6.2"
+            title: { en: Expectation Values, ar: القيم المتوقعة }
+            examples:
+              - { num: "12.2", slide: 22, title: { en: "Average, Mean Square, Spread", ar: "المتوسط ومتوسط المربع والتشتت" } }
+              - { num: "12.3", slide: 23, title: { en: A Cosine Wave on an Interval, ar: موجة جيب تمام على فترة محدودة } }
+          - section: "6.3"
+            title: { en: Infinite Square-Well Potential, ar: جهد البئر المربعة اللانهائية }
+            examples:
+              - { num: "12.4", slide: 34, title: { en: Thirds of the Box, ar: أثلاث الصندوق } }
+              - { num: "12.5", slide: 35, title: { en: Photons from a 0.70-nm Well, ar: "فوتونات من بئر عرضها 0.70 nm" } }
 
 materials: []
 exams: []

@@ -1,0 +1,31 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 12.2 - Average, Mean Square, Spread", "Title"],
+
+Cell["PHYS 229 - Week 12 - Chapter 6 - Lecture slide 22 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Problem 8 (pp. 240-241): average, average square and standard deviation of 15 measurements; show that both formulas for sigma agree.", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["data = {3.4, 3.9, 5.2, 4.7, 4.1, 3.8, 3.9, 4.7, 4.1, 4.5, 3.8, 4.5, 4.8, 3.9, 4.4};
+avg[d_] := Total[d]/Length[d];
+sigma1[d_] := Sqrt[Total[(d - avg[d])^2]/Length[d]];
+sigma2[d_] := Sqrt[avg[d^2] - avg[d]^2];", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ With[{d = Take[data, k] + s}, Column[{NumberLinePlot[d, PlotRange -> {2, 7}, ImageSize -> 420],
+   Row[{\"<x> = \", NumberForm[avg[d], 4], \";  <x^2> = \", NumberForm[avg[d^2], 5], \";  sigma = \", NumberForm[sigma1[d], 3], \" = \", NumberForm[sigma2[d], 3]}]}]],
+ {{k, 15, \"measurements used\"}, 2, 15, 1, Appearance -> \"Labeled\"}, {{s, 0, \"add to every value\"}, -1, 1, 0.1, Appearance -> \"Labeled\"}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["{\"<x>\" -> avg[data], \"<x^2>\" -> avg[data^2], \"sigma, definition\" -> sigma1[data], \"sigma, shortcut\" -> sigma2[data], \"proof for any three values\" -> Simplify[avg[({p, q, r} - avg[{p, q, r}])^2] - (avg[{p, q, r}^2] - avg[{p, q, r}]^2)]}", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

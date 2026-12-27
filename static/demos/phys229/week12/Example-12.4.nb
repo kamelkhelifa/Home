@@ -1,0 +1,29 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 12.4 - Thirds of the Box", "Title"],
+
+Cell["PHYS 229 - Week 12 - Chapter 6 - Lecture slide 34 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Problem 17 (p. 241): probability that a particle in the ground state of the infinite square well is in each third of the box (Problem 18: first excited state).", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["psi[n_, x_] := Sqrt[2] Sin[n Pi x];  (* x in units of L *)
+third[n_, k_] := Integrate[psi[n, x]^2, {x, (k - 1)/3, k/3}];", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ Column[{Plot[{psi[n, x]^2, 1}, {x, 0, 1}, Filling -> {1 -> Axis}, GridLines -> {{1/3, 2/3}, None}, Frame -> True, FrameLabel -> {\"x/L\", \"L |psi|^2\"}, ImageSize -> 420],
+   Row[{\"thirds: \", NumberForm[N[Table[third[n, k], {k, 3}]], 4]}]}],
+ {{n, 1, \"n\"}, {1, 2, 3}}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["{\"ground state\" -> N[Table[third[1, k], {k, 3}]], \"sum\" -> Simplify[Sum[third[1, k], {k, 3}]], \"first excited state\" -> N[Table[third[2, k], {k, 3}]]}", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]
