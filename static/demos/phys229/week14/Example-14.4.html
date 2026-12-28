@@ -221,15 +221,19 @@ Eq. (9.20). Escape speed from near Earth’s surface: \(1.1\times10^{4}\ \mathrm
 </div></details>
 <details class="card fold"><summary><span aria-hidden="true" class="fold-caret"></span><span class="fold-chip">Solution</span><span class="fold-title">Step-by-step solution, as on the slides</span></summary><div class="fold-body">
 <ol class="steps">
-<li><strong>(a) The rms speeds.</strong> \[v_{\mathrm{rms}}(\mathrm{H_2})=\sqrt{\frac{3(1.381\times10^{-23}\ \mathrm{J/K})(293\ \mathrm{K})}{(2.02)(1.6605\times10^{-27}\ \mathrm{kg})}}=1902\ \mathrm{m/s}\]
-\[v_{\mathrm{rms}}(\mathrm{N_2})=(1902\ \mathrm{m/s})\sqrt{\frac{2.02}{28.0}}=511\ \mathrm{m/s}\]</li>
+<li><strong>(a) The rms speeds.</strong> \[v_{\mathrm{rms}}(\mathrm{H_2})=\sqrt{\frac{3kT}{m}}\]
+\[=\sqrt{\frac{3(1.381\times10^{-23})(293)\ \mathrm{J}}{(2.02)(1.6605\times10^{-27}\ \mathrm{kg})}}\]
+\[=1902\ \mathrm{m/s}\]
+\[v_{\mathrm{rms}}(\mathrm{N_2})=(1902\ \mathrm{m/s})\sqrt{\frac{2.02}{28.0}}\]
+\[=511\ \mathrm{m/s}\]</li>
 <li><strong>(b) Against the escape speed.</strong> Neither reaches \(v_{\mathrm{esc}}=1.1\times10^{4}\ \mathrm{m/s}\), but the exponential tail always holds a few faster molecules, and they escape. For
 \(\mathrm{N_2}\) that is \(22\,v_{\mathrm{rms}}\) out, negligible; for \(\mathrm{H_2}\) only \(5.8\,v_{\mathrm{rms}}\), far more.</li>
-<li><strong>The verdict.</strong> Over a long time the fast tail of hydrogen has leaked away; nitrogen, with its tail cut off much farther out, has stayed.</li>
+<li><strong>The verdict.</strong> Over a long time the hydrogen has leaked away through its fast tail; nitrogen, whose tail is cut off much farther out, has stayed.</li>
 </ol>
 <p><strong>Answer.</strong> (a) \(1902\ \mathrm{m/s}\) for \(\mathrm{H_2}\) and \(511\ \mathrm{m/s}\) for \(\mathrm{N_2}\); (b) molecules of \(\mathrm{H_2}\) exceed the escape speed far more often.</p>
-<p><strong>Key point.</strong> The rms speeds differ only by \(\sqrt{28.0/2.02}=3.7\), but the fraction that escapes sits in the tail, \(\propto e^{-\frac12\beta mv^{2}}\), where a factor of \(14\) in the
-mass is a factor of \(14\) in the exponent. Example 14.1 showed how fast such a tail dies.</p>
+<p><strong>Key point.</strong> The rms speeds differ only by \(\sqrt{28.0/2.02}=3.7\), but the fraction that escapes sits in the tail,
+\(\propto e^{-\frac12\beta mv^{2}}=e^{-\frac32(v/v_{\mathrm{rms}})^{2}}\). At \(1.1\times10^{4}\ \mathrm{m/s}\) this exponential is \(e^{-50}\) for \(\mathrm{H_2}\) but \(e^{-695}\) for
+\(\mathrm{N_2}\): a factor of \(14\) in the mass is a factor of \(14\) in the exponent. Example 14.1 showed how fast such a tail dies.</p>
 </div></details>
 <details class="card fold"><summary><span aria-hidden="true" class="fold-caret"></span><span class="fold-chip">Check</span><span class="fold-title">Check the numbers</span></summary><div class="fold-body">
 <p>The program finds \(v_{\mathrm{rms}}\) again without Eq. (9.20): it computes \(\overline{v^2}=\int_0^\infty v^2F(v)\,dv\) numerically and takes the square root.</p>

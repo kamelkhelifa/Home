@@ -219,15 +219,14 @@ and \(\bar v\) (right). The area under every curve is 1.</figcaption></figure>
 </div></details>
 <details class="card fold"><summary><span aria-hidden="true" class="fold-caret"></span><span class="fold-chip">Solution</span><span class="fold-title">Step-by-step solution, as on the slides</span></summary><div class="fold-body">
 <ol class="steps">
-<li><strong>(a) At 300 K.</strong> \[\sqrt{\frac{kT}{m}}=\sqrt{\frac{(1.381\times10^{-23}\ \mathrm{J/K})(300\ \mathrm{K})}{1.675\times10^{-27}\ \mathrm{kg}}}=1572.7\ \mathrm{m/s}\]
+<li><strong>(a) At 300 K.</strong> \[\sqrt{\frac{kT}{m}}=1572.7\ \mathrm{m/s}\]
 Then \(\bar v=\dfrac{4}{\sqrt{2\pi}}(1572.7\ \mathrm{m/s})=2510\ \mathrm{m/s}\) and \(v^{*}=\sqrt2\,(1572.7\ \mathrm{m/s})=2224\ \mathrm{m/s}\).</li>
 <li><strong>(b) At 630 K.</strong> Both speeds scale as \(\sqrt T\): multiply by \(\sqrt{630/300}=1.449\). This gives \(\bar v=3637\ \mathrm{m/s}\) and \(v^{*}=3223\ \mathrm{m/s}\).</li>
 <li><strong>Check the ratio.</strong> \(\bar v/v^{*}=2510/2224=1.13=\sqrt{4/\pi}\), Eq. (9.18), at both temperatures, as it must: the ratio of the speeds never depends on \(T\) or \(m\).</li>
 </ol>
 <p><strong>Answer.</strong> (a) \(\bar v=2510\ \mathrm{m/s}\), \(v^{*}=2220\ \mathrm{m/s}\); (b) \(\bar v=3640\ \mathrm{m/s}\), \(v^{*}=3220\ \mathrm{m/s}\).</p>
-<p><strong>Key point.</strong> In thermal equilibrium the speeds of the neutrons follow the Maxwell distribution at the temperature of the reactor: a few kilometers per second, with
-\(K^{*}=kT\approx0.03\) to \(0.05\ \mathrm{eV}\), Eq. (9.16). The de Broglie wavelength of such a neutron, \(0.1\) to \(0.2\ \mathrm{nm}\), is comparable to atomic spacings, which is what makes neutron
-diffraction work (p. 176).</p>
+<p><strong>Key point.</strong> A “thermal” neutron is in thermal equilibrium with its surroundings, so its speeds follow the Maxwell distribution at their temperature: a few kilometers per second, with
+\(K^{*}=kT\approx0.03\) to \(0.05\ \mathrm{eV}\), Eq. (9.16). Its de Broglie wavelength is \(0.1\) to \(0.2\ \mathrm{nm}\), the scale of neutron diffraction (p. 176).</p>
 </div></details>
 <details class="card fold"><summary><span aria-hidden="true" class="fold-caret"></span><span class="fold-chip">Check</span><span class="fold-title">Check the numbers</span></summary><div class="fold-body">
 <p>The program uses neither Eq. (9.15) nor Eq. (9.17) here. It searches for the peak of \(F(v)\) and computes \(\bar v=\int_0^\infty vF(v)\,dv\) numerically.</p>
