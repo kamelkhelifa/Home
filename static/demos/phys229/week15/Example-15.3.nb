@@ -1,0 +1,29 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 15.3 - A Half-Life from Two Measurements", "Title"],
+
+Cell["PHYS 229 - Week 15 - Chapter 12 - Lecture slide 30 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Problem 28 (p. 475): the activity of a sample decreases by a factor of five in one hour. What is its half-life?", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["lambda[f_, t_] := Log[f]/t;  (* from R = R0 Exp[-lambda t] *)
+half[f_, t_] := Log[2]/lambda[f, t];", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ Column[{Plot[Exp[-lambda[f, t] x], {x, 0, 2 t}, PlotRange -> {0, 1}, Epilog -> {Red, PointSize[0.02], Point[{{half[f, t], 1/2}, {t, 1/f}}]}, Frame -> True, FrameLabel -> {\"time (min)\", \"R/R0\"}, ImageSize -> 420],
+   Row[{\"half-life: \", NumberForm[half[f, t], 4], \" min\"}]}],
+ {{f, 5., \"factor\"}, 1.1, 20, 0.1, Appearance -> \"Labeled\"}, {{t, 60., \"time (min)\"}, 5, 240, 1, Appearance -> \"Labeled\"}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["{\"half-life (min)\" -> N[half[5, 60]], \"lambda (1/s)\" -> N[lambda[5, 3600]], \"numerical\" -> (x /. FindRoot[NDSolveValue[{y'[s] == -lambda[5., 60.] y[s], y[0] == 1}, y, {s, 0, 60}][x] == 1/2, {x, 20, 0, 60}])}", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]
