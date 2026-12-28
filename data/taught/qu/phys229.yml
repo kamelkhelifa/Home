@@ -436,6 +436,29 @@ interactive:
             examples:
               - { num: "13.4", slide: 29, title: { en: A Transparent Barrier, ar: حاجز شفاف } }
               - { num: "13.5", slide: 36, title: { en: Alpha Particle at a Barrier, ar: جسيم ألفا أمام حاجز } }
+      - chapter: 9
+        week: 14
+        title: { en: "Statistical Physics (§9.1–9.5)", ar: "الفيزياء الإحصائية (§9.1–9.5)" }
+        path: assets/demos/phys229/week14
+        index: assets/demos/phys229/week14/index.html
+        sections:
+          - section: "9.2"
+            title: { en: Maxwell Velocity Distribution, ar: توزيع ماكسويل للسرعات المتجهة }
+            examples:
+              - { num: "14.1", slide: 14, title: { en: Counting Molecules by Velocity, ar: عدّ الجزيئات بحسب السرعة المتجهة } }
+          - section: "9.3"
+            title: { en: Equipartition Theorem, ar: مبدأ تساوي التوزيع }
+            examples:
+              - { num: "14.2", slide: 22, title: { en: Spinning the Oxygen Molecule, ar: دوران جزيء الأكسجين } }
+          - section: "9.4"
+            title: { en: Maxwell Speed Distribution, ar: توزيع ماكسويل للسرعات }
+            examples:
+              - { num: "14.3", slide: 30, title: { en: Thermal Neutrons in a Reactor, ar: النيوترونات الحرارية في مفاعل } }
+              - { num: "14.4", slide: 31, title: { en: Why the Air Has No Hydrogen, ar: لماذا لا يحتوي الهواء على الهيدروجين } }
+          - section: "9.5"
+            title: { en: Classical and Quantum Statistics, ar: الإحصاء الكلاسيكي والكمومي }
+            examples:
+              - { num: "14.5", slide: 39, title: { en: "May We Use Maxwell–Boltzmann?", ar: "هل يصح استخدام إحصاء ماكسويل–بولتزمان؟" } }
 
 materials: []
 exams: []
