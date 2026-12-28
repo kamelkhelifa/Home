@@ -1,0 +1,31 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 14.2 - Spinning the Oxygen Molecule", "Title"],
+
+Cell["PHYS 229 - Week 14 - Chapter 9 - Lecture slide 22 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Problem 4 (p. 340): rotational inertia of O2 about the x and z axes, energy of the first rotational level about x, and the quantum number needed for that energy about z.", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["hbar = 1.05457*^-34; e = 1.602177*^-19; m = 16.00*1.6605*^-27;  (* SI *)
+ix[d_] := 2 m (d/2)^2;
+iz[r_] := 2 (2/5) m r^2;
+en[l_, i_] := hbar^2 l (l + 1)/(2 i)/e;  (* eV *)", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ Column[{ListLogPlot[{Table[{l, en[l, ix[d 10^-12]]}, {l, 5}], Table[{l, en[l, iz[r 10^-15]]}, {l, 5}]}, PlotRange -> {10^-5, 10^8}, PlotLegends -> {\"about x\", \"about z\"}, Frame -> True, FrameLabel -> {\"l\", \"energy (eV)\"}, ImageSize -> 420],
+   Row[{\"Ix = \", ScientificForm[ix[d 10^-12], 3], \" kg m^2;  Iz = \", ScientificForm[iz[r 10^-15], 3], \" kg m^2\"}]}],
+ {{d, 121, \"separation (pm)\"}, 60, 200, 1, Appearance -> \"Labeled\"}, {{r, 3., \"nuclear radius (fm)\"}, 1, 6, 0.1, Appearance -> \"Labeled\"}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["{\"(a) Ix\" -> ix[121*^-12], \"(b) Iz\" -> iz[3.0*^-15], \"(c) E, l = 1 (eV)\" -> en[1, ix[121*^-12]], \"(d) l(l+1)\" -> 2 iz[3.0*^-15]/ix[121*^-12], \"first level about z (eV)\" -> en[1, iz[3.0*^-15]]}", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

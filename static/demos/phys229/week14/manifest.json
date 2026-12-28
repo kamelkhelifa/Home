@@ -1,0 +1,37 @@
+[
+ {
+  "num": "14.1",
+  "slide": 14,
+  "title": "Counting Molecules by Velocity",
+  "section": "\u00a79.2 \u00b7 Maxwell velocity distribution",
+  "short": "How many molecules of a mole have a given x velocity: 4.80 \u00d7 10\u00b2\u2070 near zero, 1.79 \u00d7 10\u00b9\u2075 at five times the rms value, none at a hundred times (Problem 2)"
+ },
+ {
+  "num": "14.2",
+  "slide": 22,
+  "title": "Spinning the Oxygen Molecule",
+  "section": "\u00a79.3 \u00b7 Equipartition theorem",
+  "short": "Why O\u2082 does not spin about its own axis: the rotational inertia about z is a billion times smaller than about x (Problem 4)"
+ },
+ {
+  "num": "14.3",
+  "slide": 30,
+  "title": "Thermal Neutrons in a Reactor",
+  "section": "\u00a79.4 \u00b7 Maxwell speed distribution",
+  "short": "Neutrons in a reactor: mean speed 2510 m/s at 300 K and 3640 m/s at 630 K (Problem 7)"
+ },
+ {
+  "num": "14.4",
+  "slide": 31,
+  "title": "Why the Air Has No Hydrogen",
+  "section": "\u00a79.4 \u00b7 Maxwell speed distribution",
+  "short": "At 293 K the rms speed is 1900 m/s for H\u2082 and 511 m/s for N\u2082: why our atmosphere keeps nitrogen but not hydrogen (Problem 13)"
+ },
+ {
+  "num": "14.5",
+  "slide": 39,
+  "title": "May We Use Maxwell\u2013Boltzmann?",
+  "section": "\u00a79.5 \u00b7 Classical and quantum statistics",
+  "short": "Is Maxwell\u2013Boltzmann statistics allowed? Yes for argon gas (3 \u00d7 10\u207b\u2077 \u226a 1), no for the conduction electrons of silver (10\u2074 \u226b 1) (Problem 18)"
+ }
+]

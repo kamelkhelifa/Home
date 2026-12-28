@@ -1,0 +1,30 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 14.4 - Why the Air Has No Hydrogen", "Title"],
+
+Cell["PHYS 229 - Week 14 - Chapter 9 - Lecture slide 31 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Problem 13 (p. 340): rms speeds of H2 and N2 at 293 K; why does our atmosphere contain nitrogen but not hydrogen?", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["k = 1.381*^-23; u = 1.6605*^-27; mH2 = 2.02 u; mN2 = 28.0 u;
+f[v_, m_, t_] := 4 Pi (m/(2 Pi k t))^(3/2) v^2 Exp[-m v^2/(2 k t)];  (* Eq. (9.14) *)
+vrms[m_, t_] := Sqrt[3 k t/m];", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ Column[{Plot[{f[v, mH2, t], f[v, mN2, t]}, {v, 0, 6000}, PlotRange -> {0, All}, PlotLegends -> {\"H2\", \"N2\"}, Frame -> True, FrameLabel -> {\"speed (m/s)\", \"F(v)\"}, ImageSize -> 420],
+   Row[{\"vrms: H2 \", NumberForm[vrms[mH2, t], 4], \" m/s;  N2 \", NumberForm[vrms[mN2, t], 4], \" m/s\"}]}],
+ {{t, 293, \"T (K)\"}, 100, 2000, 1, Appearance -> \"Labeled\"}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["Table[{vrms[m, 293.], Sqrt[NIntegrate[v^2 f[v, m, 293.], {v, 0, 12 vrms[m, 293.]}]]}, {m, {mH2, mN2}}]", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]
