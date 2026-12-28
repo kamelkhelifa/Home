@@ -1,0 +1,30 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 15.5 - Uranium When Earth Formed", "Title"],
+
+Cell["PHYS 229 - Week 15 - Chapter 12 - Lecture slide 41 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Problem 54 (p. 475): 235U is 0.72% abundant today; what was the ratio 235U/238U when Earth formed, 4.6 billion years ago?", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["t235 = 0.7038; t238 = 4.468;  (* half-lives in 10^9 y, Appendix 5 *)
+r0 = 0.0072/(1 - 0.0072);  (* ratio today *)
+r[t_] := r0 2^(t/t235)/2^(t/t238);  (* ratio t billion years ago *)", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ Column[{Plot[r[x], {x, 0, 5}, PlotRange -> {0, 0.5}, Epilog -> {Red, PointSize[0.02], Point[{t, r[t]}]}, Frame -> True, FrameLabel -> {\"billion years ago\", \"235U/238U\"}, ImageSize -> 420],
+   Row[{\"ratio: \", NumberForm[r[t], 3], \";  abundance of 235U: \", NumberForm[100 r[t]/(1 + r[t]), 3], \" %\"}]}],
+ {{t, 4.6, \"billion years ago\"}, 0, 5, 0.01, Appearance -> \"Labeled\"}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["{\"ratio today\" -> r0, \"ratio 4.6 billion years ago\" -> r[4.6], \"factors\" -> {2^(4.6/t235), 2^(4.6/t238)}, \"forward again (%)\" -> With[{q = r[4.6] 2^(-4.6/t235)/2^(-4.6/t238)}, 100 q/(1 + q)]}", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

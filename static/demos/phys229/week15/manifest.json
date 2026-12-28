@@ -1,0 +1,37 @@
+[
+ {
+  "num": "15.1",
+  "slide": 15,
+  "title": "Taking the Triton Apart",
+  "section": "\u00a712.3 \u00b7 The deuteron",
+  "short": "The triton: 6.26 MeV to remove one neutron, 8.48 MeV to separate all three nucleons (Problem 14)"
+ },
+ {
+  "num": "15.2",
+  "slide": 23,
+  "title": "Weighing Calcium-48 with a Formula",
+  "section": "\u00a712.5 \u00b7 Nuclear stability",
+  "short": "The semi-empirical mass formula gives 47.9565 u for \u2074\u2078Ca, within 0.01% of the measured mass (Problem 25)"
+ },
+ {
+  "num": "15.3",
+  "slide": 30,
+  "title": "A Half-Life from Two Measurements",
+  "section": "\u00a712.6 \u00b7 Radioactive decay",
+  "short": "The activity falls by a factor of five in one hour: the half-life is 25.8 min (Problem 28)"
+ },
+ {
+  "num": "15.4",
+  "slide": 40,
+  "title": "Which Way Can Bromine-80 Decay?",
+  "section": "\u00a712.7 \u00b7 Alpha, beta, and gamma decay",
+  "short": "Four possible decays of \u2078\u2070Br, one test: \u03b2\u207b, \u03b2\u207a and electron capture are allowed, alpha decay is not (Problem 41)"
+ },
+ {
+  "num": "15.5",
+  "slide": 41,
+  "title": "Uranium When Earth Formed",
+  "section": "\u00a712.8 \u00b7 Radioactive nuclides",
+  "short": "Run two decay clocks backward for 4.6 billion years: the ratio \u00b2\u00b3\u2075U/\u00b2\u00b3\u2078U was 0.33, against 0.0073 today (Problem 54)"
+ }
+]

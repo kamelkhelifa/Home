@@ -459,6 +459,32 @@ interactive:
             title: { en: Classical and Quantum Statistics, ar: الإحصاء الكلاسيكي والكمومي }
             examples:
               - { num: "14.5", slide: 39, title: { en: "May We Use Maxwell–Boltzmann?", ar: "هل يصح استخدام إحصاء ماكسويل–بولتزمان؟" } }
+      - chapter: 12
+        week: 15
+        title: { en: The Atomic Nucleus, ar: النواة الذرية }
+        path: assets/demos/phys229/week15
+        index: assets/demos/phys229/week15/index.html
+        sections:
+          - section: "12.3"
+            title: { en: The Deuteron, ar: الديوترون }
+            examples:
+              - { num: "15.1", slide: 15, title: { en: Taking the Triton Apart, ar: تفكيك التريتون } }
+          - section: "12.5"
+            title: { en: Nuclear Stability, ar: استقرار النواة }
+            examples:
+              - { num: "15.2", slide: 23, title: { en: Weighing Calcium-48 with a Formula, ar: حساب كتلة الكالسيوم-48 بصيغة } }
+          - section: "12.6"
+            title: { en: Radioactive Decay, ar: التحلل الإشعاعي }
+            examples:
+              - { num: "15.3", slide: 30, title: { en: A Half-Life from Two Measurements, ar: عمر النصف من قياسين } }
+          - section: "12.7"
+            title: { en: "Alpha, Beta, and Gamma Decay", ar: "تحلل ألفا وبيتا وغاما" }
+            examples:
+              - { num: "15.4", slide: 40, title: { en: "Which Way Can Bromine-80 Decay?", ar: "كيف يمكن أن يتحلل البروم-80؟" } }
+          - section: "12.8"
+            title: { en: Radioactive Nuclides, ar: النويدات المشعة }
+            examples:
+              - { num: "15.5", slide: 41, title: { en: Uranium When Earth Formed, ar: اليورانيوم عند تكوّن الأرض } }
 
 materials: []
 exams: []
