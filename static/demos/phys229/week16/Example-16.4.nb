@@ -1,0 +1,30 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 16.4 - A Hydrogen Atom in a Box", "Title"],
+
+Cell["PHYS 229 - Week 16 - Chapter 6 - Lecture slide 28 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Chapter 6, Problem 57 (p. 243): model a hydrogen atom as a particle in a one-dimensional infinite well of width 2 a0. Find the electron's ground-state energy and comment on the result.", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["a0 = 0.0529; mc2 = 511.0*^3; hc = 2. Pi 197.3;  (* nm, eV, eV nm *)
+en[n_, w_] := n^2 hc^2/(8 mc2 w^2);  (* Eq. (6.35), eV *)
+psi[n_, w_, x_] := Sqrt[2/w] Sin[n Pi x/w];", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ Column[{Plot[{psi[n, w, x], psi[n, w, x]^2/5}, {x, 0, w}, PlotRange -> {{-0.02, 0.42}, All}, Filling -> {2 -> Axis}, Frame -> True, FrameLabel -> {\"x (nm)\", \"psi\"}, ImageSize -> 420],
+   Row[{\"energy: \", NumberForm[en[n, w], 4], \" eV\"}]}],
+ {{w, 0.1058, \"width (nm)\"}, 0.05, 0.4, 0.0002, Appearance -> \"Labeled\"}, {{n, 1, \"n\"}, {1, 2, 3}}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["{\"width (nm)\" -> 2 a0, \"ground state (eV)\" -> en[1, 2 a0], \"compared with 13.6 eV\" -> en[1, 2 a0]/13.6, \"numerical (eV)\" -> First[NDEigenvalues[{-(hc/(2 Pi))^2/(2 mc2) u''[x], DirichletCondition[u[x] == 0, True]}, u[x], {x, 0, 2 a0}, 1]]}", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

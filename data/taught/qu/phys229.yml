@@ -485,6 +485,33 @@ interactive:
             title: { en: Radioactive Nuclides, ar: النويدات المشعة }
             examples:
               - { num: "15.5", slide: 41, title: { en: Uranium When Earth Formed, ar: اليورانيوم عند تكوّن الأرض } }
+      - chapter: review
+        review: true
+        week: 16
+        title: { en: Course Review, ar: مراجعة المقرر }
+        path: assets/demos/phys229/week16
+        index: assets/demos/phys229/week16/index.html
+        sections:
+          - section: "3.5"
+            title: { en: Blackbody Radiation, ar: إشعاع الجسم الأسود }
+            examples:
+              - { num: "16.1", slide: 16, title: { en: The Bright Star Sirius A, ar: النجم الساطع الشعرى اليمانية A } }
+          - section: "4.4"
+            title: { en: The Bohr Model of the Hydrogen Atom, ar: نموذج بور لذرة الهيدروجين }
+            examples:
+              - { num: "16.2", slide: 19, title: { en: "How Fast Is the Galaxy Receding?", ar: "ما سرعة ابتعاد المجرة؟" } }
+          - section: "5.3"
+            title: { en: Electron Scattering, ar: تشتت الإلكترونات }
+            examples:
+              - { num: "16.3", slide: 25, title: { en: "Can a Beta Electron Show Diffraction?", ar: "هل يُظهر إلكترون بيتا حيودًا؟" } }
+          - section: "6.3"
+            title: { en: Infinite Square-Well Potential, ar: جهد البئر المربعة اللانهائية }
+            examples:
+              - { num: "16.4", slide: 28, title: { en: A Hydrogen Atom in a Box, ar: ذرة هيدروجين في صندوق } }
+          - section: "9.4"
+            title: { en: Maxwell Speed Distribution, ar: توزيع ماكسويل للسرعات }
+            examples:
+              - { num: "16.5", slide: 34, title: { en: Separating Uranium by Speed, ar: فصل اليورانيوم بالسرعة } }
 
 materials: []
 exams: []

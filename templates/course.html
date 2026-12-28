@@ -349,7 +349,7 @@
         {% set nex = ch.sections | map(attribute='examples') | map('length') | sum %}
         <details class="sol-chapter" id="ch-{{ ch.chapter }}">
           <summary><span class="sol-caret" aria-hidden="true"></span>
-            <span class="sol-num">{{ cui('chapter') }} <bdi>{{ ch.chapter }}</bdi></span>
+            {% if not ch.review %}<span class="sol-num">{{ cui('chapter') }} <bdi>{{ ch.chapter }}</bdi></span>{% endif %}
             <span class="sol-name">{{ t(ch.title) }}</span>
             <span class="sol-meta">{% if ch.week %}{{ cui('week') }} <bdi>{{ ch.week }}</bdi> · {% endif %}<bdi>{{ nex }}</bdi> {{ cui('lab_examples') }}</span>
           </summary>
