@@ -1,0 +1,30 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 13.1 - Finite against Infinite Well", "Title"],
+
+Cell["PHYS 229 - Week 13 - Chapter 6 - Lecture slide 9 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Problem 23 (p. 241): compare the infinite and finite square wells: (a) wavelengths, (b) energies for a given n, (c) number of bound states. Energies in units of E1 of the infinite well, lengths in units of L.", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["phase[e_?NumericQ, v_] := Pi Sqrt[e] + 2 ArcTan[Sqrt[e/(v - e)]];  (* = n Pi for a level *)
+count[v_] := Ceiling[Sqrt[v]];
+levels[v_] := Table[e /. FindRoot[phase[e, v] == n Pi, {e, 0.000001 v, 0.999999 v}, Method -> \"Brent\"], {n, count[v]}];", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ Column[{Graphics[{Thick, Line[{{-1, v}, {0, v}, {0, 0}, {1, 0}, {1, v}, {2, v}}], Blue, Line[{{0, #}, {1, #}}] & /@ levels[v], Gray, Dashed, Table[Line[{{0, n^2}, {1, n^2}}], {n, count[v]}]}, AspectRatio -> 0.8, Frame -> True, FrameLabel -> {\"x/L\", \"E/E1\"}, ImageSize -> 380],
+   Row[{\"finite well: \", NumberForm[levels[v], 4]}], Row[{\"infinite well: \", Table[n^2, {n, count[v]}]}]}],
+ {{v, 8, \"V0/E1\"}, 0.5, 30, 0.1, Appearance -> \"Labeled\"}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["{\"finite\" -> levels[8.], \"infinite\" -> Table[n^2, {n, count[8.]}], \"ratio of wavelengths\" -> Table[n/Sqrt[levels[8.][[n]]], {n, count[8.]}]}", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]
