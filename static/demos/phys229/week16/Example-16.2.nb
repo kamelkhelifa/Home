@@ -1,0 +1,31 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+
+Cell["Worked Example 16.2 - How Fast Is the Galaxy Receding?", "Title"],
+
+Cell["PHYS 229 - Week 16 - Chapter 4 - Lecture slide 19 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
+
+Cell["Chapter 4, Problem 57 (p. 163): the longest observed Lyman wavelength of a distant galaxy is 137.15 nm. If the galaxy moves directly away from us, what is its velocity?", "Text"],
+
+Cell["Evaluate the cells in order (Evaluation menu > Evaluate Notebook). The web version of this solution has the same physics and the same numbers.", "Text"],
+
+Cell["Definitions - evaluate first", "Section"],
+
+Cell["rH = 1.096776*^7; c = 3.00*^8;
+l0[n_] := 10^9/(rH (1 - 1/n^2));  (* Lyman series, nm *)
+shift[b_] := Sqrt[(1 + b)/(1 - b)];  (* Eq. (2.33), wavelength ratio *)
+beta[l_] := ((l/l0[2])^2 - 1)/((l/l0[2])^2 + 1);", "Input"],
+
+Cell["Interactive solution", "Section"],
+
+Cell["Manipulate[
+ Column[{Graphics[{Table[{Blue, Line[{{l0[n], 1.2}, {l0[n], 2}}], Red, Line[{{l0[n] shift[b], 0}, {l0[n] shift[b], 0.8}}]}, {n, 2, 8}], Dashed, Black, Line[{{137.15, 0}, {137.15, 2}}]}, Axes -> {True, False}, AxesLabel -> {\"nm\", \"\"}, PlotRange -> {{85, 215}, {0, 2.1}}, AspectRatio -> 0.35, ImageSize -> 480],
+   Row[{\"longest observed line: \", NumberForm[l0[2] shift[b], 5], \" nm\"}]}],
+ {{b, 0.12, \"v/c\"}, 0, 0.5, 0.001, Appearance -> \"Labeled\"}, ControlPlacement -> Left]", "Input"],
+
+Cell["Check the numbers", "Section"],
+
+Cell["{\"emitted (nm)\" -> l0[2], \"v/c\" -> beta[137.15], \"v (m/s)\" -> c beta[137.15], \"from two crests (nm)\" -> With[{b = beta[137.15]}, l0[2] (1 + b)/Sqrt[1 - b^2]]}", "Input"]
+
+}, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

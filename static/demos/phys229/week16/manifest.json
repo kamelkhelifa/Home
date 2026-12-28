@@ -1,0 +1,37 @@
+[
+ {
+  "num": "16.1",
+  "slide": 16,
+  "title": "The Bright Star Sirius A",
+  "section": "\u00a73.5 \u00b7 Blackbody radiation",
+  "short": "Sirius A: peak wavelength 302 nm and 19 times the power of the sun (Chapter 3, Problem 67)"
+ },
+ {
+  "num": "16.2",
+  "slide": 19,
+  "title": "How Fast Is the Galaxy Receding?",
+  "section": "\u00a74.4 \u00b7 The Bohr model of the hydrogen atom",
+  "short": "The first Lyman line, 121.57 nm, arrives at 137.15 nm: the galaxy recedes at 0.12c (Chapter 4, Problem 57)"
+ },
+ {
+  "num": "16.3",
+  "slide": 25,
+  "title": "Can a Beta Electron Show Diffraction?",
+  "section": "\u00a75.3 \u00b7 Electron scattering",
+  "short": "A 390 keV electron has \u03bb = 1.67 pm; on nickel the first maximum is at only 0.45\u00b0 (Chapter 5, Problem 58)"
+ },
+ {
+  "num": "16.4",
+  "slide": 28,
+  "title": "A Hydrogen Atom in a Box",
+  "section": "\u00a76.3 \u00b7 Infinite square-well potential",
+  "short": "An electron in an infinite well as wide as the hydrogen atom has a ground-state energy of 33.6 eV (Chapter 6, Problem 57)"
+ },
+ {
+  "num": "16.5",
+  "slide": 34,
+  "title": "Separating Uranium by Speed",
+  "section": "\u00a79.4 \u00b7 Maxwell speed distribution",
+  "short": "At room temperature the two UF\u2086 gases differ by only 0.6 m/s in rms speed, 0.43% (Chapter 9, Problem 60)"
+ }
+]
