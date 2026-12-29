@@ -29,6 +29,6 @@ Cell["Manipulate[
 
 Cell["Check the numbers", "Section"],
 
-Cell["{\"h (book 4.40e-15 eV s)\" -> hFit[1.00, 260*^-9, 2.30, 207*^-9], \"phi (book 4.1 eV)\" -> phiFit[1.00, 260*^-9, 2.30, 207*^-9]}", "Input"]
+Cell["{\"h (slide 4.40e-15 eV s)\" -> hFit[1.00, 260*^-9, 2.30, 207*^-9], \"phi (slide 4.1 eV)\" -> phiFit[1.00, 260*^-9, 2.30, 207*^-9]}", "Input"]
 
 }, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

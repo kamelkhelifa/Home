@@ -29,7 +29,7 @@ Cell["Manipulate[
 
 Cell["Check the numbers", "Section"],
 
-Cell["{\"dt' from the interval (book 1.0e-5 s)\" -> dtp[4000, 5000], \"gamma = dx'/dx\" -> 5000/4000, \"beta\" -> Sqrt[1 - (4000/5000)^2],
+Cell["{\"dt' from the interval (slide 1.0e-5 s)\" -> dtp[4000, 5000], \"gamma = dx'/dx\" -> 5000/4000, \"beta\" -> Sqrt[1 - (4000/5000)^2],
  \"Lorentz transformation at beta = 0.6\" -> lorentz[{4000, 0}, 0.6]}", "Input"]
 
 }, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

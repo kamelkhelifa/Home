@@ -27,7 +27,7 @@ Cell["Manipulate[
 
 Cell["Check the numbers", "Section"],
 
-Cell["{\"(540/650)^2 (book 0.690)\" -> (540/650)^2, \"beta (book 0.183)\" -> betaFor[650, 540], \"v (book 5.50e7 m/s)\" -> betaFor[650, 540] c,
+Cell["{\"(540/650)^2 (slide 0.690)\" -> (540/650)^2, \"beta (slide 0.183)\" -> betaFor[650, 540], \"v (slide 5.50e7 m/s)\" -> betaFor[650, 540] c,
  \"numerical solve\" -> (b /. FindRoot[c/650*^-9 Sqrt[(1 + b)/(1 - b)] == c/540*^-9, {b, 0.1}]), \"back to the wavelength\" -> lam[650, betaFor[650, 540]]}", "Input"]
 
 }, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

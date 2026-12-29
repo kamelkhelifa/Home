@@ -30,7 +30,7 @@ Cell["Manipulate[
 
 Cell["Check the numbers", "Section"],
 
-Cell["{\"m (book 4.65e-26 kg)\" -> mass[28], \"v_rms at 300, 1000, 4000 K (book 517, 944, 1890 m/s)\" -> (vrms[#, 28] & /@ {300, 1000, 4000}),
- \"Sqrt of mean v^2 from the distribution\" -> Sqrt[NIntegrate[v^2 fN[v, 300, 28], {v, 0, Infinity}]], \"normalisation\" -> NIntegrate[fN[v, 300, 28], {v, 0, Infinity}]}", "Input"]
+Cell["{\"m (slide 4.65e-26 kg)\" -> mass[28], \"v_rms at 300, 1000, 4000 K (slide 517, 944, 1890 m/s)\" -> (vrms[#, 28] & /@ {300, 1000, 4000}),
+ \"Sqrt of mean v^2 from the distribution\" -> Sqrt[NIntegrate[v^2 fN[v, 300, 28], {v, 0, Infinity}]], \"normalization\" -> NIntegrate[fN[v, 300, 28], {v, 0, Infinity}]}", "Input"]
 
 }, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

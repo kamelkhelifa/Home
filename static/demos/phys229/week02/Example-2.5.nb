@@ -31,6 +31,6 @@ Cell["Manipulate[
 
 Cell["Check the numbers", "Section"],
 
-Cell["{\"gamma (book 5/3)\" -> g[0.8], \"event in K (book 3.33 m, 3.5, 3.5, 8.9e-9 s)\" -> toK[{2, 3.5, 3.5, 0}, 0.8], \"back to K'\" -> toKp[toK[{2, 3.5, 3.5, 0}, 0.8], 0.8]}", "Input"]
+Cell["{\"gamma (slide 5/3)\" -> g[0.8], \"event in K (slide 3.33 m, 3.5, 3.5, 8.9e-9 s)\" -> toK[{2, 3.5, 3.5, 0}, 0.8], \"back to K'\" -> toKp[toK[{2, 3.5, 3.5, 0}, 0.8], 0.8]}", "Input"]
 
 }, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

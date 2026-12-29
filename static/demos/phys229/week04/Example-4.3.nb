@@ -28,6 +28,6 @@ Cell["Manipulate[
 
 Cell["Check the numbers", "Section"],
 
-Cell["{\"E (book 7238 MeV)\" -> 6300 + E0, \"pc (book 7177 MeV)\" -> pc[6300], \"p (book 3.83e-18 kg m/s)\" -> pc[6300] mevc, \"B (book 1.57 T)\" -> field[6300, 15.2]}", "Input"]
+Cell["{\"E (slide 7238 MeV)\" -> 6300 + E0, \"pc (slide 7177 MeV)\" -> pc[6300], \"p (slide 3.83e-18 kg m/s)\" -> pc[6300] mevc, \"B (slide 1.57 T)\" -> field[6300, 15.2]}", "Input"]
 
 }, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

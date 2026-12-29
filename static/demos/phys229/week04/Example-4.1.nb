@@ -2,7 +2,7 @@
 
 Notebook[{
 
-Cell["Worked Example 4.1 - One Per Cent More Momentum", "Title"],
+Cell["Worked Example 4.1 - One Percent More Momentum", "Title"],
 
 Cell["PHYS 229 - Week 4 - Chapter 2 - Lecture slide 10 - Thornton & Rex, Modern Physics for Scientists and Engineers, 5th ed.", "Subtitle"],
 
@@ -28,7 +28,7 @@ Cell["Manipulate[
 
 Cell["Check the numbers", "Section"],
 
-Cell["{\"(a) (book 0.504c)\" -> betaFor[1.01 bg[0.5]], \"(b) (book 0.536c)\" -> betaFor[1.10 bg[0.5]], \"(c) (book 0.756c)\" -> betaFor[2 bg[0.5]],
+Cell["{\"(a) (slide 0.504c)\" -> betaFor[1.01 bg[0.5]], \"(b) (slide 0.536c)\" -> betaFor[1.10 bg[0.5]], \"(c) (slide 0.756c)\" -> betaFor[2 bg[0.5]],
  \"numerical (c)\" -> (b /. FindRoot[bg[b] == 2 bg[0.5], {b, 0.7}])}", "Input"]
 
 }, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

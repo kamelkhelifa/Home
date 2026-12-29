@@ -28,7 +28,7 @@ Cell["Manipulate[
 
 Cell["Check the numbers", "Section"],
 
-Cell["{\"beta (book 0.14)\" -> beta[0.99], \"v (book 4.2e7 m/s)\" -> beta[0.99] c, \"dt (book 0.12 s)\" -> dt[0.99], \"difference (book 1.2e-3 s)\" -> diff[0.99],
+Cell["{\"beta (slide 0.14)\" -> beta[0.99], \"v (slide 4.2e7 m/s)\" -> beta[0.99] c, \"dt (slide 0.12 s)\" -> dt[0.99], \"difference (slide 1.2e-3 s)\" -> diff[0.99],
  \"with beta rounded to 0.14\" -> With[{t = d/(0.14 c)}, {t, 0.01 t}],
  \"rocket clock by Lorentz transformation\" -> With[{b = beta[0.99], g = 1/0.99}, {g (dt[0.99] - b d/c), dt[0.99]/g}]}", "Input"]
 

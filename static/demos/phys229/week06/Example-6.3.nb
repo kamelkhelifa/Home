@@ -26,6 +26,6 @@ Cell["Manipulate[
 
 Cell["Check the numbers", "Section"],
 
-Cell["{\"lambda_min (book 3.54e-11 m)\" -> lmin[3.5*^4], \"percent (book 0.013 %)\" -> 100 (lmin[3.5*^4] - lminPhi[3.5*^4, 4.63])/lmin[3.5*^4]}", "Input"]
+Cell["{\"lambda_min (slide 3.54e-11 m)\" -> lmin[3.5*^4], \"percent (slide 0.013 %)\" -> 100 (lmin[3.5*^4] - lminPhi[3.5*^4, 4.63])/lmin[3.5*^4]}", "Input"]
 
 }, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

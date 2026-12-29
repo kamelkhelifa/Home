@@ -29,7 +29,7 @@ Cell["Manipulate[
 
 Cell["Check the numbers", "Section"],
 
-Cell["{\"U(300 K, f = 5) (book 6.24e3 J)\" -> u[5, 1, 300], \"cV (book 20.8)\" -> cV[5], \"U(50 K, f = 3) (book 624 J)\" -> u[3, 1, 50], \"cV (book 12.5)\" -> cV[3],
+Cell["{\"U(300 K, f = 5) (slide 6.24e3 J)\" -> u[5, 1, 300], \"cV (slide 20.8)\" -> cV[5], \"U(50 K, f = 3) (slide 624 J)\" -> u[3, 1, 50], \"cV (slide 12.5)\" -> cV[3],
  \"U by counting molecules\" -> NA 5 (k 300/2)}", "Input"]
 
 }, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

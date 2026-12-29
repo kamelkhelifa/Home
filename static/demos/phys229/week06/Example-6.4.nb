@@ -26,6 +26,6 @@ Cell["Manipulate[
 
 Cell["Check the numbers", "Section"],
 
-Cell["{\"lambda (book 0.0310 nm)\" -> lam[40000], \"K max (book 5.41 keV)\" -> kin[40000, Pi]/1000}", "Input"]
+Cell["{\"lambda (slide 0.0310 nm)\" -> lam[40000], \"K max (slide 5.41 keV)\" -> kin[40000, Pi]/1000}", "Input"]
 
 }, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

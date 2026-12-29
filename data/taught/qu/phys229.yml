@@ -256,7 +256,7 @@ interactive:
           - section: "2.11"
             title: { en: Relativistic Momentum, ar: الزخم النسبي }
             examples:
-              - { num: "4.1", slide: 10, title: { en: One Per Cent More Momentum, ar: زخم أكبر بواحد في المئة } }
+              - { num: "4.1", slide: 10, title: { en: One Percent More Momentum, ar: زخم أكبر بواحد في المئة } }
               - { num: "4.3", slide: 23, title: { en: Protons in the Bevatron, ar: البروتونات في البيفاترون } }
           - section: "2.12"
             title: { en: Relativistic Energy, ar: الطاقة النسبية }

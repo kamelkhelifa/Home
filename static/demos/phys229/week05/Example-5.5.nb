@@ -20,14 +20,14 @@ Cell["Interactive solution", "Section"],
 
 Cell["Manipulate[
  Column[{
-   Row[{\"lambda_max = \", NumberForm[wien/(tc + 273) 10^6, 4], \" micrometres;  P = \", NumberForm[power[tc + 273, r, h], 4], \" W;  per day = \", NumberForm[power[tc + 273, r, h] 86400, 3], \" J  (diet 8.37e6 J)\"}]}],
+   Row[{\"lambda_max = \", NumberForm[wien/(tc + 273) 10^6, 4], \" micrometers;  P = \", NumberForm[power[tc + 273, r, h], 4], \" W;  per day = \", NumberForm[power[tc + 273, r, h] 86400, 3], \" J  (diet 8.37e6 J)\"}]}],
  {{tc, 37, \"T (deg C)\"}, 30, 42, 0.1, Appearance -> \"Labeled\"},
  {{h, 1.75, \"height (m)\"}, 1.2, 2.1, 0.01, Appearance -> \"Labeled\"},
  {{r, 0.13, \"radius (m)\"}, 0.08, 0.2, 0.005, Appearance -> \"Labeled\"}, ControlPlacement -> Left]", "Input"],
 
 Cell["Check the numbers", "Section"],
 
-Cell["{\"lambda_max (book 9.35e-6 m)\" -> wien/310, \"R (book 524 W/m^2)\" -> sigma 310^4, \"area (book 1.54 m^2)\" -> area[0.13, 1.75], \"P\" -> power[310, 0.13, 1.75],
- \"per day\" -> 86400 power[310, 0.13, 1.75], \"diet (book 8.37e6 J)\" -> 2000 4186}", "Input"]
+Cell["{\"lambda_max (slide 9.35e-6 m)\" -> wien/310, \"R (slide 524 W/m^2)\" -> sigma 310^4, \"area (slide 1.54 m^2)\" -> area[0.13, 1.75], \"P\" -> power[310, 0.13, 1.75],
+ \"per day\" -> 86400 power[310, 0.13, 1.75], \"diet (slide 8.37e6 J)\" -> 2000 4186}", "Input"]
 
 }, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

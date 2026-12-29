@@ -26,6 +26,6 @@ Cell["Manipulate[
 
 Cell["Check the numbers", "Section"],
 
-Cell["{\"(a) (book 0.417c)\" -> betaK[0.1], \"(b) (book 0.866c)\" -> betaK[1], \"(c) (book 0.996c)\" -> betaK[10]}", "Input"]
+Cell["{\"(a) (slide 0.417c)\" -> betaK[0.1], \"(b) (slide 0.866c)\" -> betaK[1], \"(c) (slide 0.996c)\" -> betaK[10]}", "Input"]
 
 }, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

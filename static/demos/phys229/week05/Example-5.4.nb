@@ -20,13 +20,13 @@ Cell["Interactive solution", "Section"],
 
 Cell["Manipulate[
  Column[{
-   Plot[{planck[l 10^-6, t1], planck[l 10^-6, t2]}, {l, 0.1, 10}, Frame -> True, FrameLabel -> {\"wavelength (micrometres)\", \"I (W/m^3)\"}, PlotRange -> All, PlotLegends -> {\"T1\", \"T2\"}, ImageSize -> 420],
+   Plot[{planck[l 10^-6, t1], planck[l 10^-6, t2]}, {l, 0.1, 10}, Frame -> True, FrameLabel -> {\"wavelength (micrometers)\", \"I (W/m^3)\"}, PlotRange -> All, PlotLegends -> {\"T1\", \"T2\"}, ImageSize -> 420],
    Row[{\"(T2/T1)^4 = \", NumberForm[(t2/t1)^4, 4]}]}],
  {{t1, 900, \"T1 (K)\"}, 300, 3000, 10, Appearance -> \"Labeled\"},
  {{t2, 2300, \"T2 (K)\"}, 300, 3000, 10, Appearance -> \"Labeled\"}, ControlPlacement -> Left]", "Input"],
 
 Cell["Check the numbers", "Section"],
 
-Cell["{\"(a) (book 42.7)\" -> (2300/900)^4, \"(a) by integration\" -> rTot[2300]/rTot[900], \"(b) (book 1070 K)\" -> 900 2^(1/4)}", "Input"]
+Cell["{\"(a) (slide 42.7)\" -> (2300/900)^4, \"(a) by integration\" -> rTot[2300]/rTot[900], \"(b) (slide 1070 K)\" -> 900 2^(1/4)}", "Input"]
 
 }, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

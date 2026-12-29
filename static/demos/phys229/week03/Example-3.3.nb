@@ -28,7 +28,7 @@ Cell["Manipulate[
 
 Cell["Check the numbers", "Section"],
 
-Cell["{\"classical time (book 1.43e-5 s)\" -> 4205/(b c), \"classical N (book about 15)\" -> nClassical[4205, 10^4], \"relativistic N, gamma = 5.0 (book 2.7e3)\" -> nRel[4205, 10^4, gbook],
+Cell["{\"classical time (slide 1.43e-5 s)\" -> 4205/(b c), \"classical N (slide about 15)\" -> nClassical[4205, 10^4], \"relativistic N, gamma = 5.0 (slide 2.7e3)\" -> nRel[4205, 10^4, gbook],
  \"relativistic N, exact gamma\" -> nRel[4205, 10^4, 1/Sqrt[1 - b^2]], \"N0 = 10^3, classical\" -> nClassical[4205, 10^3],
  \"Section 2.7 case, 2000 m, 1000 muons (book 45 and 538)\" -> {nClassical[2000, 1000], nRel[2000, 1000, gbook]}}", "Input"]
 

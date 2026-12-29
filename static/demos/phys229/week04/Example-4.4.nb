@@ -26,6 +26,6 @@ Cell["Manipulate[
 
 Cell["Check the numbers", "Section"],
 
-Cell["{\"E (book 306 MeV)\" -> en[200], \"pc (book 287 MeV)\" -> pc[200], \"gamma (book 2.887)\" -> en[200]/E0, \"beta (book 0.938)\" -> beta[200], \"from gamma\" -> Sqrt[1 - (E0/en[200])^2]}", "Input"]
+Cell["{\"E (slide 306 MeV)\" -> en[200], \"pc (slide 287 MeV)\" -> pc[200], \"gamma (slide 2.887)\" -> en[200]/E0, \"beta (slide 0.938)\" -> beta[200], \"from gamma\" -> Sqrt[1 - (E0/en[200])^2]}", "Input"]
 
 }, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

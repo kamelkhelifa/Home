@@ -24,6 +24,6 @@ Cell["Manipulate[
 
 Cell["Check the numbers", "Section"],
 
-Cell["{\"(a) (book 2170)\" -> nBeyond[90 Degree], \"(a) integral\" -> nInt[90 Degree, Pi], \"(b) (book 1347)\" -> nBeyond[70 Degree] - nBeyond[80 Degree], \"(b) integral\" -> nInt[70 Degree, 80 Degree]}", "Input"]
+Cell["{\"(a) (slide 2170)\" -> nBeyond[90 Degree], \"(a) integral\" -> nInt[90 Degree, Pi], \"(b) (slide 1347)\" -> nBeyond[70 Degree] - nBeyond[80 Degree], \"(b) integral\" -> nInt[70 Degree, 80 Degree]}", "Input"]
 
 }, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

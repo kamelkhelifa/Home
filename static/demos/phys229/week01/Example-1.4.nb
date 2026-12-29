@@ -29,7 +29,6 @@ Cell["Manipulate[
 
 Cell["Check the numbers", "Section"],
 
-Cell["{\"ratio (1.23e36 with these constants)\" -> e^2/(4 Pi eps0 G mp^2), \"ratio at 1e-15 m and at 1 m\" -> {fC[pairs[\"proton-proton\"], 1*^-15]/fG[pairs[\"proton-proton\"], 1*^-15], fC[pairs[\"proton-proton\"], 1]/fG[pairs[\"proton-proton\"], 1]},
- \"balancing mass\" -> e/Sqrt[4 Pi eps0 G]}", "Input"]
+Cell["{\"ratio (1.23e36 with these constants)\" -> e^2/(4 Pi eps0 G mp^2), \"ratio at 1e-15 m and at 1 m\" -> {fC[pairs[\"proton-proton\"], 1*^-15]/fG[pairs[\"proton-proton\"], 1*^-15], fC[pairs[\"proton-proton\"], 1]/fG[pairs[\"proton-proton\"], 1]}}", "Input"]
 
 }, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

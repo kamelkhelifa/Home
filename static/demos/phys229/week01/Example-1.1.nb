@@ -27,6 +27,6 @@ Cell["Manipulate[
 
 Cell["Check the numbers", "Section"],
 
-Cell["{\"case 1 (book +700 J)\" -> dU[500, 200], \"case 2 (book +300 J)\" -> dU[500, -200], \"same with W_by\" -> {500 - wBy[200], 500 - wBy[-200]}}", "Input"]
+Cell["{\"case 1 (slide +700 J)\" -> dU[500, 200], \"case 2 (slide +300 J)\" -> dU[500, -200], \"same with W_by\" -> {500 - wBy[200], 500 - wBy[-200]}}", "Input"]
 
 }, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]
