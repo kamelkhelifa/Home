@@ -24,6 +24,6 @@ Cell["Manipulate[
 
 Cell["Check the numbers", "Section"],
 
-Cell["{\"mass difference (book 0.000840 u)\" -> mn - mp - me, \"K (book 0.782 MeV)\" -> q, \"from rounded rest energies (MeV)\" -> 939.57 - 938.27 - 0.511}", "Input"]
+Cell["{\"mass difference (slide 0.000840 u)\" -> mn - mp - me, \"K (slide 0.782 MeV)\" -> q, \"from rounded rest energies (MeV)\" -> 939.57 - 938.27 - 0.511}", "Input"]
 
 }, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

@@ -27,6 +27,6 @@ Cell["Manipulate[
 
 Cell["Check the numbers", "Section"],
 
-Cell["{\"classical (book 0.06428)\" -> betaN[7.7], \"relativistic (book 0.06418)\" -> betaR[7.7], \"error % (book 0.16)\" -> err[7.7]}", "Input"]
+Cell["{\"classical (slide 0.06428)\" -> betaN[7.7], \"relativistic (slide 0.06418)\" -> betaR[7.7], \"error % (slide 0.16)\" -> err[7.7]}", "Input"]
 
 }, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

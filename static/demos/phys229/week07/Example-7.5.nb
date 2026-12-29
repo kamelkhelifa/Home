@@ -26,6 +26,6 @@ Cell["Manipulate[
 
 Cell["Check the numbers", "Section"],
 
-Cell["{\"v/c (book 1.53)\" -> v[1.2*^-15]/c, \"E eV (book -600 keV)\" -> en[1.2*^-15]}", "Input"]
+Cell["{\"v/c (slide 1.53)\" -> v[1.2*^-15]/c, \"E eV (slide -600 keV)\" -> en[1.2*^-15]}", "Input"]
 
 }, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

@@ -28,6 +28,6 @@ Cell["Manipulate[
 
 Cell["Check the numbers", "Section"],
 
-Cell["{\"carbon atom (book 1.99e-23 g)\" -> particleMass[12], \"H2 molecule (book 3.32e-24 g)\" -> particleMass[2], \"36 g of water (book 4 g, 32 g)\" -> split[36], \"H + O = 36 g\" -> Total[split[36]]}", "Input"]
+Cell["{\"carbon atom (slide 1.99e-23 g)\" -> particleMass[12], \"H2 molecule (slide 3.32e-24 g)\" -> particleMass[2], \"36 g of water (slide 4 g, 32 g)\" -> split[36], \"H + O = 36 g\" -> Total[split[36]]}", "Input"]
 
 }, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

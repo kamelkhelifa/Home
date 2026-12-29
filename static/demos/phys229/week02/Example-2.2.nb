@@ -29,7 +29,7 @@ Cell["Manipulate[
 
 Cell["Check the numbers", "Section"],
 
-Cell["{\"v max (book 3.47e3 m/s)\" -> vMax[0.005, 11, 589*^-9], \"shift at 30 km/s\" -> nShift[3*^4, 11, 589*^-9],
+Cell["{\"v max (slide 3.47e3 m/s)\" -> vMax[0.005, 11, 589*^-9], \"shift at 30 km/s\" -> nShift[3*^4, 11, 589*^-9],
  \"check n(vmax)\" -> nShift[vMax[0.005, 11, 589*^-9], 11, 589*^-9]}", "Input"]
 
 }, WindowSize -> {1280, 900}, WindowMargins -> Automatic, StyleDefinitions -> "Default.nb"]

@@ -100,6 +100,7 @@ h3 { font: 600 .95rem/1.3 var(--sans); margin: 0 0 8px; }
 .readout { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; margin-top: 12px; }
 .readout div { background: var(--surface-2); border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; }
 .readout b { display: block; font: 500 .72rem/1.2 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin-bottom: 3px; }
+.readout b sub, .ctl label sub, table.t sub { font-size: .78em; line-height: 0; }
 .readout span { font: 500 1rem var(--mono); }
 .verdict { margin-top: 10px; padding: 9px 12px; border-radius: 10px; background: var(--accent-soft); color: var(--ink); font-size: .92rem; }
 .verdict.ok { background: rgba(46, 125, 79, .12); }
@@ -114,6 +115,11 @@ details.solution[open] > summary::before { content: "▾ "; }
 .steps > li::before { counter-increment: s; content: counter(s); position: absolute; left: 0; top: 2px; width: 26px; height: 26px; border-radius: 50%; background: var(--accent); color: var(--accent-ink); font: 600 .8rem/26px var(--sans); text-align: center; }
 .phase { font: 600 .72rem/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--gold); margin: 14px 0 6px; }
 .katex-display { overflow-x: auto; overflow-y: hidden; padding: 2px 0; }
+.katex-display.fit > .katex { white-space: normal; }
+.katex-display.fit .katex-html > .base, .katex-display.fit .katex-html > .glue { margin: 7px 0; }
+.katex .glue { display: inline-block; white-space: nowrap; }
+.katex .punct { font-family: var(--serif); font-size: .826em; }
+strong .katex .punct { font-weight: 700; }
 
 /* tables */
 table.t { border-collapse: collapse; width: 100%; font-size: .88rem; }
@@ -143,7 +149,7 @@ details.fold[open] > summary .fold-caret { transform: rotate(90deg); }
 details.fold.whatif .fold-chip { background: var(--gold-soft); color: var(--gold); }
 .fold-title { flex: 1 1 22ch; font: 500 1.06rem/1.35 var(--serif); }
 .fold-body { padding: 16px 18px 18px; }
-.fold-tools { display: flex; justify-content: flex-end; gap: 8px; margin: 6px 0 -6px; }
+.fold-tools { display: flex; justify-content: flex-end; gap: 8px; margin: 6px 0 4px; }
 .fold-tools .btn { padding: 5px 12px; font-size: .8rem; }
 @media print { details.fold > .fold-body { display: block; } .fold-tools { display: none; } }
 
@@ -178,6 +184,8 @@ details.fold.whatif .fold-chip { background: var(--gold-soft); color: var(--gold
   --c-pos: #ff8a7a; --c-neg: #86b4ff; --c-1: #86b4ff; --c-2: #f0a35e; --c-3: #7ad3a6; --c-4: #c49cf0; }
 body { font-size: 17px; font-variant-numeric: lining-nums; }
 .fold-body p, .lead, .note { text-align: justify; hyphens: auto; }
+@media (min-width: 700px) { .fig figcaption { text-align: justify; hyphens: auto; } }
+@media (max-width: 699px) { .fold-body p:has(.katex), .lead:has(.katex) { text-align: left; } }
 .crumbs, .eyebrow, .fold-chip, .phase, .readout b, table.t th { letter-spacing: .08em; }
 table.t td, .readout span, .ctl output { font-variant-numeric: tabular-nums lining-nums; }
 .topbar { border-bottom: 3px solid #f0a35e; }
@@ -230,7 +238,7 @@ drawn to scale; they become equal as the drop reaches \(v_t\). The speed trace o
 </ol>
 <p><strong>Answer.</strong> (a) \(r=3.47\ \mu\mathrm{m}\). (b) \(m=1.58\times10^{-13}\ \mathrm{kg}\). (c) \(b=1.19\times10^{-9}\ \mathrm{kg/s}\).</p>
 <p><strong>Key point.</strong> This is how Millikan weighed a drop he could never put on a balance (p. 91): the terminal velocity with the field off gives
-the radius through Stokes’s law, and the density gives the mass that goes into \(q=mgd/V\). The drop here is a few micrometres across and weighs about
+the radius through Stokes’s law, and the density gives the mass that goes into \(q=mgd/V\). The drop here is a few micrometers across and weighs about
 \(10^{-13}\ \mathrm{kg}\).</p>
 </div></details>
 <details class="card fold"><summary><span aria-hidden="true" class="fold-caret"></span><span class="fold-chip">Check</span><span class="fold-title">Check the numbers</span></summary><div class="fold-body">
@@ -373,6 +381,7 @@ const D = (() => {
     ctx.restore();
   }
   function text(ctx, s, x, y, o = {}) {
+    s = String(s).replace(/(^|[\s(=,≈])-(?=\d)/g, "$1−");
     ctx.save();
     ctx.fillStyle = o.color || "#000";
     ctx.font = `${o.italic ? "italic " : ""}${o.bold ? "600 " : "400 "}${o.size || 13}px ${o.font || "'Palatino Linotype', Palatino, 'Book Antiqua', 'TeX Gyre Pagella', serif"}`;
@@ -549,7 +558,7 @@ const D = (() => {
   function slider(parent, o) {
     const box = el("div", { class: "ctl" });
     const id = "s" + Math.random().toString(36).slice(2, 9);
-    const lab = el("label", { for: id }, `<span>${o.label}</span>`);
+    const lab = el("label", { for: id }, `<span>${subs(o.label)}</span>`);
     const out = el("output", { for: id });
     lab.appendChild(out);
     const inp = el("input", { type: "range", id });
@@ -573,7 +582,7 @@ const D = (() => {
   }
   function seg(parent, o) {
     const box = el("div", { class: "ctl" });
-    if (o.label) box.appendChild(el("label", {}, `<span>${o.label}</span>`));
+    if (o.label) box.appendChild(el("label", {}, `<span>${subs(o.label)}</span>`));
     const row = el("div", { class: "seg", role: "group" });
     let value = o.value;
     const btns = o.options.map(([v, l]) => {
@@ -600,10 +609,11 @@ const D = (() => {
     const b = el("button", { type: "button", class: ghost ? "btn ghost" : "btn" }, label);
     b.addEventListener("click", onClick); parent.appendChild(b); return b;
   }
+  const subs = t => String(t).replace(/([A-Za-zλφκω])_([A-Za-z0-9]+)/g, "$1<sub>$2</sub>");   // v_rms gets a real subscript
   function readout(parent, items) {
     // items: [[key, label]]; returns setter(key, html)
     const grid = el("div", { class: "readout" }), spans = {};
-    for (const [k, l] of items) { const d = el("div", {}, `<b>${l}</b>`); const s = el("span", {}, "—"); d.appendChild(s); grid.appendChild(d); spans[k] = s; }
+    for (const [k, l] of items) { const d = el("div", {}, `<b>${subs(l)}</b>`); const s = el("span", {}, "—"); d.appendChild(s); grid.appendChild(d); spans[k] = s; }
     parent.appendChild(grid);
     return (k, html) => { if (spans[k]) spans[k].innerHTML = html; };
   }
@@ -655,9 +665,57 @@ const D = (() => {
           throwOnError: false
         });
         document.documentElement.dataset.math = "ok";
+        tidyMath(); fitMath();
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitMath);
+        let w = innerWidth;
+        window.addEventListener("resize", () => { if (innerWidth !== w) { w = innerWidth; fitMath(); } });
+        document.addEventListener("toggle", e => fitMath(e.target), true);
       })
       .catch(() => { document.documentElement.dataset.math = "fail"; });
   }
+
+  // keep "× 10⁶" together, and keep a full stop or comma next to the formula before it
+  function tidyMath() {
+    document.querySelectorAll(".katex-html").forEach(h => {
+      for (let b = h.firstElementChild; b; b = b.nextElementSibling) {
+        while (b.nextElementSibling && /×$/.test(b.textContent.trim()) && b.nextElementSibling && /^10/.test(b.nextElementSibling.textContent)) {
+          const next = b.nextElementSibling;
+          if (!b.classList.contains("glue")) { const g = el("span", { class: "glue" }); b.replaceWith(g); g.appendChild(b); b = g; }
+          b.appendChild(next);
+        }
+      }
+      const k = h.closest(".katex"), after = k.parentNode.nextSibling && k.parentNode.tagName === "SPAN" && !k.nextSibling ? k.parentNode.nextSibling : k.nextSibling;
+      if (h.closest(".katex-display") || !after || after.nodeType !== 3) return;
+      const m = after.nodeValue.match(/^[.,;:)!?’”]+/), bases = h.querySelectorAll(".base"), last = bases[bases.length - 1];
+      if (!m || !last) return;
+      after.nodeValue = after.nodeValue.slice(m[0].length);
+      last.appendChild(el("span", { class: "punct" }, m[0]));
+    });
+  }
+  // Display equations on narrow screens: let a long equation break at = + × signs, then shrink it a little;
+  // only if it is still too wide does it scroll inside its own box.
+  function fitMath(root) {
+    const box = root && root.querySelectorAll ? root : document;
+    box.querySelectorAll(".katex-display").forEach(d => {
+      const k = d.firstElementChild; if (!k || !d.clientWidth) return;
+      d.classList.remove("fit"); k.style.fontSize = "";
+      if (d.scrollWidth <= d.clientWidth + 1) return;
+      d.classList.add("fit");
+      const base = parseFloat(getComputedStyle(k).fontSize);
+      for (let f = 0.96; f >= 0.66 && d.scrollWidth > d.clientWidth + 1; f -= 0.04) k.style.fontSize = (base * f).toFixed(2) + "px";
+    });
+  }
+
+  // numbers written by the scripts: a true minus sign instead of a hyphen
+  new MutationObserver(list => {
+    for (const m of list) for (const n of m.addedNodes) {
+      const host = m.target.closest && m.target.closest("table.t, .readout, .verdict, output");
+      if (!host || !/-\d/.test(n.textContent)) continue;
+      const w = document.createTreeWalker(n, NodeFilter.SHOW_TEXT);
+      for (let t = n.nodeType === 3 ? n : w.nextNode(); t; t = w.nextNode())
+        if (!t.parentNode.closest(".katex")) t.nodeValue = t.nodeValue.replace(/(^|[\s(=,≈·/])-(?=\d)/g, "$1−");
+    }
+  }).observe(document.documentElement, { childList: true, subtree: true });
 
   /* ---------- numerics shared by several pages ---------- */
   // composite Simpson rule on [a,b] with n (even) panels
@@ -792,7 +850,7 @@ D.acSource = (ctx, x0, y0, x1, y1, c, o = {}) => {
   const sr = D.slider(ctl, { label: "oil density ρ", min: 800, max: 1000, step: 1, value: 900, unit: "kg/m³", fmt: v => String(Math.round(v)), onInput: update });
   const se = D.slider(ctl, { label: "viscosity of air η", min: 1.6, max: 2.0, step: 0.01, value: 1.82, unit: "× 10⁻⁵ kg/(m·s)", fmt: v => v.toFixed(2), onInput: update });
   const bx = D.el("div", { class: "btns" }); ctl.appendChild(bx);
-  D.button(bx, "Book values", () => { sv.set(1.3); sr.set(900); se.set(1.82); update(); }, true);
+  D.button(bx, "Problem values", () => { sv.set(1.3); sr.set(900); se.set(1.82); update(); }, true);
   D.button(bx, "Drop again", () => { t0 = 0; anim.start(); }, true);
   const ro = D.readout(D.$("ro"), [["r", "radius r"], ["m", "mass m"], ["b", "b = mg/v_t"], ["bs", "Stokes 6πηr"], ["tau", "time constant m/b"]]);
   const S = () => { const vt = sv.get() * 1e-3, rho = sr.get(), eta = se.get() * 1e-5, r = Math.sqrt(9 * eta * vt / (2 * g * rho)), m = 4 / 3 * Math.PI * r ** 3 * rho; return { vt, rho, eta, r, m, b: m * g / vt, bs: 6 * Math.PI * eta * r }; };
@@ -810,7 +868,7 @@ D.acSource = (ctx, x0, y0, x1, y1, c, o = {}) => {
     const px0 = w * 0.6, px1 = w * 0.95, py0 = h * 0.8, py1 = h * 0.2;
     D.line(ctx, [[px0, py0], [px1, py0]], { color: c.muted, width: 1 }); D.line(ctx, [[px0, py0], [px0, py1]], { color: c.muted, width: 1 });
     D.line(ctx, [[px0, py1 + 10], [px1, py1 + 10]], { color: c.muted, width: 1, dash: [3, 3] });
-    D.text(ctx, "v_t", px0 - 6, py1 + 10, { color: c.muted, size: 11, align: "right" }); D.text(ctx, "time (units of m/b)", (px0 + px1) / 2, py0 + 14, { color: c.muted, size: 11 });
+    D.text(ctx, "vₜ", px0 - 6, py1 + 10, { color: c.muted, size: 11, align: "right" }); D.text(ctx, "time (units of m/b)", (px0 + px1) / 2, py0 + 14, { color: c.muted, size: 11 });
     const pts = []; for (let k = 0; k <= 60; k++) { const tt = k / 60 * Math.min(t0, 6); pts.push([px0 + tt / 6 * (px1 - px0), py0 - (py0 - py1 - 10) * (1 - Math.exp(-tt))]); }
     D.line(ctx, pts, { color: c.c2, width: 2.4 });
     D.text(ctx, `v = ${(1000 * s.vt * f).toFixed(3)} mm/s`, px1, py1 - 8, { color: c.c2, size: 12, bold: true, align: "right", halo: c.surface2 });
@@ -820,7 +878,7 @@ D.acSource = (ctx, x0, y0, x1, y1, c, o = {}) => {
   const plot = D.canvas(D.$("plot"), w => (w < 520 ? 0.75 : 0.45), (ctx, w, h, c) => {
     const s = S(), rf = v => 1e6 * Math.sqrt(9 * s.eta * v * 1e-3 / (2 * g * s.rho));
     D.plot(ctx, w, h, c, { x: [0.1, 5], y: [0, rf(5) * 1.1], xlabel: "terminal speed (mm/s)", ylabel: "radius (µm)", legend: "tl",
-      series: [{ f: rf, color: c.c2, width: 2.6, label: "r = 3√(ηv_t / 2gρ)" }], vlines: [{ x: s.vt * 1e3, color: c.accent }],
+      series: [{ f: rf, color: c.c2, width: 2.6, label: "r = 3√(ηvₜ / 2gρ)" }], vlines: [{ x: s.vt * 1e3, color: c.accent }],
       points: [{ x: s.vt * 1e3, y: s.r * 1e6, color: c.c2, label: `${(s.r * 1e6).toFixed(2)} µm` }] });
   });
 
@@ -830,9 +888,9 @@ D.acSource = (ctx, x0, y0, x1, y1, c, o = {}) => {
     // numerical fall from rest (Euler, small steps) for 10 time constants
     const tau = s.m / s.b, dt = tau / 2000; let v = 0; for (let i = 0; i < 20000; i++) v += (g - s.b / s.m * v) * dt;
     D.$("tbl").innerHTML = `<tr><th>quantity</th><th>value</th></tr>
-      <tr><td>r = √(9ηv_t / 2gρ)</td><td>${D.fmt(s.r, 5)} m</td></tr>
+      <tr><td>r = √(9ηv<sub>t</sub> / 2gρ)</td><td>${D.fmt(s.r, 5)} m</td></tr>
       <tr><td>m = (4/3)πr³ρ</td><td>${D.fmt(s.m, 5)} kg</td></tr>
-      <tr><td>b = mg/v_t (Problem 6)</td><td>${D.fmt(s.b, 5)} kg/s</td></tr>
+      <tr><td>b = mg/v<sub>t</sub> (Problem 6)</td><td>${D.fmt(s.b, 5)} kg/s</td></tr>
       <tr><td>b = 6πηr (Problem 7)</td><td>${D.fmt(s.bs, 5)} kg/s</td></tr>
       <tr class="sum"><td>speed after 10 m/b, integrated from rest</td><td>${(1000 * v).toFixed(5)} mm/s</td></tr>`;
     plot.render(); t0 = 0; anim.start();
